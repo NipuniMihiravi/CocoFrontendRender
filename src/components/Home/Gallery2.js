@@ -1,42 +1,39 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import './App.css';
-import Modal from 'react-modal';
 import Footer from './Footer';
-
-Modal.setAppElement('#root');
 
 const Gallery2 = () => {
   const [activeForm, setActiveForm] = useState('Wedding Events');
   const [images, setImages] = useState([]);
-  const API_URL = 'https://cocoback-6.onrender.com/api/gallery/gallery';
+  const API_URL = 'https://cocoback-6.onrender.com/api/gallery';
 
   useEffect(() => {
     const fetchImages = async () => {
       try {
         const response = await axios.get(API_URL, { params: { name: activeForm } });
-        console.log(response.data); // Debugging: Check the structure of response
+        console.log(response.data); // Check the structure of response
 
-        // Check if response.data.images is an array of base64 image strings
         if (Array.isArray(response.data.images)) {
+          // Adjust this line based on actual data structure
           setImages(response.data.images);
         } else {
           console.error('Unexpected response format:', response.data);
           setImages([]); // Reset images if format is unexpected
         }
       } catch (error) {
-        console.error('Error fetching gallery images:', error);
+        console.error('Error fetching gallery images:', error.response ? error.response.data : error.message);
       }
     };
 
     fetchImages();
 
-    // Set up periodic pinging every 5 minutes (300000 ms)
+    // Ping every 5 minutes (optional)
     const intervalId = setInterval(() => {
       axios.get(API_URL)
         .then(() => console.log('Ping successful'))
         .catch(error => console.error('Ping failed:', error));
-    }, 300000); // Ping every 5 minutes
+    }, 300000);
 
     return () => clearInterval(intervalId); // Cleanup interval on unmount
   }, [activeForm]);
