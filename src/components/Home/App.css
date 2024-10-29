@@ -230,22 +230,22 @@ margin-top:50px;
 
 /* Navbar color when scrolled */
 .navbar.scrolled {
-    background-color: #679267; /* Change to green when scrolled */
+    background-color: rgba(103, 146, 103, 0.7);
     color: #006241;
 }
 
 /* Navbar container settings */
 .navbar-container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 100px;
-    width: 100%; /* Ensure container spans full width */
-    max-width: 1490px; /* Optional: Limit the maximum width for large screens */
-    margin: 0 auto; /* Center the container if max-width is applied */
-    background-color: transparent; /* Ensure background is transparent initially */
-     box-sizing: border-box;
-}
+ display: flex;
+     align-items: center;
+     justify-content: space-between;
+     height: 80px;
+     width: 100%; /* Ensure container spans full width */
+     max-width: 1490px; /* Optional: Limit the maximum width for large screens */
+     margin: 0 auto; /* Center the container if max-width is applied */
+     background-color: rgba(103, 146, 103, 0.5); /* Light gray */ /* Ensure background is transparent initially */
+      box-sizing: border-box;
+      }
 
 .logo-container {
     flex-shrink: 0;
@@ -415,7 +415,7 @@ margin-top:50px;
 /* Larger screen adjustments */
 @media (min-width: 1200px) {
     .navbar-container {
-        max-width: 1440px;
+        max-width: 100%;
         padding: 0 40px;
     }
 }
@@ -551,32 +551,60 @@ margin-top:50px;
 }
 
 /* Responsive styling */
+/* Default styles for larger screens */
+.about-container {
+  display: flex;
+  flex-direction: row; /* Keep content and image side-by-side on larger screens */
+  align-items: center;
+}
+
+/* Tablet (medium screens) */
 @media (max-width: 768px) {
-  .about-grid {
-    flex-direction: column;
-    align-items: flex-start;
+  .about-container {
+    flex-direction: column; /* Stack content and image vertically */
   }
 
-  .about-images {
-    justify-content: flex-start;
-  }
-
-  .about-images img {
-    max-width: 100%;
+  .about-content, .about-image {
+    padding: 15px; /* Adjust padding for smaller screens */
+    width: 100%; /* Full width for content and image */
   }
 }
 
+/* Mobile (small screens) */
 @media (max-width: 480px) {
-  .about-header {
-    font-size: 20px;
+  .about-container {
+    flex-direction: column; /* Stack vertically */
   }
 
+  .about-content {
+    order: 1; /* Show content first */
+    padding: 10px;
+  }
+
+  .about-image {
+    order: 2; /* Show image second */
+    margin-top: 20px;
+    width: 100%; /* Ensure full width */
+  }
+
+  .about-header {
+    font-size: 22px; /* Slightly smaller font size for mobile */
+  }
+.about-headerr {
+    font-size: 15px;
+    font-weight:bold;
+     line-height: 1.5;/* Slightly smaller font size for mobile */
+  }
   .about-description {
-    font-size: 12px;
+    font-size: 14px; /* Adjust font size */
+    margin: 10px 0;
+  }
+
+  .about-btn .btn {
+    padding: 8px 16px;
+    font-size: 12px; /* Adjust button font size */
   }
 }
-
-
 
 
 /*service1*/
