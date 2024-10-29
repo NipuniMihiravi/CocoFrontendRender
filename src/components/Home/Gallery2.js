@@ -14,7 +14,7 @@ const Gallery2 = () => {
   useEffect(() => {
     const fetchImages = async () => {
       try {
-        const response = await axios.get(`${API_URL}/api/gallery/gallery`, { params: { name: activeForm } });
+        const response = await axios.get(`${API_URL}/api/gallery`, { params: { name: activeForm } });
         console.log(response.data); // Debugging: Check the structure of response
 
         // Check if response.data.images is an array of base64 image strings
