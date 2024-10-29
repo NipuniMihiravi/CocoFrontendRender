@@ -4,27 +4,36 @@ import './App.css'; // Assuming your CSS file
 
 const CoverImageFive = () => {
     const [galleryImages, setGalleryImages] = useState([]); // Use galleryImages to hold the image data
-    const API_URL = process.env.REACT_APP_API_URL;
+    const API_URL = 'https://cocoback-6.onrender.com/api/gallery';
 
     useEffect(() => {
         fetchGalleryImages();
+
+        // Set up periodic pinging every 5 minutes (300000 ms)
+        const intervalId = setInterval(() => {
+            axios.get(API_URL)
+                .then(() => console.log('Ping successful'))
+                .catch(error => console.error('Ping failed:', error));
+        }, 300000); // Ping every 5 minutes
+
+        return () => clearInterval(intervalId); // Clear interval on component unmount
     }, []);
 
     const fetchGalleryImages = async () => {
         try {
             // Fetch the documents with the specific name "Cocoloco Menu"
-            const response = await axios.get(`${API_URL}/api/gallery`, {
+            const response = await axios.get(API_URL, {
                 params: { name: "Cocoloco Menu" } // Adjust the query based on your backend API
             });
 
             console.log('Fetched items:', response.data);
 
             if (response.data && response.data.length > 3) {
-                // Access the seventh document in the response data array (index 6)
-                const selectedGallery = response.data[3]; // Adjust this if necessary based on your backend structure
+                // Access the fourth document in the response data array (index 3)
+                const selectedGallery = response.data[3];
                 setGalleryImages(selectedGallery.images); // Set the images array directly from the selected document
             } else {
-                console.error("Not enough data found; expected more than 6 items.");
+                console.error("Not enough data found; expected more than 3 items.");
             }
         } catch (error) {
             console.error('Error fetching gallery images:', error);

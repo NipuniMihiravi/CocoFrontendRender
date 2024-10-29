@@ -7,27 +7,36 @@ Modal.setAppElement('#root');
 
 const CoverImageFive = () => {
     const [galleryImages, setGalleryImages] = useState([]); // Use galleryImages to hold the image data
-    const API_URL = process.env.REACT_APP_API_URL;
+    const API_URL = 'https://cocoback-6.onrender.com/api/gallery';
 
     useEffect(() => {
         fetchGalleryImages();
+
+        // Set up periodic pinging every 5 minutes (300000 ms)
+        const intervalId = setInterval(() => {
+            axios.get(API_URL)
+                .then(() => console.log('Ping successful'))
+                .catch(error => console.error('Ping failed:', error));
+        }, 300000); // Ping every 5 minutes
+
+        return () => clearInterval(intervalId); // Cleanup interval on unmount
     }, []);
 
     const fetchGalleryImages = async () => {
         try {
-            // Fetch the documents with the specific name "Package Page (main) - only one selection"
-            const response = await axios.get(`${API_URL}/api/gallery`, {
+            // Fetch the documents with the specific name "Cocoloco Day-Outing Package"
+            const response = await axios.get(API_URL, {
                 params: { name: "Cocoloco Day-Outing Package" } // Adjust the query based on your backend API
             });
 
             console.log('Fetched items:', response.data);
 
             if (response.data && response.data.length > 2) {
-                // Access the sixth document in the response data array (index 5)
-                const selectedGallery = response.data[2]; // Get the sixth document
+                // Access the third document in the response data array (index 2)
+                const selectedGallery = response.data[2]; // Get the third document
                 setGalleryImages(selectedGallery.images); // Set the images array directly from the selected document
             } else {
-                console.error("Not enough data found, sixth row not available");
+                console.error("Not enough data found, third row not available");
             }
         } catch (error) {
             console.error('Error fetching gallery images:', error);

@@ -7,26 +7,28 @@ Modal.setAppElement('#root');
 
 const Facility = () => {
     const [facilities, setFacilities] = useState([]);
-    const API_URL = process.env.REACT_APP_API_URL || 'https://cocoback-6.onrender.com/api/facility';
+    const API_URL = 'https://cocoback-6.onrender.com/api/facility';
 
     useEffect(() => {
         fetchFacilities();
 
-        // Pinging the backend every 5 minutes to keep it active
+        // Set up pinging every 5 minutes (300000 ms)
         const intervalId = setInterval(() => {
             axios.get(API_URL)
+                .then(() => console.log('Ping successful'))
                 .catch(error => console.error('Ping failed:', error));
-        }, 300000); // 5 minutes in milliseconds
+        }, 300000); // Ping every 5 minutes
 
-        return () => clearInterval(intervalId); // Cleanup on component unmount
+        return () => clearInterval(intervalId); // Clear interval on component unmount
     }, []);
 
-    const fetchFacilities = () => {
-        axios.get(API_URL)
-            .then(response => {
-                setFacilities(response.data);
-            })
-            .catch(error => console.error('Error fetching facilities:', error));
+    const fetchFacilities = async () => {
+        try {
+            const response = await axios.get(API_URL);
+            setFacilities(response.data);
+        } catch (error) {
+            console.error('Error fetching facilities:', error);
+        }
     };
 
     return (
@@ -42,7 +44,7 @@ const Facility = () => {
                                 <div className={`facility-row ${index % 2 === 0 ? 'even-row' : 'odd-row'}`}>
                                     <div className="facility-image-container">
                                         <img
-                                            src={`data:image/jpeg;base64,${facility.image}`} // Assuming base64-encoded JPEG
+                                            src={`data:image/jpeg;base64,${facility.image}`}
                                             alt={facility.name}
                                             className="facility-image"
                                         />

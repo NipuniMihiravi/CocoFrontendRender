@@ -1,33 +1,42 @@
 import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 import './App.css';
-import Modal from 'react-modal';// Assuming your CSS file
+import Modal from 'react-modal'; // Assuming your CSS file
 
 Modal.setAppElement('#root');
 
 const CoverImageFive = () => {
     const [galleryImages, setGalleryImages] = useState([]); // Use galleryImages to hold the image data
-    const API_URL = process.env.REACT_APP_API_URL;
+    const API_URL = 'https://cocoback-6.onrender.com/api/gallery';
 
     useEffect(() => {
         fetchGalleryImages();
+
+        // Set up periodic pinging every 5 minutes (300000 ms)
+        const intervalId = setInterval(() => {
+            axios.get(API_URL)
+                .then(() => console.log('Ping successful'))
+                .catch(error => console.error('Ping failed:', error));
+        }, 300000); // Ping every 5 minutes
+
+        return () => clearInterval(intervalId); // Cleanup interval on unmount
     }, []);
 
     const fetchGalleryImages = async () => {
         try {
             // Fetch the documents with the specific name "Cocoloco Special Package"
-            const response = await axios.get(`${API_URL}/api/gallery`, {
+            const response = await axios.get(API_URL, {
                 params: { name: "Cocoloco Special Package" } // Adjust the query based on your backend API
             });
 
             console.log('Fetched items:', response.data);
 
             if (response.data && response.data.length > 1) {
-                // Access the fifth document in the response data array (index 4)
-                const selectedGallery = response.data[1]; // Get the fifth document
+                // Access the second document in the response data array (index 1)
+                const selectedGallery = response.data[1]; // Get the second document
                 setGalleryImages(selectedGallery.images); // Set the images array directly from the selected document
             } else {
-                console.error("Not enough data found, fifth document not available");
+                console.error("Not enough data found, second document not available");
             }
         } catch (error) {
             console.error('Error fetching gallery images:', error);

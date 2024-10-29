@@ -9,11 +9,12 @@ Modal.setAppElement('#root');
 const Gallery2 = () => {
   const [activeForm, setActiveForm] = useState('Wedding Events');
   const [images, setImages] = useState([]);
+  const API_URL = 'https://cocoback-6.onrender.com/api/gallery';
 
   useEffect(() => {
     const fetchImages = async () => {
       try {
-        const response = await axios.get('https://cocoback-6.onrender.com/api/gallery', { params: { name: activeForm } });
+        const response = await axios.get(API_URL, { params: { name: activeForm } });
         console.log(response.data); // Debugging: Check the structure of response
 
         // Check if response.data.images is an array of base64 image strings
@@ -29,6 +30,15 @@ const Gallery2 = () => {
     };
 
     fetchImages();
+
+    // Set up periodic pinging every 5 minutes (300000 ms)
+    const intervalId = setInterval(() => {
+      axios.get(API_URL)
+        .then(() => console.log('Ping successful'))
+        .catch(error => console.error('Ping failed:', error));
+    }, 300000); // Ping every 5 minutes
+
+    return () => clearInterval(intervalId); // Cleanup interval on unmount
   }, [activeForm]);
 
   return (
