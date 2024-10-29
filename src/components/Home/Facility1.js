@@ -7,15 +7,23 @@ Modal.setAppElement('#root');
 
 const Facility1 = () => {
   const [facilities, setFacilities] = useState([]);
-  const API_URL = process.env.REACT_APP_API_URL;
+  const API_URL = 'https://cocoback-6.onrender.com/api/facility';
 
   useEffect(() => {
     fetchFacilities();
+
+    // Pinging the backend every 5 minutes to keep it active
+    const intervalId = setInterval(() => {
+      axios.get(API_URL)
+        .catch(error => console.error('Ping failed:', error));
+    }, 300000); // 5 minutes in milliseconds
+
+    return () => clearInterval(intervalId); // Cleanup on component unmount
   }, []);
 
   const fetchFacilities = async () => {
     try {
-      const response = await axios.get(`${API_URL}/api/facility`); // Corrected template literal
+      const response = await axios.get(API_URL);
       setFacilities(response.data.slice(0, 5)); // Get the first five facilities
     } catch (error) {
       console.error('Error fetching facilities:', error);
