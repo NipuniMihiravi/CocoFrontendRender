@@ -1,38 +1,23 @@
-import React, { useEffect, useState } from 'react';
-import axios from 'axios';
-import Modal from 'react-modal';
+import React, { useState } from 'react';
 import './App.css'; // Custom CSS for styling the image gallery
 
-Modal.setAppElement('#root');
-
 const Gallery1 = () => {
-    const [images, setImages] = useState([]);
-    const API_URL = process.env.REACT_APP_API_URL;
-
-    useEffect(() => {
-        fetchGalleryImages();
-    }, []);
-
-    const fetchGalleryImages = async () => {
-        try {
-            // Fetch the documents with the specific name "Home Page (Gallery) - Add multiple images"
-            const response = await axios.get(`${API_URL}/api/gallery`, {
-                params: { name: "Home Page (Gallery) - Add multiple images" } // Adjust the query based on your backend API
-            });
-
-            console.log('Fetched items:', response.data);
-
-            if (response.data && response.data.length > 1) {
-                // Access the second document in the response data array
-                const selectedGallery = response.data[1]; // Get the second document
-                setImages(selectedGallery.images); // Set the images array directly from the second document
-            } else {
-                console.error("Not enough data found, second row not available");
-            }
-        } catch (error) {
-            console.error('Error fetching gallery images:', error);
-        }
-    };
+    // Manually defined images instead of fetching from a database
+    const images = [
+        { imageData: "/images/shoot15.jpeg" },
+        { imageData: "/images/coco2.jpeg" },
+        { imageData: "/images/bride.jpg" },
+        { imageData: "/images/celebration.jpg" },// Replace with the actual path or URL
+        { imageData: "/images/shoot12.jpeg" },
+        { imageData: "/images/shoot10.jpeg" },
+        { imageData: "/images/pacl6.jpeg" }, // Replace with the actual path or URL
+                { imageData: "/images/shoot9.jpeg" },
+                { imageData: "/images/shoot2.jpeg" },
+                 { imageData: "/images/coco4.jpeg" },
+                 { imageData: "/images/pre1.jpeg" },
+                                { imageData: "/images/shoot8.jpeg" },
+        // Add more images as needed
+    ];
 
     const navigateMoreGallery = () => {
         // Replace with the actual navigation logic, e.g., using react-router-dom
@@ -57,10 +42,10 @@ const Gallery1 = () => {
             <div className="gallery-container">
                 {images.length > 0 ? (
                     images.map((image, index) => (
-                        <div key={index} className="image-wrapper">
+                        <div key={index} className="image-wrapperr">
                             <img
-                                src={`data:image/jpeg;base64,${image.imageData}`} // Assuming imageData is base64 encoded
-                                alt="" // Leave alt empty if the image is purely decorative
+                                src={image.imageData} // Directly using the image path
+                                alt={`Gallery ${index + 1}`} // Descriptive alt text for accessibility
                                 className="gallery-image" // Apply styling from CSS
                             />
                         </div>
