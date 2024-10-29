@@ -14,7 +14,7 @@ const Facility = () => {
     }, []);
 
     const fetchFacilities = () => {
-        axios.get(`${API_URL}/api/facility`) // Corrected template literal usage
+        axios.get('https://cocoback-6.onrender.com/api/facility') // Corrected template literal usage
             .then(response => {
                 setFacilities(response.data);
             })

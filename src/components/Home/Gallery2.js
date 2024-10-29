@@ -9,12 +9,11 @@ Modal.setAppElement('#root');
 const Gallery2 = () => {
   const [activeForm, setActiveForm] = useState('Wedding Events');
   const [images, setImages] = useState([]);
-  const API_URL = process.env.REACT_APP_API_URL;
 
   useEffect(() => {
     const fetchImages = async () => {
       try {
-        const response = await axios.get(`${API_URL}/api/gallery`, { params: { name: activeForm } });
+        const response = await axios.get('https://cocoback-6.onrender.com/api/gallery', { params: { name: activeForm } });
         console.log(response.data); // Debugging: Check the structure of response
 
         // Check if response.data.images is an array of base64 image strings
@@ -22,7 +21,7 @@ const Gallery2 = () => {
           setImages(response.data.images);
         } else {
           console.error('Unexpected response format:', response.data);
-          setImages([]);
+          setImages([]); // Reset images if format is unexpected
         }
       } catch (error) {
         console.error('Error fetching gallery images:', error);
@@ -57,15 +56,17 @@ const Gallery2 = () => {
 
           <div className="galleries-images">
             {images.length > 0 ? (
-              images.map((imageData, index) => (
-                <li key={index} className="galleries-image">
-                  <img
-                    src={`data:image/jpeg;base64,${imageData}`} // Make sure imageData is just the base64 string
-                    alt={`Gallery image for ${activeForm} ${index + 1}`} // Descriptive alt text for accessibility
-                    className="galleries-image"
-                  />
-                </li>
-              ))
+              <ul className="galleries-image-list">
+                {images.map((imageData, index) => (
+                  <li key={index} className="galleries-image">
+                    <img
+                      src={`data:image/jpeg;base64,${imageData}`} // Assuming imageData is just the base64 string
+                      alt={`Gallery image for ${activeForm} ${index + 1}`} // Descriptive alt text for accessibility
+                      className="galleries-image"
+                    />
+                  </li>
+                ))}
+              </ul>
             ) : (
               <p>No images available for {activeForm}</p>
             )}
