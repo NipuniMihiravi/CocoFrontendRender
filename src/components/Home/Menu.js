@@ -19,9 +19,9 @@ const CoverImageFive = () => {
 
             console.log('Fetched items:', response.data);
 
-            if (response.data && response.data.length > 6) {
+            if (response.data && response.data.length > 3) {
                 // Access the seventh document in the response data array (index 6)
-                const selectedGallery = response.data[6]; // Adjust this if necessary based on your backend structure
+                const selectedGallery = response.data[3]; // Adjust this if necessary based on your backend structure
                 setGalleryImages(selectedGallery.images); // Set the images array directly from the selected document
             } else {
                 console.error("Not enough data found; expected more than 6 items.");

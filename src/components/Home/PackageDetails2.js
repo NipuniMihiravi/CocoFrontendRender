@@ -22,9 +22,9 @@ const CoverImageFive = () => {
 
             console.log('Fetched items:', response.data);
 
-            if (response.data && response.data.length > 5) {
+            if (response.data && response.data.length > 2) {
                 // Access the sixth document in the response data array (index 5)
-                const selectedGallery = response.data[5]; // Get the sixth document
+                const selectedGallery = response.data[2]; // Get the sixth document
                 setGalleryImages(selectedGallery.images); // Set the images array directly from the selected document
             } else {
                 console.error("Not enough data found, sixth row not available");
