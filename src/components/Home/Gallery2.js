@@ -9,7 +9,7 @@ Modal.setAppElement('#root');
 const Gallery2 = () => {
   const [activeForm, setActiveForm] = useState('Wedding Events');
   const [images, setImages] = useState([]);
-  const API_URL = 'https://cocoback-6.onrender.com/api/gallery';
+  const API_URL = 'https://cocoback-6.onrender.com/api/gallery/gallery';
 
   useEffect(() => {
     const fetchImages = async () => {
