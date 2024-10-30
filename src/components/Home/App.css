@@ -38,60 +38,51 @@ body {
 /* Style for the cover image container to fit the viewport width */
 .cover-image {
   position: relative;
-  width: 100%; /* Full width */
-  height: 80vh; /* Adjust height as needed */
+  width: 100%;
+  height: 95vh; /* Full height for larger screens */
 }
 
-/* Style for the carousel dots */
 .slick-dots {
   position: absolute;
-  bottom: 20px; /* Position the dots 20px from the bottom */
+  bottom: 20px;
   width: 100%;
   text-align: center;
-  padding: 0;
-  margin: 0;
-  z-index: 1000; /* Ensure dots are on top of images */
+  z-index: 1000;
 }
 
 .slick-dots li {
   display: inline-block;
-  margin: 0 5px; /* Spacing between dots */
+  margin: 0 5px;
 }
 
 .slick-dots li button {
-  font-size: 20px; /* Size of button for dots */
+  font-size: 20px;
   border: none;
-  outline: none;
   background: transparent;
   cursor: pointer;
 }
 
 .slick-dots li button:before {
-  font-family: "slick";
-  font-size: 12px; /* Size of the dots */
-  line-height: 1;
-  color: black; /* Color for the dots */
+  font-size: 12px;
+  color: black;
   opacity: 0.75;
-  text-align: center;
   content: "•";
 }
 
 .slick-dots li.slick-active button:before {
-  color: orange; /* Color for the active dot */
+  color: orange;
   opacity: 1;
 }
 
-/* Style for the image container to fit within the carousel */
 .image-wrapper {
-  display: flex; /* Centers content */
-  justify-content: center; /* Centers content horizontally */
-  align-items: center; /* Centers content vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-/* Ensure the image container has a height of 60vh */
 .image-container {
   width: 100%;
-  height: 110vh; /* Set height to 95vh */
+  height: 95vh;
   overflow: hidden;
   display: flex;
   justify-content: center;
@@ -99,78 +90,76 @@ body {
 }
 
 .image-container img {
-  width: 100%; /* Full width */
-  height: 100%; /* Full height of the container */
-  object-fit: cover; /* Maintain aspect ratio while covering the container */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
-/* Media Queries for responsiveness */
 @media (max-width: 1200px) {
   .cover-image {
-    height: 70vh; /* Reduce height on medium screens */
+    height: 95vh;
   }
 
   .slick-dots {
-    bottom: 15px; /* Adjust position of dots */
+    bottom: 15px;
   }
 
   .slick-dots li button {
-    font-size: 18px; /* Smaller button size */
+    font-size: 18px;
   }
 
   .slick-dots li button:before {
-    font-size: 10px; /* Smaller dot size */
+    font-size: 10px;
   }
 }
 
 @media (max-width: 768px) {
   .cover-image {
-    height: 40vh; /* Adjust height to fit mobile screens better */
-    width: 100%;  /* Use full width for smaller screens */
+    height: 50vh;
   }
 
   .slick-dots {
-    bottom: 15px; /* Adjust position of the dots */
+    bottom: 10px;
   }
 
   .slick-dots li button {
-    font-size: 12px; /* Reduce button size for smaller screens */
+    font-size: 12px;
   }
 
   .slick-dots li button:before {
-    font-size: 6px; /* Make dots smaller to fit mobile */
+    font-size: 8px;
   }
 
   .image-container {
-    height: 40vh; /* Adjust height for image containers on small screens */
-    width: 100%;  /* Ensure images take full width */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden; /* Prevent images from overflowing */
+    height: 50vh;
   }
-
 }
 
 @media (max-width: 480px) {
   .cover-image {
-    height: 50vh; /* Set height for extra small screens */
+    height: 50vh; /* Reduce cover height for better viewing on small screens */
   }
 
   .slick-dots {
-    bottom: 5px; /* Adjust position of dots */
+    bottom: 5px;
   }
 
   .slick-dots li button {
-    font-size: 14px; /* Smaller button size */
+    font-size: 10px;
   }
 
   .slick-dots li button:before {
-    font-size: 6px; /* Smaller dot size */
+    font-size: 6px;
   }
 
   .image-container {
-    height: 70vh; /* Set height for extra small devices */
+    height: 50vh;
+  }
+
+  .image-container img {
+    object-fit: contain; /* Adjust for clear display on very small screens */
+    width: 100%;
+    max-height: 100%;
   }
 }
 
@@ -458,7 +447,7 @@ margin-top:50px;
   padding: 20px;
   max-width: 1300px;
   margin: 0 auto;
-  margin-top:250px;
+  margin-top:50px;
 }
 
 .about-grid {
