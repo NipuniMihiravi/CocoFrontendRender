@@ -914,6 +914,138 @@ margin-top:50px;
     padding: 20px;
     background-color: #E8F5E0;
 }
+/* General container styling */
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* Image wrapper for larger screens (desktop) */
+.image-wrapper {
+    flex-basis: calc(25% - 20px); /* 4 images per row */
+    max-width: 300px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .image-wrapper {
+        flex-basis: calc(33.33% - 20px); /* 3 images per row */
+    }
+}
+
+@media (max-width: 768px) {
+    .image-wrapper {
+        flex-basis: calc(50% - 20px); /* 2 images per row */
+    }
+}
+
+@media (max-width: 480px) {
+    .image-wrapper {
+        flex-basis: calc(100% - 20px); /* 1 image per row */
+    }
+}
+
+/* Styling for each image */
+/* General container styling */
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* Image wrapper for larger screens (desktop) */
+.image-wrapperr {
+    flex-basis: calc(25% - 20px); /* 4 images per row */
+    max-width: 300px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .image-wrapperr {
+        flex-basis: calc(33.33% - 20px); /* 3 images per row */
+    }
+}
+
+@media (max-width: 768px) {
+    .image-wrapperr {
+        flex-basis: calc(50% - 20px); /* 2 images per row */
+    }
+}
+
+@media (max-width: 480px) {
+    .image-wrapperr {
+        flex-basis: calc(50% - 10px); /* 2 images per row with smaller gap on mobile */
+        max-width: 100%; /* Ensure images fit screen width */
+    }
+}
+
+/* Styling for each image */
+.gallery-image {
+    width: 100%;
+    max-height: 600px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Header styling */
+.gallery-header h1 {
+    font-size: 26px;
+    color: #008080;
+    text-align: center;
+    margin-bottom: 50px;
+    font-weight: bold;
+    font-family: "Poppins", sans-serif;
+    text-transform: uppercase;
+}
+
+.gallery-header p {
+    font-size: 15px;
+    margin-bottom: 20px;
+    color: gray;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* Button styling */
+.gallery-button {
+    background-color: #317873;
+    color: white;
+    border: 3px solid #71BC78;
+    padding: 10px 20px;
+    font-size: 13px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+    text-decoration: none;
+}
+
+.gallery-button:hover {
+    background-color: #006A4E;
+    border-color: #8FBC8B;
+}
+
+/* Button link styling */
+.gallery-button a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Page background */
+.gallery-page {
+    text-align: center;
+    padding: 20px;
+    background-color: #E8F5E0;
+}
+
 
 /*about page*/
 .coverr-image4 {
