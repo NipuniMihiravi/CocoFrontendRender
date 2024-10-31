@@ -67,15 +67,21 @@ const Gallery2 = () => {
           <div className="galleries-images">
             {images.length > 0 ? (
               <ul className="image-grid">
-                {images.map((imageUrl, index) => (
-                  <li key={index} className="galleries-image-item">
-                    <img
-                      src={imageUrl}
-                      alt={`Gallery Image ${index + 1}`}
-                      className="galleries-image"
-                    />
-                  </li>
-                ))}
+                {images.map((imageData, index) => {
+                  // Check if imageData is a URL or base64
+                  const isBase64 = imageData.startsWith('data:image');
+                  const imgSrc = isBase64 ? imageData : `data:image/jpeg;base64,${imageData}`;
+
+                  return (
+                    <li key={index} className="galleries-image-item">
+                      <img
+                        src={imgSrc}
+                        alt={`Gallery Image ${index + 1}`}
+                        className="galleries-image"
+                      />
+                    </li>
+                  );
+                })}
               </ul>
             ) : (
               <p>No images available for {activeForm}</p>
