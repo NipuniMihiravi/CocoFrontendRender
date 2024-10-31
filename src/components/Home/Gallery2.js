@@ -8,11 +8,11 @@ const Gallery2 = () => {
   const [images, setImages] = useState([]);
   const API_URL = 'https://cocoback-6.onrender.com/api/gallery';
 
-  // Fetch images based on activeForm category
+  // Fetch images based on the active form (category)
   const fetchImages = async () => {
     try {
       const response = await axios.get(`${API_URL}/search`, { params: { name: activeForm } });
-      console.log('Response Data:', response.data); // Debugging to ensure data format
+      console.log('Response Data:', response.data); // For debugging purposes
 
       if (response.data && Array.isArray(response.data.images)) {
         setImages(response.data.images);
@@ -66,9 +66,9 @@ const Gallery2 = () => {
 
           <div className="galleries-images">
             {images.length > 0 ? (
-              <ul>
+              <ul className="image-grid">
                 {images.map((imageUrl, index) => (
-                  <li key={index} className="galleries-image">
+                  <li key={index} className="galleries-image-item">
                     <img
                       src={imageUrl}
                       alt={`Gallery Image ${index + 1}`}
