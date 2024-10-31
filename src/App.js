@@ -42,8 +42,8 @@ const App = () => {
   }, []);
 
   const toggleMenu = () => {
-    setMenuOpen(!isMenuOpen);
-  };
+      setMenuOpen(prevState => !prevState);
+    };
 
   return (
     <div>

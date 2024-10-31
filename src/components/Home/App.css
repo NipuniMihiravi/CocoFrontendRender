@@ -410,34 +410,53 @@ margin-top:50px;
 }
 
 /* Default hidden menu on small screens */
-.nav-links-container {
-  display: none;
-
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
 }
 
-.navbar .hamburger-icon {
-  display: block;
-  font-size: 20px;
-  cursor: pointer;
-
+/* Navbar links container */
+.nav-links-container {
+    height: 100vh; /* Full height for left-side menu */
+    width: 250px; /* Fixed width for the sidebar */
+    background-color: #679267; /* Background color for the sidebar */
+    position: fixed; /* Fixes the sidebar to the left */
+    left: -250px; /* Initially hidden off-screen */
+    top: 0;
+    transition: left 0.3s ease; /* Smooth transition */
+    flex-direction: column; /* Stack items vertically */
+    padding-top: 60px; /* Space for the logo */
 }
 
 /* Menu becomes visible when toggled */
 .nav-links-container.open {
-  display: block;
-  background-color: #679267;
+    left: 0; /* Slide in from left */
+}
+
+/* Other existing styles remain unchanged... */
+
+/* Hamburger icon */
+.navbar .hamburger-icon {
+    display: block; /* Show on mobile */
+    font-size: 20px;
+    cursor: pointer;
 }
 
 /* On larger screens, show the links and hide the hamburger */
 @media (min-width: 768px) {
-  .nav-links-container {
-    display: flex;
-  }
-  .navbar .hamburger-icon {
-    display: none;
-  }
+    .nav-links-container {
+        left: 0; /* Always show on larger screens */
+        position: static; /* Reset position */
+        height: auto; /* Reset height */
+        width: auto; /* Reset width */
+        display: flex; /* Use flex layout */
+    }
+    .navbar .hamburger-icon {
+        display: none; /* Hide hamburger on larger screens */
+    }
 }
-
 
 
 
