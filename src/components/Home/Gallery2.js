@@ -8,28 +8,27 @@ const Gallery2 = () => {
   const [images, setImages] = useState([]);
   const API_URL = 'https://cocoback-6.onrender.com/api/gallery';
 
-  // Fetch images function defined outside of useEffect to avoid redeclaration
+  // Fetch images based on activeForm category
   const fetchImages = async () => {
     try {
-      const response = await axios.get(`${API_URL}/gallery`, { params: { name: activeForm } });
-      console.log(response.data); // Debugging: Check the structure of the response
+      const response = await axios.get(`${API_URL}/search`, { params: { name: activeForm } });
+      console.log('Response Data:', response.data); // Debugging to ensure data format
 
-      // Check if response.data.images is an array of image URLs
-      if (Array.isArray(response.data.images)) {
+      if (response.data && Array.isArray(response.data.images)) {
         setImages(response.data.images);
       } else {
         console.error('Unexpected response format:', response.data);
         setImages([]);
       }
     } catch (error) {
-      console.error('Error fetching gallery images', error);
+      console.error('Error fetching gallery images:', error);
     }
   };
 
   useEffect(() => {
     fetchImages();
 
-    // Pinging the backend every 5 minutes to keep it active
+    // Ping backend every 5 minutes to keep it active
     const intervalId = setInterval(() => {
       axios.get(API_URL)
         .catch(error => console.error('Ping failed:', error));
