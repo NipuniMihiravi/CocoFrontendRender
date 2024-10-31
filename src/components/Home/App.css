@@ -2069,26 +2069,15 @@ p {
     margin-right: 5px;
   }
 
-  .image-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 16px;
-    list-style-type: none;
-    padding: 0;
-  }
-
-  .galleries-image-item {
-    border-radius: 8px;
-    overflow: hidden;
+  .galleries-images {
+    margin-top: 50px; /* Adjust margin for mobile */
+    gap: 10px;
   }
 
   .galleries-image {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    display: block;
+    max-width: 100%; /* Make image full width on smaller screens */
+    width: calc(100% - 20px); /* Add some padding */
   }
-
 
   .image1-text2 h1 {
     font-size: 26px; /* Smaller font size for mobile */
