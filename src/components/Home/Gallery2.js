@@ -1,11 +1,15 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
+import 'react-image-lightbox/style.css'; // Import lightbox CSS
+import Lightbox from 'react-image-lightbox';
 import './App.css';
 import Footer from './Footer';
 
 const Gallery2 = () => {
   const [activeForm, setActiveForm] = useState('Wedding Events');
   const [images, setImages] = useState([]);
+  const [isOpen, setIsOpen] = useState(false);
+  const [photoIndex, setPhotoIndex] = useState(0);
   const API_URL = 'https://cocoback-6.onrender.com/api/gallery';
 
   // Fetch images based on the active form (category)
@@ -30,8 +34,7 @@ const Gallery2 = () => {
 
     // Ping backend every 5 minutes to keep it active
     const intervalId = setInterval(() => {
-      axios.get(API_URL)
-        .catch(error => console.error('Ping failed:', error));
+      axios.get(API_URL).catch(error => console.error('Ping failed:', error));
     }, 300000); // 5 minutes in milliseconds
 
     return () => clearInterval(intervalId); // Cleanup on component unmount
@@ -78,6 +81,10 @@ const Gallery2 = () => {
                         src={imgSrc}
                         alt={`Gallery Image ${index + 1}`}
                         className="galleries-image"
+                        onClick={() => {
+                          setIsOpen(true);
+                          setPhotoIndex(index);
+                        }}
                       />
                     </li>
                   );
@@ -90,6 +97,18 @@ const Gallery2 = () => {
         </div>
       </div>
       <Footer />
+
+      {/* Lightbox component for displaying images in fullscreen with navigation */}
+      {isOpen && (
+        <Lightbox
+          mainSrc={images[photoIndex].startsWith('data:image') ? images[photoIndex] : `data:image/jpeg;base64,${images[photoIndex]}`}
+          nextSrc={images[(photoIndex + 1) % images.length]}
+          prevSrc={images[(photoIndex + images.length - 1) % images.length]}
+          onCloseRequest={() => setIsOpen(false)}
+          onMovePrevRequest={() => setPhotoIndex((photoIndex + images.length - 1) % images.length)}
+          onMoveNextRequest={() => setPhotoIndex((photoIndex + 1) % images.length)}
+        />
+      )}
     </div>
   );
 };
