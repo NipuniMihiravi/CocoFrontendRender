@@ -1,34 +1,35 @@
-import React, { useEffect, useState } from 'react';
-import axios from 'axios';
+import React from 'react';
 import './App.css'; // Ensure the CSS file path is correct
-import Modal from 'react-modal';
-
-Modal.setAppElement('#root');
 
 const Facility1 = () => {
-  const [facilities, setFacilities] = useState([]);
-  const API_URL = 'https://cocoback-6.onrender.com/api/facility';
-
-  useEffect(() => {
-    fetchFacilities();
-
-    // Pinging the backend every 5 minutes to keep it active
-    const intervalId = setInterval(() => {
-      axios.get(API_URL)
-        .catch(error => console.error('Ping failed:', error));
-    }, 300000); // 5 minutes in milliseconds
-
-    return () => clearInterval(intervalId); // Cleanup on component unmount
-  }, []);
-
-  const fetchFacilities = async () => {
-    try {
-      const response = await axios.get(API_URL);
-      setFacilities(response.data.slice(0, 5)); // Get the first five facilities
-    } catch (error) {
-      console.error('Error fetching facilities:', error);
-    }
-  };
+  // Manually defined facilities
+  const facilities = [
+    {
+      _id: '1',
+      heading: 'SWIMMING POOL',
+      image: `${process.env.PUBLIC_URL}/images/pacl6.jpeg`, // Replace with your base64 image string
+    },
+    {
+      _id: '2',
+      heading: 'GARDEN AREA',
+      image: `${process.env.PUBLIC_URL}/images/shoot9.jpeg`, // Replace with your base64 image string
+    },
+    {
+      _id: '3',
+      heading: 'BAR AREA',
+      image: `${process.env.PUBLIC_URL}/images/pacl8.jpeg`, // Replace with your base64 image string
+    },
+    {
+      _id: '4',
+      heading: 'ACCOOMMODATION',
+      image: `${process.env.PUBLIC_URL}/images/accomadation.jpg`, // Replace with your base64 image string
+    },
+    {
+      _id: '5',
+      heading: 'FOOD AND BEVERAGE',
+      image: `${process.env.PUBLIC_URL}/images/Food5.jpg`, // Replace with your base64 image string
+    },
+  ];
 
   return (
     <section className="facility-section" id="facilities">
@@ -40,12 +41,12 @@ const Facility1 = () => {
               <div className="facility-item" key={facility._id}>
                 <div className="facility-square">
                   <img
-                    src={`data:image/jpeg;base64,${facility.image}`} // Adjust image format if necessary
+                    src={facility.image} // Use the provided base64 image
                     alt={`Facility ${index + 1}`}
                     className="facility-image2"
                   />
                 </div>
-                <p className="facility-name">{facility.heading}</p> {/* Assuming facility has 'heading' */}
+                <p className="facility-name">{facility.heading}</p>
               </div>
             ))
           ) : (

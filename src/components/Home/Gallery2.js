@@ -1,11 +1,16 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
+import Modal from 'react-modal';
 import './App.css';
 import Footer from './Footer';
+
+Modal.setAppElement('#root'); // For accessibility
 
 const Gallery2 = () => {
   const [activeForm, setActiveForm] = useState('Wedding Events');
   const [images, setImages] = useState([]);
+  const [modalIsOpen, setModalIsOpen] = useState(false);
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const API_URL = 'https://cocoback-6.onrender.com/api/gallery';
 
   // Fetch images based on the active form (category)
@@ -41,6 +46,23 @@ const Gallery2 = () => {
     fetchImages();
   }, [activeForm]);
 
+  const openModal = (index) => {
+    setCurrentImageIndex(index);
+    setModalIsOpen(true);
+  };
+
+  const closeModal = () => {
+    setModalIsOpen(false);
+  };
+
+  const nextImage = () => {
+    setCurrentImageIndex((currentImageIndex + 1) % images.length);
+  };
+
+  const prevImage = () => {
+    setCurrentImageIndex((currentImageIndex - 1 + images.length) % images.length);
+  };
+
   return (
     <div>
       <div className="full-gallery-heading1">
@@ -73,7 +95,7 @@ const Gallery2 = () => {
                   const imgSrc = isBase64 ? imageData : `data:image/jpeg;base64,${imageData}`;
 
                   return (
-                    <li key={index} className="galleries-image-item">
+                    <li key={index} className="galleries-image-item" onClick={() => openModal(index)}>
                       <img
                         src={imgSrc}
                         alt={`Gallery Image ${index + 1}`}
@@ -89,6 +111,20 @@ const Gallery2 = () => {
           </div>
         </div>
       </div>
+
+      <Modal
+        isOpen={modalIsOpen}
+        onRequestClose={closeModal}
+        contentLabel="Image Modal"
+        className="modal"
+        overlayClassName="overlay"
+      >
+        <button onClick={closeModal} className="close-button">Close</button>
+        <button onClick={prevImage} className="arrow-button left-arrow">←</button>
+        <img src={images[currentImageIndex]} alt={`Current Image`} className="modal-image" />
+        <button onClick={nextImage} className="arrow-button right-arrow">→</button>
+      </Modal>
+
       <Footer />
     </div>
   );
