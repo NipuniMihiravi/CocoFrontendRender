@@ -8,34 +8,38 @@ const Gallery2 = () => {
   const [images, setImages] = useState([]);
   const API_URL = 'https://cocoback-6.onrender.com/api/gallery';
 
-  useEffect(() => {
-    const fetchImages = async () => {
-      try {
-        const response = await axios.get(API_URL, { params: { name: activeForm } });
-        console.log(response.data); // Check the structure of response
+  // Fetch images function defined outside of useEffect to avoid redeclaration
+  const fetchImages = async () => {
+    try {
+      const response = await axios.get(`${API_URL}/gallery`, { params: { name: activeForm } });
+      console.log(response.data); // Debugging: Check the structure of the response
 
-        if (Array.isArray(response.data.images)) {
-          // Adjust this line based on actual data structure
-          setImages(response.data.images);
-        } else {
-          console.error('Unexpected response format:', response.data);
-          setImages([]); // Reset images if format is unexpected
-        }
-      } catch (error) {
-        console.error('Error fetching gallery images:', error.response ? error.response.data : error.message);
+      // Check if response.data.images is an array of image URLs
+      if (Array.isArray(response.data.images)) {
+        setImages(response.data.images);
+      } else {
+        console.error('Unexpected response format:', response.data);
+        setImages([]);
       }
-    };
+    } catch (error) {
+      console.error('Error fetching gallery images', error);
+    }
+  };
 
+  useEffect(() => {
     fetchImages();
 
-    // Ping every 5 minutes (optional)
+    // Pinging the backend every 5 minutes to keep it active
     const intervalId = setInterval(() => {
       axios.get(API_URL)
-        .then(() => console.log('Ping successful'))
         .catch(error => console.error('Ping failed:', error));
-    }, 300000);
+    }, 300000); // 5 minutes in milliseconds
 
-    return () => clearInterval(intervalId); // Cleanup interval on unmount
+    return () => clearInterval(intervalId); // Cleanup on component unmount
+  }, []);
+
+  useEffect(() => {
+    fetchImages();
   }, [activeForm]);
 
   return (
@@ -50,25 +54,25 @@ const Gallery2 = () => {
       <div className="full-gallery-container">
         <div className="galleries-container">
           <div className="galleries-button-group">
-            {['Wedding Events', 'Special Events', 'Day Outing', 'Pre Shoot', 'Food', 'Property'].map((form) => (
+            {['Wedding Events', 'Special Events', 'Day Outing', 'Pre Shoot', 'Food', 'Property'].map((category) => (
               <button
-                key={form}
-                onClick={() => setActiveForm(form)}
-                className={`galleries-form-toggle-button ${activeForm === form ? 'active' : ''}`}
+                key={category}
+                onClick={() => setActiveForm(category)}
+                className={`galleries-form-toggle-button ${activeForm === category ? 'active' : ''}`}
               >
-                {form}
+                {category}
               </button>
             ))}
           </div>
 
           <div className="galleries-images">
             {images.length > 0 ? (
-              <ul className="galleries-image-list">
-                {images.map((imageData, index) => (
+              <ul>
+                {images.map((imageUrl, index) => (
                   <li key={index} className="galleries-image">
                     <img
-                      src={`data:image/jpeg;base64,${imageData}`} // Assuming imageData is just the base64 string
-                      alt={`Gallery image for ${activeForm} ${index + 1}`} // Descriptive alt text for accessibility
+                      src={imageUrl}
+                      alt={`Gallery Image ${index + 1}`}
                       className="galleries-image"
                     />
                   </li>
