@@ -1,6 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { NavLink, BrowserRouter as Router, Route, Routes, Link, Navigate, useLocation } from 'react-router-dom';
 import './components/Home/App.css';
+import ScrollToTop from './components/Home/ScrollToTop';
+
+
 
 
 
