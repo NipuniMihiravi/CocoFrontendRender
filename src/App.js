@@ -10,8 +10,11 @@ import Home from './components/Home/Home';
 import Wedding from './components/Home/Wedding';
 import Special from './components/Home/Special';
 import Dayouting from './components/Home/Dayouting';
+import DinnerOuting from './components/Home/DinnerOuting';
+import Birthday from './components/Home/Birthday';
 import Preshoot from './components/Home/Preshoot';
 import Accomadation from './components/Home/Accomadation';
+import CoOperate from './components/Home/CoOperate';
 import About from './components/Home/About';
 import Contact from './components/Home/Contact';
 import Package from './components/Home/Package';
@@ -77,10 +80,13 @@ const App = () => {
               <li className="dropdown">
                 <NavLink to="/wedding" className={({ isActive }) => (isActive ? 'active' : '')}>SERVICE</NavLink>
                 <ul className="dropdown-content">
+                <li><NavLink to="/dayouting" className={({ isActive }) => (isActive ? 'active' : '')}>DAY OUTING</NavLink></li>
+                <li><NavLink to="/dinnerouting" className={({ isActive }) => (isActive ? 'active' : '')}>DINNER OUTING</NavLink></li>
                   <li><NavLink to="/wedding" className={({ isActive }) => (isActive ? 'active' : '')}>WEDDING EVENT</NavLink></li>
+                  <li><NavLink to="/birthday" className={({ isActive }) => (isActive ? 'active' : '')}>BIRTHDAY EVENT</NavLink></li>
                   <li><NavLink to="/special" className={({ isActive }) => (isActive ? 'active' : '')}>SPECIAL EVENTS</NavLink></li>
-                  <li><NavLink to="/dayouting" className={({ isActive }) => (isActive ? 'active' : '')}>DAY OUTING</NavLink></li>
-                  <li><NavLink to="/preshoot" className={({ isActive }) => (isActive ? 'active' : '')}>PRE-SHOOT LOCATION</NavLink></li>
+                  <li><NavLink to="/cooperate" className={({ isActive }) => (isActive ? 'active' : '')}>CO-OPERATE EVENTS</NavLink></li>
+                  <li><NavLink to="/preshoot" className={({ isActive }) => (isActive ? 'active' : '')}>PHOTO SHOOT</NavLink></li>
                   <li><NavLink to="/accomadation" className={({ isActive }) => (isActive ? 'active' : '')}>ACCOMMODATION</NavLink></li>
                 </ul>
               </li>
@@ -106,8 +112,11 @@ const App = () => {
           <Route path="/wedding" element={<Wedding />} />
           <Route path="/special" element={<Special />} />
           <Route path="/dayouting" element={<Dayouting />} />
+          <Route path="/dinnerouting" element={<DinnerOuting />} />
+          <Route path="/birthday" element={<Birthday />} />
           <Route path="/preshoot" element={<Preshoot />} />
           <Route path="/accomadation" element={<Accomadation />} />
+          <Route path="/cooperate" element={<CoOperate />} />
           <Route path="/about" element={<About />} />
           <Route path="/package" element={<Package />} />
           <Route path="/contact" element={<Contact />} />

@@ -42,7 +42,11 @@ const Service3 = () => {
                         </td>
                         <td className="content-column">
                             <h2>Special Event</h2>
-                            <p>At Cocoloco, we believe every celebration deserves to be unforgettable, and that’s why we go above and beyond to make your special events extraordinary. Whether it's a lively birthday bash, a charming bridal shower, a festive Avurudu celebration, or any other gathering close to your heart, our garden venue offers an ideal blend of elegance and fun. The expansive, lush outdoor space is designed to host events of all sizes, from intimate gatherings to large-scale celebrations, surrounded by nature’s beauty.</p>
+                            <p>At Cocoloco, we believe every celebration deserves to be unforgettable, and that’s why we go above and beyond to make your special events extraordinary. Whether it's,
+                             <p>Bridal Shower </p>
+                              <p> Avurudu celebration</p>
+                              <p>Any Special Occasions </p>
+                             <p>close to your heart, our garden venue offers an ideal blend of elegance and fun. The expansive, lush outdoor space is designed to host events of all sizes, from intimate gatherings to large-scale celebrations, surrounded by nature’s beauty.</p>
                             <p>At Cocoloco Garden, it’s not just a party—it’s an experience where memories are made, laughter is shared, and moments are cherished forever. Let us help you create the perfect atmosphere to celebrate life’s milestones, making your event as vibrant and unforgettable as our surroundings.</p>
 
                             <button className="service-button" onClick={handleNavigate}>
