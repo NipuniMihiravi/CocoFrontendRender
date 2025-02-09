@@ -9,7 +9,7 @@ const Service1 = () => {
     'Dinner Package',
     'Auvrudu Celebration',
     'Wedding Events Celebrations',
-    'Birthday Party Celebrations',
+    'Birthday Events Celebrations',
     'Special Events Celebrations',
     'Co-operate Events',
     'Photo Shoot',
@@ -22,7 +22,7 @@ const Service1 = () => {
     'Dinner Package': '/images/night.jpeg',
     'Auvrudu Celebration': '/images/soecial2.jpg',
     'Wedding Events Celebrations': '/images/pree1.jpeg',
-    'Birthday Party Celebrations': '/images/weddd.jpeg',
+    'Birthday Events Celebrations': '/images/weddd.jpeg',
     'Special Events Celebrations': '/images/pre1.jpeg',
     'Co-operate Events': '/images/company.jpg',
     'Photo Shoot': '/images/room2.jpeg',
@@ -46,16 +46,22 @@ const Service1 = () => {
 
   // Handle button click and navigate to different routes based on service clicked
   const handleRectangleClick = (service) => {
-    if (service === 'Wedding Event Celebrations') {
+    if (service === 'Wedding Events Celebrations') {
       navigate('/Wedding'); // Navigate to Wedding page
     } else if (service === 'Day Outing') {
       navigate('/Dayouting'); // Navigate to Day Outing page
-    } else if (service === 'Pre Shooting') {
+      } else if (service === 'Dinner Outing') {
+            navigate('/dinnerouting'); // Navigate to Day Outing page
+             } else if (service === 'Auvrudu Celebration') {
+                        navigate('/special'); // Navigate to Day Outing page
+                        } else if (service === 'Special Events Celebrations') {
+                                                navigate('/special'); // Navigate to Day Outing page
+    } else if (service === 'Photo Shoot') {
       navigate('/Preshoot'); // Navigate to Pre Shooting page
-    } else if (service === 'Birthday Party Celebrations') {
-      navigate('/Special'); // Navigate to Birthday Party Celebrations page
-    } else if (service === 'Office Get Togethers') {
-      navigate('/Special'); // Navigate to Office Get Togethers page
+    } else if (service === 'Birthday Events Celebrations') {
+      navigate('/birthday'); // Navigate to Birthday Party Celebrations page
+    } else if (service === 'Co-Operate Events') {
+      navigate('/cooperate'); // Navigate to Office Get Togethers page
     } else if (service === 'Accommodation') {
       navigate('/Accommodation'); // Navigate to Accommodation page
     }
