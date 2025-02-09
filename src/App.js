@@ -3,10 +3,6 @@ import { NavLink, BrowserRouter as Router, Route, Routes, Link, Navigate, useLoc
 import './components/Home/App.css';
 import ScrollToTop from './components/Home/ScrollToTop';
 
-
-
-
-
 import CoverImage from './components/Home/CoverImage';
 import Gallery from './components/Home/Gallery';
 import Footer from './components/Home/Footer';
