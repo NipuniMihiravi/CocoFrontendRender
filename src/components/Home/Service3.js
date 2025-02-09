@@ -42,7 +42,7 @@ const Service3 = () => {
                         </td>
                         <td className="content-column">
                             <h2>Special Event</h2>
-                            <p>At Cocoloco, we believe every celebration deserves to be unforgettable, and that’s why we go above and beyond to make your special events extraordinary. Whether it's,
+                            <p>At Cocoloco, we believe every celebration deserves to be unforgettable, and that’s why we go above and beyond to make your special events extraordinary. Whether it's,</p>
                              <p>Bridal Shower </p>
                               <p> Avurudu celebration</p>
                               <p>Any Special Occasions </p>
