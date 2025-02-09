@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import axios from "axios";
 import { Dialog, DialogActions, DialogContent, DialogContentText, DialogTitle, Button } from "@mui/material";
 import PhoneInput from "react-phone-input-2";
-import "react-phone-input-2/lib/style.css";
+
 import "./App.css";
 
 const ReservationForm = () => {
