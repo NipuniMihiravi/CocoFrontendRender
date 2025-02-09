@@ -47,9 +47,7 @@ const App = () => {
     };
   }, [location.pathname]); // Re-run effect when route changes
 
-  const toggleMenu = () => {
-    setMenuOpen(!isMenuOpen);
-  };
+
 
   const toggleMenu = () => {
     setMenuOpen(!isMenuOpen);
