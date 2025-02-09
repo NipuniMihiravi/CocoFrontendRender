@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { NavLink, BrowserRouter as Router, Route, Routes, Link, Navigate, useLocation } from 'react-router-dom';
 import './components/Home/App.css';
+import 'react-phone-input-2/lib/style.css';
 
 import CoverImage from './components/Home/CoverImage';
 import Gallery from './components/Home/Gallery';
