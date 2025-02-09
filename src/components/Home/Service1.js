@@ -6,21 +6,27 @@ const Service1 = () => {
   // Define the services and their corresponding images
   const services = [
     'Day Outing',
-    'Pre Shooting',
-    'Wedding Event Celebrations',
+    'Dinner Package',
+    'Auvrudu Celebration',
+    'Wedding Events Celebrations',
     'Birthday Party Celebrations',
-    'Office Get Togethers',
+    'Special Events Celebrations',
+    'Co-operate Events',
+    'Photo Shoot',
     'Accommodation',
   ];
 
-  // Define the images for each service, using process.env.PUBLIC_URL
+  // Define the images for each service
   const serviceImages = {
-    'Day Outing': `${process.env.PUBLIC_URL}/images/pool.jpg`,
-    'Pre Shooting': `${process.env.PUBLIC_URL}/images/pre1.jpeg`,
-    'Wedding Event Celebrations': `${process.env.PUBLIC_URL}/images/coco6.jpeg`,
-    'Birthday Party Celebrations': `${process.env.PUBLIC_URL}/images/birthday.jpg`,
-    'Office Get Togethers': `${process.env.PUBLIC_URL}/images/company.jpg`,
-    'Accommodation': `${process.env.PUBLIC_URL}/images/Room.jpeg`,
+    'Day Outing': '/images/pool.jpg',
+    'Dinner Package': '/images/night.jpeg',
+    'Auvrudu Celebration': '/images/soecial2.jpg',
+    'Wedding Events Celebrations': '/images/pree1.jpeg',
+    'Birthday Party Celebrations': '/images/weddd.jpeg',
+    'Special Events Celebrations': '/images/pre1.jpeg',
+    'Co-operate Events': '/images/company.jpg',
+    'Photo Shoot': '/images/room2.jpeg',
+    'Accommodation': '/images/birth23.jpeg',
   };
 
   const [selectedServiceIndex, setSelectedServiceIndex] = useState(0);

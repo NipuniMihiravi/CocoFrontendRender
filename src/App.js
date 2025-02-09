@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { NavLink, BrowserRouter as Router, Route, Routes, Link, Navigate } from 'react-router-dom';
+import { NavLink, BrowserRouter as Router, Route, Routes, Link, Navigate, useLocation } from 'react-router-dom';
 import './components/Home/App.css';
 
 import CoverImage from './components/Home/CoverImage';
@@ -22,24 +22,34 @@ import MenuTable from './components/Home/MenuTable';
 import Offer from './components/Home/Offer';
 
 const App = () => {
-  //const navigate = useNavigate();
   const [isMenuOpen, setMenuOpen] = useState(false);
+  const location = useLocation(); // Get current route location
 
   useEffect(() => {
     const handleScroll = () => {
       const navbar = document.querySelector('.navbar');
-      if (window.scrollY > 0) {
-        navbar.classList.add('scrolled');
-      } else {
-        navbar.classList.remove('scrolled');
+      if (navbar) {
+        if (window.scrollY > 0) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
       }
     };
 
     window.addEventListener('scroll', handleScroll);
+
+    // Trigger handleScroll immediately to apply the effect on page load
+    handleScroll();
+
     return () => {
       window.removeEventListener('scroll', handleScroll);
     };
-  }, []);
+  }, [location.pathname]); // Re-run effect when route changes
+
+  const toggleMenu = () => {
+    setMenuOpen(!isMenuOpen);
+  };
 
   const toggleMenu = () => {
     setMenuOpen(!isMenuOpen);
@@ -113,8 +123,9 @@ const App = () => {
 
 const AppWrapper = () => (
   <Router>
+    <ScrollToTop />
     <App />
   </Router>
 );
 
-export default AppWrapper;
+export default AppWrapper
