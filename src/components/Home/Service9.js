@@ -41,7 +41,7 @@ const Service9 = () => {
                             </div>
                         </td>
                         <td className="content-column">
-                            <h2>Birthday Event Celebrations</h2>
+                            <h2>Birthday Events Celebrations</h2>
                             <p>At CocoLoco, we turn your birthday celebration into a remarkable event with our vibrant and picturesque outdoor venue. Whether you're celebrating with a small group of close friends or hosting a grand gathering, our stunning poolside and garden views set the perfect scene for an unforgettable experience.</p>
                             <p>Our team is dedicated to making your special day extraordinary. From personalized decorations to delicious catering options, we work with you to bring your vision to life, ensuring every moment is filled with joy and laughter.</p>
 

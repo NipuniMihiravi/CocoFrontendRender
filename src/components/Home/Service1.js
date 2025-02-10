@@ -6,8 +6,8 @@ const Service1 = () => {
   // Define the services and their corresponding images
   const services = [
     'Day Outing',
-    'Dinner Package',
-    'Auvrudu Celebration',
+    'Dinner Outing',
+    'Auvrudu Celebrations',
     'Wedding Events Celebrations',
     'Birthday Events Celebrations',
     'Special Events Celebrations',
@@ -19,8 +19,8 @@ const Service1 = () => {
   // Define the images for each service
   const serviceImages = {
     'Day Outing': '/images/pool.jpg',
-    'Dinner Package': '/images/night.jpeg',
-    'Auvrudu Celebration': '/images/soecial2.jpg',
+    'Dinner Outing': '/images/night.jpeg',
+    'Auvrudu Celebrations': '/images/soecial2.jpg',
     'Wedding Events Celebrations': '/images/pree1.jpeg',
     'Birthday Events Celebrations': '/images/weddd.jpeg',
     'Special Events Celebrations': '/images/pre1.jpeg',
@@ -52,7 +52,7 @@ const Service1 = () => {
       navigate('/Dayouting'); // Navigate to Day Outing page
       } else if (service === 'Dinner Outing') {
             navigate('/dinnerouting'); // Navigate to Day Outing page
-             } else if (service === 'Auvrudu Celebration') {
+             } else if (service === 'Auvrudu Celebrations') {
                         navigate('/special'); // Navigate to Day Outing page
                         } else if (service === 'Special Events Celebrations') {
                                                 navigate('/special'); // Navigate to Day Outing page

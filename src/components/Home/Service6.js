@@ -41,7 +41,7 @@ const Service3 = () => {
                             </div>
                         </td>
                         <td className="content-column">
-                            <h2>Pre Shoot Location</h2>
+                            <h2>Photo Shoot</h2>
                             <p>At Cocoloco Garden, we proudly offer our picturesque location for all your pre-shoot needs. Whether you're planning a bridal shoot, a pre-wedding shoot, a birthday photoshoot,
                              or capturing any other special moment, our entire garden is at your disposal to create stunning memories..</p>
                              <p>For more information about our pre-shoot packages and to explore the options we offer, please don’t hesitate to contact us. Click the link below to discover the details and book your pre-shoot at Cocoloco Garden today!</p>

@@ -41,7 +41,7 @@ const Service8 = () => {
                             </div>
                         </td>
                         <td className="content-column">
-                            <h2>Day Out With Cocoloco</h2>
+                            <h2>Dinner Outing With Cocoloco</h2>
                             <p>At Cocoloco, we offer exclusive day outing packages designed to cater to all types of gatherings, whether it's an office retreat, a family get-together, or any special occasion. Our night packages are thoughtfully crafted to ensure everyone has a memorable and enjoyable experience.</p>
                             <p>Each package includes a refreshing welcome drink to kick off your day, followed by a delicious buffet tailored to your preferences. As the day winds down, perfect for unwinding after your activities. For those looking to cool off, our pool is open to all guests, offering a refreshing escape in the midst of our lush surroundings.</p>
 
