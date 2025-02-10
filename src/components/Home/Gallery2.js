@@ -6,7 +6,7 @@ import Footer from './Footer';
 const Gallery2 = () => {
   const [activeForm, setActiveForm] = useState('Wedding Events');
   const [images, setImages] = useState([]);
-  const API_URL = 'https://cocobackendrender.onrender.com/api/gallery'; // Fixed API_URL
+  const API_URL = 'https://cocobackendrender.onrender.com/gallery'; // Fixed API_URL
 
   // Fetch images based on the active form (category)
   const fetchImages = async () => {
