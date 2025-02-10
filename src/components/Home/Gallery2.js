@@ -6,15 +6,16 @@ import Footer from './Footer';
 const Gallery2 = () => {
   const [activeForm, setActiveForm] = useState('Wedding Events');
   const [images, setImages] = useState([]);
-  const API_URL = 'https://cocobackendrender.onrender.com/api/gallery';
+  const API_URL = 'https://cocobackendrender.onrender.com/api/gallery'; // Fixed API_URL
 
   // Fetch images based on the active form (category)
   const fetchImages = async () => {
     try {
-      const response = await axios.get(`${API_URL}`, { params: { name: activeForm } });
-      console.log('Response Data:', response.data); // For debugging purposes
+      const response = await axios.get(API_URL, { params: { name: activeForm } }); // Send activeForm as a query parameter
+      console.log('Response Data:', response.data); // Debugging API response
 
       if (response.data && Array.isArray(response.data.images)) {
+        console.log('Image Data:', response.data.images); // Log images array
         setImages(response.data.images);
       } else {
         console.error('Unexpected response format:', response.data);
@@ -68,17 +69,18 @@ const Gallery2 = () => {
             {images.length > 0 ? (
               <ul className="image-grid">
                 {images.map((imageData, index) => {
-                  // Check if imageData is a URL or base64
-                  const isBase64 = imageData.startsWith('data:image');
-                  const imgSrc = isBase64 ? imageData : `data:image/jpeg;base64,${imageData}`;
+                  let imgSrc;
+
+                  // Check if the image is already a valid URL or base64
+                  if (imageData.startsWith('data:image') || imageData.startsWith('http')) {
+                    imgSrc = imageData;
+                  } else {
+                    imgSrc = `data:image/jpeg;base64,${imageData}`;
+                  }
 
                   return (
                     <li key={index} className="galleries-image-item">
-                      <img
-                        src={imgSrc}
-                        alt={`Gallery Image ${index + 1}`}
-                        className="galleries-image"
-                      />
+                      <img src={imgSrc} alt={`Gallery Image ${index + 1}`} className="galleries-image" />
                     </li>
                   );
                 })}
