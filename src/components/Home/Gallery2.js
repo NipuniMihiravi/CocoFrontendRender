@@ -11,7 +11,7 @@ const Gallery2 = () => {
   // Fetch images based on the active form (category)
   const fetchImages = async () => {
     try {
-      const response = await axios.get(`${API_URL}/search`, { params: { name: activeForm } });
+      const response = await axios.get(`${API_URL}`, { params: { name: activeForm } });
       console.log('Response Data:', response.data); // For debugging purposes
 
       if (response.data && Array.isArray(response.data.images)) {
