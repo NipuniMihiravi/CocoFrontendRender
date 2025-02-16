@@ -725,6 +725,7 @@ margin-top:50px;
         font-size: 12px; /* Further decrease for mobile */
     }
 }
+
  /*facility1*/
  /* Styling for the facility section */
 .facility-section {
@@ -897,6 +898,7 @@ margin-top:50px;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
+
 /* Header styling */
 .gallery-header h1 {
     font-size: 26px;
@@ -1514,13 +1516,22 @@ margin-top:50px;
 
   }
 
-  .input {
+  .input{
     width: 90%; /* Use full width of container */
     padding: 10px; /* Increase padding for better readability */
     margin-bottom: 15px; /* Add space between inputs and rows */
     border-radius: 5px;
     border: 3px solid #2E8B57;
   }
+
+
+     .PhoneInput{
+      width: 90%; /* Use full width of container */
+      padding: 10px; /* Increase padding for better readability */
+      margin-bottom: 15px; /* Add space between inputs and rows */
+      border-radius: 5px;
+      border: 3px solid #2E8B57;
+    }
 
   textarea {
     width: 100%;
@@ -1765,6 +1776,16 @@ margin-top:50px;
        padding: 20px;
        text-align: center;
    }
+   .image-gallery1-heading {
+     font-size: 18px !important; /* Adjust the size of the text */
+     font-weight: bold; /* Make the text bold */
+     color:#006400 !important;
+   }
+    .image-gallery1-heading3 {
+        font-size: 15px !important; /* Adjust the size of the text */
+        font-weight: bold; /* Make the text bold */
+        color: black !important;
+      }
 
    .image-gallery1-package {
        display: flex;
@@ -1772,6 +1793,81 @@ margin-top:50px;
        justify-content: center;
        gap: 30px;
    }
+   .gallery-item {
+     position: relative;
+     width: 100%;
+     max-width: 300px;
+     margin: 15px;
+     border: 2px solid #ddd;
+     border-radius: 8px;
+     overflow: hidden;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+   }
+   .image-gallery1-button {
+       border: none;
+       background: none;
+       cursor: pointer;
+       display: inline-block;
+       padding: 10px;
+       border-radius: 10px;
+       transition: transform 0.3s ease, box-shadow 0.3s ease;
+   }
+
+   .image-gallery1-button img {
+       width: 100%; /* Adjust width to fit container */
+       max-width: 300px; /* Ensures image doesn't get too large */
+       height: auto;
+       border-radius: 10px;
+       transition: opacity 0.3s ease-in-out;
+   }
+
+   .image-gallery1-button:hover {
+       transform: scale(1.05); /* Slight zoom effect */
+       box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+   }
+
+   .image-gallery1-button img:hover {
+       opacity: 0.85; /* Slight dimming effect on hover */
+   }
+
+
+.package-reservation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%; /* Ensures centering within parent */
+    height:100px;
+}
+
+/* Style for the reservation button */
+.reservations-button {
+   background-color: #317873;
+       border: 3px solid #71BC78;
+       padding: 10px 20px;
+       font-size: 13px;
+       cursor: pointer;
+       display: block;
+       margin: 0 auto; /* Center the button */
+       align-items: center;
+       height:50px;
+}
+
+/* Hover effect */
+.reservations-button:hover {
+   background-color: #006A4E; /* Darker background on hover */
+       border-color: #8FBC8B; /* Darker border on hover */
+}
+
+/* Fix for text inside the button */
+.image-gallery1-heading2 {
+    margin: 0;
+    color: white !important;
+    font-weight: bold;
+    align-items: center;
+}
+
+
 
    /* Responsive Design */
 
@@ -2722,6 +2818,7 @@ select:disabled {
   box-shadow: 0 0 5px rgba(0, 123, 255, 0.5) !important;
 }
 
+
 /*service extra*/
 .wedding-package-container {
     display: flex;
@@ -2831,6 +2928,10 @@ select:disabled {
         max-width: 100%; /* Full width for small screens */
     }
 }
+
+
+
+
 
 
 
