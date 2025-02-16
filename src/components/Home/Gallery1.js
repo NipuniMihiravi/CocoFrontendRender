@@ -4,18 +4,21 @@ import './App.css'; // Custom CSS for styling the image gallery
 const Gallery1 = () => {
     // Manually defined images instead of fetching from a database
     const images = [
-        { imageData: "/images/shoot15.jpeg" },
-        { imageData: "/images/coco2.jpeg" },
-        { imageData: "/images/bride.jpg" },
-        { imageData: "/images/celebration.jpg" },// Replace with the actual path or URL
-        { imageData: "/images/shoot12.jpeg" },
-        { imageData: "/images/shoot10.jpeg" },
-        { imageData: "/images/pacl6.jpeg" }, // Replace with the actual path or URL
-                { imageData: "/images/shoot9.jpeg" },
-                { imageData: "/images/shoot2.jpeg" },
-                 { imageData: "/images/coco4.jpeg" },
-                 { imageData: "/images/pre1.jpeg" },
-                                { imageData: "/images/shoot8.jpeg" },
+      { imageData: "/images/shoot15.jpeg" },
+             { imageData: "/images/coco2.jpeg" },
+             { imageData: "/images/bride.jpg" },
+             { imageData: "/images/celebration.jpg" },// Replace with the actual path or URL
+             { imageData: "/images/shoot12.jpeg" },
+             { imageData: "/images/shoot10.jpeg" },
+             { imageData: "/images/pacl6.jpeg" }, // Replace with the actual path or URL
+                     { imageData: "/images/shoot9.jpeg" },
+                     { imageData: "/images/shoot2.jpeg" },
+                      { imageData: "/images/coco4.jpeg" },
+                      { imageData: "/images/G3.jpg" },
+                      { imageData: "/images/G7.jpg" },
+                      { imageData: "/images/image12.jpeg" },
+                      { imageData: "/images/image13.jpeg" },
+                                     { imageData: "/images/shoot8.jpeg" },
         // Add more images as needed
     ];
 

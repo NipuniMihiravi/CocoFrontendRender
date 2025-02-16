@@ -6,27 +6,29 @@ const Service1 = () => {
   // Define the services and their corresponding images
   const services = [
     'Day Outing',
-    'Dinner Outing',
-    'Auvrudu Celebrations',
+    'Dinner Package',
+    'Auvrudu Celebration',
     'Wedding Events Celebrations',
-    'Birthday Events Celebrations',
+    'Birthday Party Celebrations',
     'Special Events Celebrations',
     'Co-operate Events',
+    'Get To Gathers',
     'Photo Shoot',
     'Accommodation',
   ];
 
   // Define the images for each service
   const serviceImages = {
-    'Day Outing': '/images/pool.jpg',
-    'Dinner Outing': '/images/night.jpeg',
-    'Auvrudu Celebrations': '/images/soecial2.jpg',
-    'Wedding Events Celebrations': '/images/pree1.jpeg',
-    'Birthday Events Celebrations': '/images/weddd.jpeg',
-    'Special Events Celebrations': '/images/pre1.jpeg',
-    'Co-operate Events': '/images/company.jpg',
-    'Photo Shoot': '/images/room2.jpeg',
-    'Accommodation': '/images/birth23.jpeg',
+     'Day Outing': '/images/pool.jpg',
+        'Dinner Package': '/images/night.jpeg',
+        'Auvrudu Celebration': '/images/soecial2.jpg',
+        'Wedding Events Celebrations': '/images/pree1.jpeg',
+        'Birthday Party Celebrations': '/images/weddd.jpeg',
+        'Special Events Celebrations': '/images/pre1.jpeg',
+        'Co-operate Events': '/images/company.jpg',
+        'Get To Gathers': '/images/pacl7.jpeg',
+        'Photo Shoot': '/images/room2.jpeg',
+        'Accommodation': '/images/birth23.jpeg',
   };
 
   const [selectedServiceIndex, setSelectedServiceIndex] = useState(0);
@@ -62,6 +64,8 @@ const Service1 = () => {
       navigate('/birthday'); // Navigate to Birthday Party Celebrations page
     } else if (service === 'Co-Operate Events') {
       navigate('/cooperate'); // Navigate to Office Get Togethers page
+      } else if (service === 'Get To Gathers') {
+            navigate('/cooperate'); // Navigate to Office Get Togethers page
     } else if (service === 'Accommodation') {
       navigate('/Accommodation'); // Navigate to Accommodation page
     }

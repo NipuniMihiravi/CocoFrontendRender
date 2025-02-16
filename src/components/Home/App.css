@@ -600,13 +600,16 @@ margin-top:50px;
 /* Styling for the service section */
 /* Styling for the service section */
 .service-section {
-    padding: 40px;
-    background-color: #f5f5f5;
+    display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 50px 0;
 }
 
 .section-container {
     max-width: 1200px;
-    margin: 0 auto;
+    width: 100%;
+      text-align: center;
 }
 
 .section-header {
@@ -619,45 +622,51 @@ margin-top:50px;
 }
 
 .service-row {
-    display: flex;
-    flex-direction: row;
-    gap: 40px;
-    flex-wrap: wrap; /* Allow wrapping for responsiveness */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+      margin-top: 30px;
 }
 
 .service-image-column {
-    flex: 1;
+  flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px;
+    min-width: 300px; /* Set a minimum width */
 }
 
 .service-image {
-    width: 100%;
-    max-height: 400px; /* Set a max-height for smaller devices */
-    border-radius: 10px;
-    object-fit: cover; /* Ensure the image covers the area without distortion */
+    max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      object-fit: cover;
 }
 
 /* Rectangles column styling */
 .service-rectangles-column {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 15px;
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Two equal columns */
+  gap: 15px; /* Space between buttons */
+  min-width: 300px;
 }
 
 .service-rectangle {
     background-color: #8A9A5B;
-    color: white;
     padding: 20px;
     text-align: center;
     font-size: 15px;
     border-radius: 10px;
     transition: background-color 0.3s ease;
     cursor: pointer;
+     color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      text-align: center;
     font-family: "Poppins", sans-serif;
 }
 
@@ -716,7 +725,6 @@ margin-top:50px;
         font-size: 12px; /* Further decrease for mobile */
     }
 }
-
  /*facility1*/
  /* Styling for the facility section */
 .facility-section {
@@ -837,20 +845,30 @@ margin-top:50px;
 /* General container styling */
 /* General container styling */
 .gallery-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Responsive grid */
     gap: 20px;
     padding: 20px;
     margin-top: 50px;
+    justify-content: center;
 }
 
-/* Image wrapper for larger screens (desktop) */
+/* Image wrapper ensuring uniformity */
 .image-wrapperr {
-    flex-basis: calc(25% - 20px); /* 4 images per row */
-    max-width: 300px;
+    width: 100%;
+    max-width: 300px; /* Prevents overly large images */
+    height: 300px; /* Ensures all images are the same height */
+    overflow: hidden; /* Prevents image overflow */
+    border-radius: 10px; /* Optional: Adds rounded corners */
 }
 
+/* Ensure images fit well */
+.image-wrapperr img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures uniform sizing without distortion */
+    border-radius: 10px; /* Matches wrapper for a smooth look */
+}
 /* Responsive adjustments */
 @media (max-width: 1024px) {
     .image-wrapperr {
@@ -879,7 +897,6 @@ margin-top:50px;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
-
 /* Header styling */
 .gallery-header h1 {
     font-size: 26px;
