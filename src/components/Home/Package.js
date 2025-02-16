@@ -13,8 +13,7 @@ const Package = () => {
         <div>
             <CoverImageFive />
             <PackageDetails />
-            <PackageDetails2 />
-            <Menu />
+
 
             <Footer/>
 
