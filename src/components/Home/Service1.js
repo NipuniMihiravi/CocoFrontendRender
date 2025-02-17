@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom'; // Import useNavigate for navigation
 import './App.css'; // Import corresponding CSS for styling
 
-Modal.setAppElement('#root');
 
 const Service1 = () => {
   // Define the services and their corresponding images
