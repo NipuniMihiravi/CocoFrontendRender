@@ -2930,13 +2930,14 @@ select:disabled {
 }
 
 .about-header-service {
-  font-size: 30px;
+  font-size: 26px;
   letter-spacing: 0.01125rem;
     color:#008080;
     text-align: center;
     margin-bottom:80px;
     weight:bold;
     font-family: "Poppins", sans-serif;
+    text-transform: uppercase;
 }
 
 /* Basic styling for the image grid container */
@@ -3161,6 +3162,7 @@ select:disabled {
     padding: 20px;
     background-color: #EDEADE; /* Light background for better visibility */
     margin-right: 50px; /* Ensure the right margin is applied */
+    margin-bottom:50px;
 }
 
 
@@ -3193,6 +3195,7 @@ select:disabled {
         weight:bold;
         font-family: "Poppins", sans-serif;
         margin-bottom:30px;
+
 }
 .about-subheader-service2 {
     font-size: 20px;
@@ -3222,7 +3225,7 @@ select:disabled {
     font-size: 15px;
          letter-spacing: 0.01125rem;
            color: gray; /* Change font color to gray */
-           line-height: 1.75; /* Set line spacing to 1.5 */
+           line-height: 1.5; /* Set line spacing to 1.5 */
            text-align: left; /* Justify the text */
            margin-right:20px;
 }

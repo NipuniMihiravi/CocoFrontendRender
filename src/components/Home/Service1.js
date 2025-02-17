@@ -49,23 +49,23 @@ const Service1 = () => {
   // Handle button click and navigate to different routes based on service clicked
   const handleRectangleClick = (service) => {
     if (service === 'Wedding Events Celebrations') {
-      navigate('/Wedding'); // Navigate to Wedding page
+      navigate('/wedding'); // Navigate to Wedding page
     } else if (service === 'Spend the Day - Morning') {
-      navigate('/Dayouting'); // Navigate to Day Outing page
+      navigate('/dayouting'); // Navigate to Day Outing page
       } else if (service === 'Spend the Day - Evening') {
             navigate('/dayouting'); // Navigate to Day Outing page
              } else if (service === 'Auvrudu Celebrations') {
-                        navigate('/special'); // Navigate to Day Outing page
+                        navigate('/awrudhu'); // Navigate to Day Outing page
                         } else if (service === 'Special Events Celebrations') {
                                                 navigate('/special'); // Navigate to Day Outing page
     } else if (service === 'Photo Shoot') {
-      navigate('/Preshoot'); // Navigate to Pre Shooting page
+      navigate('/preshoot'); // Navigate to Pre Shooting page
     } else if (service === 'Birthday Events Celebrations') {
       navigate('/special'); // Navigate to Birthday Party Celebrations page
     } else if (service === 'Co-Operate Events') {
       navigate('/special'); // Navigate to Office Get Togethers page
       } else if (service === 'BYOC') {
-            navigate('/special'); // Navigate to Office Get Togethers page
+            navigate('/byoc'); // Navigate to Office Get Togethers page
     } else if (service === 'Accommodation') {
       navigate('/Accommodation'); // Navigate to Accommodation page
     }

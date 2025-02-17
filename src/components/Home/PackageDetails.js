@@ -2,10 +2,12 @@ import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 import './App.css';
 import Modal from 'react-modal'; // Assuming your CSS file
+import { useNavigate } from 'react-router-dom';
 
 Modal.setAppElement('#root');
 
 const CoverImageFive = () => {
+const navigate = useNavigate(); // Initialize navigate
     // Manually adding details instead of fetching from a database
 
 
