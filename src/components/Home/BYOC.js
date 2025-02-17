@@ -8,12 +8,12 @@ import ReservationForm from './ReservationForm';
 import Footer from './Footer';
 
 
-const Awrudhu = () => {
+const BYOC = () => {
     return (
         <div>
             <CoverImageSecond />
-            <Service11 />
-            <Service11Second />
+            <Service12 />
+            <Service12Second />
 
             <ReservationForm />
 
@@ -23,4 +23,4 @@ const Awrudhu = () => {
     );
 };
 
-export default Awrudhu;
+export default BYOC;
