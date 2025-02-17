@@ -2,12 +2,14 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom'; // Import useNavigate for navigation
 import './App.css'; // Import corresponding CSS for styling
 
+Modal.setAppElement('#root');
+
 const Service1 = () => {
   // Define the services and their corresponding images
   const services = [
     'Spend the Day - Morning',
     'Spend the Day - Evening',
-    'Auvrudu Celebration',
+    'Auvrudu Celebrations',
     'Wedding Events Celebrations',
     'Birthday Party Celebrations',
     'Special Events Celebrations',
@@ -21,7 +23,7 @@ const Service1 = () => {
   const serviceImages = {
      'Spend the Day - Morning': '/images/pool.jpg',
         'Spend the Day - Evening': '/images/night.jpeg',
-        'Auvrudu Celebration': '/images/soecial2.jpg',
+        'Auvrudu Celebrations': '/images/soecial2.jpg',
         'Wedding Events Celebrations': '/images/pree1.jpeg',
         'Birthday Party Celebrations': '/images/weddd.jpeg',
         'Special Events Celebrations': '/images/pre1.jpeg',
