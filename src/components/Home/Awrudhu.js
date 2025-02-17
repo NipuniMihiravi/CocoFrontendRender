@@ -13,6 +13,7 @@ const Awrudhu = () => {
         <div>
             <CoverImageSecond />
             <Service11 />
+            <Service11Second />
 
             <ReservationForm />
 
