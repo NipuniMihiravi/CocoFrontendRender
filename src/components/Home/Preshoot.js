@@ -1,6 +1,7 @@
 import React from 'react';
 import CoverImageSecond from './CoverImageSecond';
 import Service6 from './Service6';
+import Service6Second from './Service6Second';
 
 
 
@@ -12,6 +13,7 @@ const Preshoot = () => {
         <div>
             <CoverImageSecond />
             <Service6 />
+            <Service6Second />
 
 
             <Footer/>

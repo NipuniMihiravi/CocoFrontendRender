@@ -7,12 +7,20 @@ const Service3Second = () => {
             <div className="about-events-container2">
                 <div className="about-events-wrapper"> {/* Flexbox container */}
                     <div className="about-events-content2">
-                        <h2 className="about-header-service2">Day Outing Package Details</h2>
+                        <h2 className="about-header-service2">Spend The Day Package Details</h2>
                         <p className="about-events-description2">
-                            Celebrate your <strong>Day Outing </strong> with us! Whether it's a <strong> family gathering, corporate retreat, friends' getaway, or a relaxing day off,</strong>  we’ve got you covered.
-                        </p>
+                            Celebrate your <strong>Spend the Day </strong> with us! Whether it's a <strong> family gathering, corporate retreat, friends' getaway, or a relaxing day off,</strong>  we’ve got you covered.<br/><br/>
+                             </p>
+                        <h2 className="about-subheader-service2">Choose Your Preferred Time Slot:</h2>
+                                                <ul className="about-events-list2">
+                                              <li>  🌞 Day Package – 9 AM to 5 PM</li>
+                                                <li>🌙 Night Package – 6 PM to 11 PM</li>
+                                              <li>  (Timings can be discussed based on your requirements.)</li>
+                                              </ul>
+
 
                         <ul className="about-events-list2">
+                        <h2 className="about-subheader-service2">Exclusive Package Includes:</h2>
                             <li>- Minimum Pax: <strong>15 persons (weekday) and 25 persons (weekend)</strong></li>
                             <li>- Complimentary <strong>Welcome Drink</strong> for all guests</li>
                             <li>- <strong>Compulsory Room</strong> for your comfort and privacy</li>

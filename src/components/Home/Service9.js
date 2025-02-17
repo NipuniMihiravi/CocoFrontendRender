@@ -11,37 +11,18 @@ const Service9 = () => {
     };
 
     return (
-        <div className="table-container">
-            <table className="service-table">
-                <tbody>
-                    <tr>
-                        <td className="image2-column">
-                            <div className="image2-grid">
-                                {/* Render four different images manually */}
-                                <img
-                                    src={`${process.env.PUBLIC_URL}/images/dayout1.jpg`}
-                                    className="service2-image"
-                                    alt="Night Out Event 1"
-                                />
-                                <img
-                                    src={`${process.env.PUBLIC_URL}/images/dayout2.jpg`}
-                                    className="service2-image"
-                                    alt="Night Out 2"
-                                />
-                                <img
-                                    src={`${process.env.PUBLIC_URL}/images/dayout3.jpg`}
-                                    className="service2-image"
-                                    alt="Night Out 3"
-                                />
-                                <img
-                                    src={`${process.env.PUBLIC_URL}/images/dayout4.jpg`}
-                                    className="service2-image"
-                                    alt="Night Out 4"
-                                />
-                            </div>
-                        </td>
-                        <td className="content-column">
-                            <h2>Birthday Events Celebrations</h2>
+     <div className="about-events-container">
+                    {/* First table for images and content */}
+                    <div className="about-events-grid">
+                    <div className="about-events-images">
+                                     <img src="/images/dayout1.jpg" alt="about" />
+                                     <img src="/images/dayout2.jpg" alt="about" />
+                                     <img src="/images/dayout3.jpg" alt="about" />
+                                     <img src="/images/dayout4.jpg" alt="about" />
+                                   </div>
+
+                        <div className="about-events-content">
+                           <h2 className="about-header-service">Birthday Event</h2>
                             <p>At CocoLoco, we turn your birthday celebration into a remarkable event with our vibrant and picturesque outdoor venue. Whether you're celebrating with a small group of close friends or hosting a grand gathering, our stunning poolside and garden views set the perfect scene for an unforgettable experience.</p>
                             <p>Our team is dedicated to making your special day extraordinary. From personalized decorations to delicious catering options, we work with you to bring your vision to life, ensuring every moment is filled with joy and laughter.</p>
 

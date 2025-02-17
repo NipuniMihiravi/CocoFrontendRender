@@ -5,8 +5,8 @@ import './App.css'; // Import corresponding CSS for styling
 const Service1 = () => {
   // Define the services and their corresponding images
   const services = [
-    'Day Outing',
-    'Dinner Package',
+    'Spend the Day - Morning',
+    'Spend the Day - Evening',
     'Auvrudu Celebration',
     'Wedding Events Celebrations',
     'Birthday Party Celebrations',
@@ -19,8 +19,8 @@ const Service1 = () => {
 
   // Define the images for each service
   const serviceImages = {
-     'Day Outing': '/images/pool.jpg',
-        'Dinner Package': '/images/night.jpeg',
+     'Spend the Day - Morning': '/images/pool.jpg',
+        'Spend the Day - Evening': '/images/night.jpeg',
         'Auvrudu Celebration': '/images/soecial2.jpg',
         'Wedding Events Celebrations': '/images/pree1.jpeg',
         'Birthday Party Celebrations': '/images/weddd.jpeg',
@@ -50,10 +50,10 @@ const Service1 = () => {
   const handleRectangleClick = (service) => {
     if (service === 'Wedding Events Celebrations') {
       navigate('/Wedding'); // Navigate to Wedding page
-    } else if (service === 'Day Outing') {
+    } else if (service === 'Spend the Day - Morning') {
       navigate('/Dayouting'); // Navigate to Day Outing page
-      } else if (service === 'Dinner Outing') {
-            navigate('/dinnerouting'); // Navigate to Day Outing page
+      } else if (service === 'Spend the Day - Evening') {
+            navigate('/dayouting'); // Navigate to Day Outing page
              } else if (service === 'Auvrudu Celebrations') {
                         navigate('/special'); // Navigate to Day Outing page
                         } else if (service === 'Special Events Celebrations') {
@@ -61,11 +61,11 @@ const Service1 = () => {
     } else if (service === 'Photo Shoot') {
       navigate('/Preshoot'); // Navigate to Pre Shooting page
     } else if (service === 'Birthday Events Celebrations') {
-      navigate('/birthday'); // Navigate to Birthday Party Celebrations page
+      navigate('/special'); // Navigate to Birthday Party Celebrations page
     } else if (service === 'Co-Operate Events') {
-      navigate('/cooperate'); // Navigate to Office Get Togethers page
+      navigate('/special'); // Navigate to Office Get Togethers page
       } else if (service === 'Get To Gathers') {
-            navigate('/cooperate'); // Navigate to Office Get Togethers page
+            navigate('/special'); // Navigate to Office Get Togethers page
     } else if (service === 'Accommodation') {
       navigate('/Accommodation'); // Navigate to Accommodation page
     }

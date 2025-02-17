@@ -22,9 +22,9 @@ const Service3 = () => {
                                </div>
 
                         <div className="about-events-content">
-                            <h2 className="about-header-service">Day Outing With Cocoloco</h2>
+                            <h2 className="about-header-service">Spend The Day At Cocoloco</h2>
                             <p className="about-events-description">
-                            <p>At Cocoloco, we offer exclusive day outing packages designed to cater to all types of gatherings, whether it's an office retreat, a family get-together, or any special occasion. Our day and night packages are thoughtfully crafted to ensure everyone has a memorable and enjoyable experience.</p>
+                            <p>At Cocoloco, we offer exclusive spend the day packages designed to cater to all types of gatherings, whether it's an office retreat, a family get-together, or any special occasion. Our day and night packages are thoughtfully crafted to ensure everyone has a memorable and enjoyable experience.</p>
                             <p>Each package includes a refreshing welcome drink to kick off your day, followed by a delicious buffet tailored to your preferences. As the day winds down, enjoy a relaxing evening coffee, perfect for unwinding after your activities. For those looking to cool off, our pool is open to all guests, offering a refreshing escape in the midst of our lush surroundings.</p>
                             </p>
                             <button className="service-button" onClick={handleNavigate}>
