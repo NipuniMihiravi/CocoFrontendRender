@@ -20,13 +20,13 @@ const Service1 = () => {
 
   // Define the images for each service
   const serviceImages = {
-     'Spend the Day - Morning': '/images/pool.jpg',
-        'Spend the Day - Evening': '/images/night.jpeg',
-        'Auvrudu Celebrations': '/images/soecial2.jpg',
-        'Wedding Events Celebrations': '/images/pree1.jpeg',
-        'Birthday Party Celebrations': '/images/weddd.jpeg',
-        'Special Events Celebrations': '/images/pre1.jpeg',
-        'Co-operate Events': '/images/company.jpg',
+     'Spend the Day - Morning': '/images/pool.webp',
+        'Spend the Day - Evening': '/images/night.webp',
+        'Auvrudu Celebrations': '/images/soecial2.webp',
+        'Wedding Events Celebrations': '/images/pree1.webp',
+        'Birthday Party Celebrations': '/images/weddd.webp',
+        'Special Events Celebrations': '/images/pre1.webp',
+        'Co-operate Events': '/images/company.webp',
         'BYOC': '/images/pacl7.jpeg',
         'Photo Shoot': '/images/room2.jpeg',
         'Accommodation': '/images/birth23.jpeg',

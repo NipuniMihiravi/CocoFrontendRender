@@ -15,10 +15,10 @@ const Service3 = () => {
             {/* First table for images and content */}
             <div className="about-events-grid">
             <div className="about-events-images">
-                             <img src="/images/special4.jpg" alt="about" />
-                             <img src="/images/soecial2.jpg" alt="about" />
-                             <img src="/images/special3.jpg" alt="about" />
-                             <img src="/images/special1.jpg" alt="about" />
+                             <img src="/images/special4.webp" alt="about" />
+                             <img src="/images/soecial2.webp" alt="about" />
+                             <img src="/images/special3.webp" alt="about" />
+                             <img src="/images/special1.webp" alt="about" />
                            </div>
 
                             <div className="about-events-content">

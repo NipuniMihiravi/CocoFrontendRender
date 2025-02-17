@@ -15,10 +15,10 @@ const Service9 = () => {
                     {/* First table for images and content */}
                     <div className="about-events-grid">
                     <div className="about-events-images">
-                                     <img src="/images/dayout1.jpg" alt="about" />
-                                     <img src="/images/dayout2.jpg" alt="about" />
-                                     <img src="/images/dayout3.jpg" alt="about" />
-                                     <img src="/images/dayout4.jpg" alt="about" />
+                                     <img src="/images/dayout1.webp" alt="about" />
+                                     <img src="/images/dayout2.webp" alt="about" />
+                                     <img src="/images/dayout3.webp" alt="about" />
+                                     <img src="/images/dayout4.webp" alt="about" />
                                    </div>
 
                         <div className="about-events-content">

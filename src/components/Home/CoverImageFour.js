@@ -7,7 +7,7 @@ const CoverImageFour = () => {
             <div className="image4-containerr">
                 {/* Correct placement of className and closing tag */}
                 <img
-                    src={`${process.env.PUBLIC_URL}/images/shoot13.jpeg`}
+                    src={`${process.env.PUBLIC_URL}/images/shoot13.webp`}
                     alt="about"
                     className="image4-containerr img"
                 />

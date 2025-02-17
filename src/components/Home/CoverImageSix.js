@@ -12,7 +12,7 @@ const CoverImageSix = () => {
                             <td className="contact-image-container">
                                 <div className="image-contact-package">
                                     <img
-                                        src={`${process.env.PUBLIC_URL}/images/ser1.jpg`} alt="cocoloco garden"
+                                        src={`${process.env.PUBLIC_URL}/images/ser1.webp`} alt="cocoloco garden"
                                         className="contact-image"
                                     />
                                 </div>

@@ -12,9 +12,9 @@ const CoverImage = () => {
     useEffect(() => {
         // Hard-coded image paths instead of base64 data
         const hardCodedImages = [
-            { imageData: "/images/newjpg_edited.jpg" }, // Replace with the actual paths to your images
-            { imageData: "/images/new5_edited.jpg" },
-            { imageData: "/images/new2_edited.jpg" },
+            { imageData: "/images/serv4.webp" }, // Replace with the actual paths to your images
+            { imageData: "/images/new2.webp" },
+            { imageData: "/images/cover5.webp" },
 
         ];
 

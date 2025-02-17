@@ -7,10 +7,10 @@ const About1 = () => {
       <div className="about-grid">
         {/* First section: Images */}
      <div className="about-images">
-       <img src={`${process.env.PUBLIC_URL}/images/coco3.jpeg`} alt="about" />
-       <img src={`${process.env.PUBLIC_URL}/images/pacl8.jpeg`} alt="about" />
-       <img src={`${process.env.PUBLIC_URL}/images/wedd2.jpeg`} alt="about" />
-       <img src={`${process.env.PUBLIC_URL}/images/shoot15.jpeg`} alt="about" />
+       <img src={`${process.env.PUBLIC_URL}/images/coco3.webp`} alt="about" />
+       <img src={`${process.env.PUBLIC_URL}/images/pacl8.webp`} alt="about" />
+       <img src={`${process.env.PUBLIC_URL}/images/wedd2.webp`} alt="about" />
+       <img src={`${process.env.PUBLIC_URL}/images/shoot15.webp`} alt="about" />
      </div>
 
         {/* Second section: Content */}

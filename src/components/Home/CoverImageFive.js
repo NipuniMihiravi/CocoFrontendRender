@@ -23,7 +23,7 @@ const CoverImageFive = () => {
                                                     <div className="image-gallery-package">
 
                                                                 <img
-                                                                  src={`${process.env.PUBLIC_URL}/images/04.jpg`} alt="cocoloco garden"
+                                                                  src={`${process.env.PUBLIC_URL}/images/04.webp`} alt="cocoloco garden"
                                                                     className="gallery-image-package" // Apply styling from CSS
                                                                 />
 

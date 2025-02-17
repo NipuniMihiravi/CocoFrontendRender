@@ -19,22 +19,22 @@ const Service8 = () => {
                             <div className="image2-grid">
                                 {/* Render four different images manually */}
                                 <img
-                                    src={`${process.env.PUBLIC_URL}/images/dayout1.jpg`}
+                                    src={`${process.env.PUBLIC_URL}/images/dayout1.webp`}
                                     className="service2-image"
                                     alt="Night Out Event 1"
                                 />
                                 <img
-                                    src={`${process.env.PUBLIC_URL}/images/dayout2.jpg`}
+                                    src={`${process.env.PUBLIC_URL}/images/dayout2.webp`}
                                     className="service2-image"
                                     alt="Night Out 2"
                                 />
                                 <img
-                                    src={`${process.env.PUBLIC_URL}/images/dayout3.jpg`}
+                                    src={`${process.env.PUBLIC_URL}/images/dayout3.webp`}
                                     className="service2-image"
                                     alt="Night Out 3"
                                 />
                                 <img
-                                    src={`${process.env.PUBLIC_URL}/images/dayout4.jpg`}
+                                    src={`${process.env.PUBLIC_URL}/images/dayout4.webp`}
                                     className="service2-image"
                                     alt="Night Out 4"
                                 />

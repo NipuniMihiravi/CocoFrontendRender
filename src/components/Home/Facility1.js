@@ -7,27 +7,27 @@ const Facility1 = () => {
     {
       _id: '1',
       heading: 'SWIMMING POOL',
-      image: `${process.env.PUBLIC_URL}/images/pacl6.jpeg`, // Replace with your base64 image string
+      image: `${process.env.PUBLIC_URL}/images/pacl6.webp`, // Replace with your base64 image string
     },
     {
       _id: '2',
       heading: 'GARDEN AREA',
-      image: `${process.env.PUBLIC_URL}/images/shoot9.jpeg`, // Replace with your base64 image string
+      image: `${process.env.PUBLIC_URL}/images/shoot9.webp`, // Replace with your base64 image string
     },
     {
       _id: '3',
       heading: 'BAR AREA',
-      image: `${process.env.PUBLIC_URL}/images/pacl8.jpeg`, // Replace with your base64 image string
+      image: `${process.env.PUBLIC_URL}/images/pacl8.webp`, // Replace with your base64 image string
     },
     {
       _id: '4',
       heading: 'ACCOOMMODATION',
-      image: `${process.env.PUBLIC_URL}/images/accomadation.jpg`, // Replace with your base64 image string
+      image: `${process.env.PUBLIC_URL}/images/accomadation.webp`, // Replace with your base64 image string
     },
     {
       _id: '5',
       heading: 'FOOD AND BEVERAGE',
-      image: `${process.env.PUBLIC_URL}/images/Food5.jpg`, // Replace with your base64 image string
+      image: `${process.env.PUBLIC_URL}/images/Food5.webp`, // Replace with your base64 image string
     },
   ];
 

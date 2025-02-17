@@ -4,21 +4,21 @@ import './App.css'; // Custom CSS for styling the image gallery
 const Gallery1 = () => {
     // Manually defined images instead of fetching from a database
     const images = [
-      { imageData: "/images/shoot15.jpeg" },
-             { imageData: "/images/coco2.jpeg" },
-             { imageData: "/images/bride.jpg" },
-             { imageData: "/images/celebration.jpg" },// Replace with the actual path or URL
-             { imageData: "/images/shoot12.jpeg" },
-             { imageData: "/images/shoot10.jpeg" },
-             { imageData: "/images/pacl6.jpeg" }, // Replace with the actual path or URL
-                     { imageData: "/images/shoot9.jpeg" },
-                     { imageData: "/images/shoot2.jpeg" },
-                      { imageData: "/images/coco4.jpeg" },
-                      { imageData: "/images/G3.jpg" },
-                      { imageData: "/images/G7.jpg" },
-                      { imageData: "/images/image12.jpeg" },
-                      { imageData: "/images/image13.jpeg" },
-                                     { imageData: "/images/shoot8.jpeg" },
+      { imageData: "/images/shoot15.webp" },
+             { imageData: "/images/coco2.webp" },
+             { imageData: "/images/bride.webp" },
+             { imageData: "/images/celebration.webp" },// Replace with the actual path or URL
+             { imageData: "/images/shoot12.webp" },
+             { imageData: "/images/shoot10.webp" },
+             { imageData: "/images/pacl6.webp" }, // Replace with the actual path or URL
+                     { imageData: "/images/shoot9.webp" },
+                     { imageData: "/images/shoot2.webp" },
+                      { imageData: "/images/coco4.webp" },
+                      { imageData: "/images/G3.webp" },
+                      { imageData: "/images/G7.webp" },
+                      { imageData: "/images/image12.webp" },
+                      { imageData: "/images/image13.webp" },
+                                     { imageData: "/images/shoot8.webp" },
         // Add more images as needed
     ];
 
