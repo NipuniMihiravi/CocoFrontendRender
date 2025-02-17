@@ -131,8 +131,8 @@ const ReservationForm = () => {
               <option value="birthday">Birthday Event</option>
               <option value="special">Special Event</option>
               <option value="auvrudu">Auvrudhu Event</option>
-              <option value="day">Day Outing Event</option>
-              <option value="night">Dinner Event</option>
+              <option value="day">Spend The Day - Morning</option>
+              <option value="night">Spend The Day - Evening</option>
               <option value="cooperate">Co-operate Event</option>
               <option value="shoot">Photo Shoot</option>
               <option value="accommodation">Accommodation</option>

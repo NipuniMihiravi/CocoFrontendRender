@@ -2,6 +2,7 @@ import React from 'react';
 import CoverImageSecond from './CoverImageSecond';
 import Service6 from './Service6';
 import Service6Second from './Service6Second';
+import ReservationForm from './ReservationForm';
 
 
 
@@ -14,6 +15,7 @@ const Preshoot = () => {
             <CoverImageSecond />
             <Service6 />
             <Service6Second />
+            <ReservationForm />
 
 
             <Footer/>
