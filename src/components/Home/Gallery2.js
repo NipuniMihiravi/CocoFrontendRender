@@ -1,46 +1,83 @@
-import React, { useState, useEffect } from 'react';
-import axios from 'axios';
+import React, { useState } from 'react';
 import './App.css';
 import Footer from './Footer';
 
 const Gallery2 = () => {
   const [activeForm, setActiveForm] = useState('Wedding Events');
-  const [images, setImages] = useState([]);
-  const API_URL = 'https://cocobackendrender.onrender.com/gallery'; // Fixed API_URL
 
-  // Fetch images based on the active form (category)
-  const fetchImages = async () => {
-    try {
-      const response = await axios.get(API_URL, { params: { name: activeForm } }); // Send activeForm as a query parameter
-      console.log('Response Data:', response.data); // Debugging API response
+  // Manually added images for each category
+  const galleryImages = {
+    'Wedding Events': [
+      '/images/shoot7.webp',
+      '/images/shoot4.webp',
+      '/images/shoot5.webp',
+      '/images/serv5.webp',
+            '/images/ser3.webp',
+            '/images/ser2.webp',
+             '/images/shoot7.webp',
+                        '/images/coco1.webp',
+                        '/images/bride.webp'
+    ],
+    'Special Events': [
+      '/images/special3.webp',
+      '/images/soecial2.webp',
+      '/images/occation.webp',
+      '/images/birthday.webp',
+            '/images/birth23.webp',
+            '/images/bridetobe.webp'
+    ],
+    'Spend the Day': [
+      '/images/dayout4.webp',
+      '/images/dayout3.webp',
+      '/images/dayout2.webp',
+      '/images/dayout.webp',
+            '/images/pacl2.webp,
+            '/images/pool.webp'
+    ],
+    'Cocoloco Awrudhu': [
+      '/images/Aw4.webp',
+      '/images/Aw1.webp',
+      '/images/Aw2.webp',
+      '/images/Aw3.webp',
+            '/images/special1.webp',
+            '/images/company.webp'
+    ],
+    'Photo Shoot': [
+      '/images/shoot8.webp',
+      '/images/shoot9.webp',
+      '/images/shoot6.webp',
+      '/images/shoot3.webp',
+            '/images/shoot2.webp',
+            '/images/shoot15.webp',
+            '/images/shoot14.webp',
+                  '/images/shoot12.webp',
+                  '/images/shoot13.webp',
+                  '/images/shoot11.webp',
+                        '/images/shoot10.webp'
 
-      if (response.data && Array.isArray(response.data.images)) {
-        console.log('Image Data:', response.data.images); // Log images array
-        setImages(response.data.images);
-      } else {
-        console.error('Unexpected response format:', response.data);
-        setImages([]);
-      }
-    } catch (error) {
-      console.error('Error fetching gallery images:', error);
-    }
+    ],
+    'Food': [
+      '/images/food1.webp',
+      '/images/food2.webp',
+      '/images/food3.webp',
+      '/images/food4.webp'
+      ],
+
+
+    'Property': [
+      '/images/room4.webp',
+      '/images/room3.webp',
+      '/images/room2.webp',
+      '/images/room.webp',
+            '/images/room1.webp',
+            '/images/pacl9.webp',
+             '/images/pacl8.webp',
+                              '/images/pacl6.webp',
+                              '/images/pool20.webp',
+                                    '/images/garden23.webp',
+                                    '/images/accomedartion.webp'
+    ]
   };
-
-  useEffect(() => {
-    fetchImages();
-
-    // Ping backend every 5 minutes to keep it active
-    const intervalId = setInterval(() => {
-      axios.get(API_URL)
-        .catch(error => console.error('Ping failed:', error));
-    }, 300000); // 5 minutes in milliseconds
-
-    return () => clearInterval(intervalId); // Cleanup on component unmount
-  }, []);
-
-  useEffect(() => {
-    fetchImages();
-  }, [activeForm]);
 
   return (
     <div>
@@ -54,7 +91,7 @@ const Gallery2 = () => {
       <div className="full-gallery-container">
         <div className="galleries-container">
           <div className="galleries-button-group">
-            {['Wedding Events', 'Special Events', 'Day Outing', 'Pre Shoot', 'Food', 'Property'].map((category) => (
+            {Object.keys(galleryImages).map((category) => (
               <button
                 key={category}
                 onClick={() => setActiveForm(category)}
@@ -66,24 +103,13 @@ const Gallery2 = () => {
           </div>
 
           <div className="galleries-images">
-            {images.length > 0 ? (
+            {galleryImages[activeForm] && galleryImages[activeForm].length > 0 ? (
               <ul className="image-grid">
-                {images.map((imageData, index) => {
-                  let imgSrc;
-
-                  // Check if the image is already a valid URL or base64
-                  if (imageData.startsWith('data:image') || imageData.startsWith('http')) {
-                    imgSrc = imageData;
-                  } else {
-                    imgSrc = `data:image/jpeg;base64,${imageData}`;
-                  }
-
-                  return (
-                    <li key={index} className="galleries-image-item">
-                      <img src={imgSrc} alt={`Gallery Image ${index + 1}`} className="galleries-image" />
-                    </li>
-                  );
-                })}
+                {galleryImages[activeForm].map((imageSrc, index) => (
+                  <li key={index} className="galleries-image-item">
+                    <img src={imageSrc} alt={`Gallery Image ${index + 1}`} className="galleries-image" />
+                  </li>
+                ))}
               </ul>
             ) : (
               <p>No images available for {activeForm}</p>
