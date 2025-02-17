@@ -27,7 +27,7 @@ const Facility1 = () => {
     {
       _id: '5',
       heading: 'FOOD AND BEVERAGE',
-      image: `${process.env.PUBLIC_URL}/images/Food5.webp`, // Replace with your base64 image string
+      image: `${process.env.PUBLIC_URL}/images/food5.webp`, // Replace with your base64 image string
     },
   ];
 

@@ -16,12 +16,13 @@ const Service3Second = () => {
 
                         <ul className="about-events-list2">
                         <h2 className="about-subheader-service2">Exclusive Package Includes:</h2>
-                            <li>- Minimum Pax: <strong>50 persons</strong></li>
+                            <li>- Minimum Pax: <strong>30 persons (weekday) and 50 persons (weekend)</strong></li>
                             <li>- Free <strong>DJ</strong> to keep the party alive</li>
                             <li>- Complimentary <strong>Welcome Drink</strong> for all guests</li>
                             <li>- <strong>Compulsory Room</strong> for your comfort and privacy</li>
                             <li>- Access to the <strong>Swimming Pool</strong> for a refreshing experience</li>
                             <li>- Delicious <strong>Buffet</strong> with a variety of dishes</li>
+                            <li>- And for groups of 50 or more, enjoy a <strong>free DJ </strong>to keep the energy high! </li>
                         </ul>
                     </div>
 

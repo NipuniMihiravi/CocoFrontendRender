@@ -40,7 +40,7 @@ const Facility = () => {
                                     name: 'FOOD AND BEVERAGE',
                                     heading: 'FOOD AND BEVERAGE',
                                     description: 'Enjoy our delicious cuisine, expertly crafted with live cooking. Select your meals according to your preferences, ensuring a personalized and delightful dining experience.',
-                                    image: '/images/Food5.webp' // Replace with actual base64 string
+                                    image: '/images/food5.webp' // Replace with actual base64 string
                                 }
     ]);
 
