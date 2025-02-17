@@ -7,7 +7,7 @@ const Service3Second = () => {
             <div className="about-events-container2">
                 <div className="about-events-wrapper"> {/* Flexbox container */}
                     <div className="about-events-content2">
-                        <h2 className="about-header-service2">Wedding Event Package Details</h2>
+                        <h2 className="about-header-service2">Special Event Package Details</h2>
                         <p className="about-events-description2">
                             Celebrate your <strong>Birthday Party, Anniversary Celebration, Hen's Party, Office Celebration</strong>, and
                             <strong> all the special moments in your life</strong> with us!
@@ -15,6 +15,7 @@ const Service3Second = () => {
                         </p>
 
                         <ul className="about-events-list2">
+                        <h2 className="about-subheader-service2">Exclusive Package Includes:</h2>
                             <li>- Minimum Pax: <strong>50 persons</strong></li>
                             <li>- Free <strong>DJ</strong> to keep the party alive</li>
                             <li>- Complimentary <strong>Welcome Drink</strong> for all guests</li>

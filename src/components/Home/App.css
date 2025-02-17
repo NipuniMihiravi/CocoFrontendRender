@@ -3142,21 +3142,27 @@ select:disabled {
 .about-events-main-container {
     width: 100%;
     display: flex;
+    margin-top:20px;
+    margin-right:50px;
+    margin-left:20px;
     justify-content: center;
     align-items: center;
-    background-color: #f8f9fa; /* Light background for better visibility */
-    padding: 40px 20px;
+
+
 }
 
 /* ✅ Main Flexbox Container */
 .about-events-container2 {
     width: 100%;
-    max-width: 1400px; /* Prevents content from being too wide */
+    max-width: 1200px; /* Adjust as needed */
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 20px;
+    background-color: #EDEADE; /* Light background for better visibility */
+    margin-right: 50px; /* Ensure the right margin is applied */
 }
+
 
 /* ✅ Wrapper for Content & Image */
 .about-events-wrapper {
@@ -3164,7 +3170,7 @@ select:disabled {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    max-width: 1200px;
+    max-width: 1100px;
     width: 100%;
     gap: 20px;
     background: white;
@@ -3186,7 +3192,17 @@ select:disabled {
         text-align: center;
         weight:bold;
         font-family: "Poppins", sans-serif;
-        margin-bottom:50px;
+        margin-bottom:30px;
+}
+.about-subheader-service2 {
+    font-size: 20px;
+      letter-spacing: 0.01125rem;
+        color:#008080;
+        text-align: left;
+        weight:bold;
+        font-family: "Poppins", sans-serif;
+        margin-bottom:10px;
+        margin-top:40px;
 }
 
 .about-events-description2 {
@@ -3203,7 +3219,12 @@ select:disabled {
 .about-events-list2 {
     list-style-type: none;
     padding: 0;
-    font-size: 1rem;
+    font-size: 15px;
+         letter-spacing: 0.01125rem;
+           color: gray; /* Change font color to gray */
+           line-height: 1.75; /* Set line spacing to 1.5 */
+           text-align: left; /* Justify the text */
+           margin-right:20px;
 }
 
 .about-events-list2 li {
@@ -3252,7 +3273,7 @@ select:disabled {
     }
 
     .about-header-service2 {
-        font-size: 1.8rem;
+        font-size: 20px;
     }
 
     .about-events-description2 {
@@ -3272,7 +3293,7 @@ select:disabled {
     }
 
     .about-header-service2 {
-        font-size: 1.5rem;
+        font-size: 18px;
     }
 
     .about-events-description2 {

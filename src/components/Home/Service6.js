@@ -23,25 +23,10 @@ const Service3 = () => {
 
                 <div className="about-events-content">
                     <h2 className="about-header-service">Photo Shoot</h2>
+<p>At Cocoloco Garden, we proudly offer our picturesque location for all your pre-shoot needs. Whether you're planning a bridal shoot, a pre-wedding shoot, a birthday photoshoot,
+                             or capturing any other special moment, our entire garden is at your disposal to create stunning memories..</p>
+                             <p>For more information about our pre-shoot packages and to explore the options we offer, please don’t hesitate to contact us. Click the link below to discover the details and book your pre-shoot at Cocoloco Garden today!</p>
 
-                    <p>Celebrate the spirit of Sinhala and Tamil New Year (Awrudu) at Cocoloco Garden with your family, friends, and colleagues! Our lush garden setting provides the perfect location for enjoying traditional Awrudu festivities, where you can immerse yourself in the cultural charm and vibrant atmosphere of this special occasion.</p>
-
-                    <p>We offer a variety of exciting Awrudu games that are perfect for all ages. Bring out your competitive spirit and enjoy classic games like:</p>
-
-                    <ul>
-                        <li><strong>Racing games:</strong> Challenge your family and friends in fun foot races or sack races, creating laughter and friendly competition.</li>
-                        <li><strong>Egg-and-spoon race:</strong> A classic, where precision and balance are key as you race against others while holding an egg on a spoon.</li>
-                        <li><strong>Kunu Keliya (Tug of War):</strong> A test of strength and teamwork, where two teams pull against each other in a fun battle of wills.</li>
-                        <li><strong>Kanamutti (Coconut Bowling):</strong> Test your skills in this exciting game where you aim to knock down targets using a coconut.</li>
-                        <li><strong>Pillow fights:</strong> A playful yet competitive activity, sure to bring out some hearty laughter.</li>
-                        <li><strong>Traditional dancing:</strong> Enjoy the rhythms of folk music and participate in lively traditional dances like the "Kandyan" dance.</li>
-                    </ul>
-
-                    <p>We also offer a variety of delicious Awrudu treats and food stations, where you can savor traditional sweets like <em>Kavum</em>, <em>Kokis</em>, and <em>Asmi</em> while enjoying the festivities.</p>
-
-                    <p>Whether it's a family gathering, a corporate event with your colleagues, or a day out with friends, Cocoloco Garden promises a day full of laughter, fun, and cherished memories. We’ve curated the perfect environment for everyone to enjoy the Awrudu games, bond with loved ones, and experience the rich cultural traditions of Sri Lanka.</p>
-
-                    <p>For more information about our Awrudu celebration packages, games, and to book your spot, don’t hesitate to contact us. Click the link below to learn more and plan your perfect Awrudu celebration at Cocoloco Garden!</p>
 
                     <button className="service-button" onClick={handleNavigate}>
                         Click Here To See More Gallery ..
