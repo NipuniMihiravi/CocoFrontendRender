@@ -15,7 +15,7 @@ const Service7Second = () => {
 
                         <ul className="about-events-list2">
                             <h2 className="about-subheader-service2">Exclusive Package Includes:</h2>
-                            <li>- Minimum Pax: <strong>15 persons (weekday) and 25 persons (weekend)</strong></li> (subject to variations based on availability and arrangements)</li>
+                            <li>- Minimum Pax: <strong>15 persons (weekday) and 25 persons (weekend)</strong> (subject to variations based on availability and arrangements)</li>
                             <li>- Complimentary <strong>Welcome Drink</strong> for all guests</li>
                             <li>- <strong>Compulsory Room</strong> for your comfort and privacy</li>
                             <li>- Access to the <strong>Swimming Pool</strong> for a refreshing experience</li>
@@ -25,7 +25,7 @@ const Service7Second = () => {
                             <li>- Exciting <strong>Awrudu Games</strong></li>
                             <li>- For groups of 50 or more, enjoy a <strong>free DJ</strong> to keep the energy high!</li>
                             <li>- Get <strong>20% Off</strong> on Breakfast and Dinner Menu</li>
-                            <li>- This Package valid only March to May 2025</li>
+                            <li>- This Package is valid only from March to May 2025</li>
                         </ul>
                     </div>
 
