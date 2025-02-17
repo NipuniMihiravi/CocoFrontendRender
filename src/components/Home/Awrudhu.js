@@ -8,7 +8,7 @@ import ReservationForm from './ReservationForm';
 import Footer from './Footer';
 
 
-const Wedding = () => {
+const Awrudhu = () => {
     return (
         <div>
             <CoverImageSecond />
@@ -22,4 +22,4 @@ const Wedding = () => {
     );
 };
 
-export default Wedding;
+export default Awrudhu;

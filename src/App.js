@@ -12,6 +12,7 @@ import Special from './components/Home/Special';
 import Dayouting from './components/Home/Dayouting';
 import Preshoot from './components/Home/Preshoot';
 import Accomadation from './components/Home/Accomadation';
+import Awrudhu from './components/Home/Awrudhu';
 
 import About from './components/Home/About';
 import Contact from './components/Home/Contact';
@@ -82,7 +83,7 @@ const App = () => {
                   <li><NavLink to="/wedding" className={({ isActive }) => (isActive ? 'active' : '')}>WEDDING EVENT</NavLink></li>
 
                   <li><NavLink to="/special" className={({ isActive }) => (isActive ? 'active' : '')}>SPECIAL EVENTS</NavLink></li>
-
+                    <li><NavLink to="/awrudhu" className={({ isActive }) => (isActive ? 'active' : '')}>AWRUDHU EVENTS</NavLink></li>
                   <li><NavLink to="/preshoot" className={({ isActive }) => (isActive ? 'active' : '')}>PHOTO SHOOT</NavLink></li>
                   <li><NavLink to="/accomadation" className={({ isActive }) => (isActive ? 'active' : '')}>ACCOMMODATION</NavLink></li>
                 </ul>
@@ -114,6 +115,7 @@ const App = () => {
           <Route path="/about" element={<About />} />
           <Route path="/package" element={<Package />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/awrudhu" element={<Awrudhu />} />
 
 
           <Route path="/booking" element={<ReservationForm2 />} />
