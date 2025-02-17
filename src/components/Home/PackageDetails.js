@@ -58,7 +58,7 @@ const CoverImageFive = () => {
                                     </div>
                                     <div className="gallery-item">
                                     <p className="image-gallery1-heading">AVRUDU PACKAGE</p>
-                                    <button className="image-gallery1-button" onClick={() => window.location.href='/day-outing-package'}>
+                                    <button className="image-gallery1-button" onClick={() => window.location.href='/awrudhu'}>
                                         <img src="/package/packawrudu.webp" alt="AVRUDU PACKAGE" className="gallery-image1-package" />
                                     <p className="image-gallery1-heading3">View More Details.....</p>
                                     </button>
@@ -66,7 +66,7 @@ const CoverImageFive = () => {
                                     </div>
                                     <div className="gallery-item">
                                     <p className="image-gallery1-heading">WEDDING PACKAGE</p>
-                                    <button className="image-gallery1-button" onClick={() => window.location.href='/day-outing-package'}>
+                                    <button className="image-gallery1-button" onClick={() => window.location.href='/wedding'}>
                                         <img src="/package/packwedd.webp" alt="WEDDING PACKAGE" className="gallery-image1-package" />
                                      <p className="image-gallery1-heading3">View More Details.....</p>
                                     </button>
@@ -74,7 +74,7 @@ const CoverImageFive = () => {
                                     </div>
                                     <div className="gallery-item">
                                     <p className="image-gallery1-heading">ACCOMMODATION PACKAGE</p>
-                                    <button className="image-gallery1-button" onClick={() => window.location.href='/day-outing-package'}>
+                                    <button className="image-gallery1-button" onClick={() => window.location.href='/accomadation'}>
                                         <img src="/package/packroom.webp" alt="ACCOMMODATION PACKAGE" className="gallery-image1-package" />
                                      <p className="image-gallery1-heading3">View More Details.....</p>
                                     </button>
@@ -82,7 +82,7 @@ const CoverImageFive = () => {
 
                                   <div className="gallery-item">
                                    <p className="image-gallery1-heading">BRING YOUR OWN CATERING PACKAGE</p>
-                                   <button className="image-gallery1-button" onClick={() => window.location.href='/day-outing-package'}>
+                                   <button className="image-gallery1-button" onClick={() => window.location.href='/byoc'}>
                                   <img src="/package/packbyoc.webp" alt="ACCOMMODATION PACKAGE" className="gallery-image1-package" />
                                       <p className="image-gallery1-heading3">View More Details.....</p>
                                      </button>
@@ -90,7 +90,7 @@ const CoverImageFive = () => {
 
                                  <div className="gallery-item">
                                   <p className="image-gallery1-heading">PHOTO SHOOT PACKAGE</p>
-                                  <button className="image-gallery1-button" onClick={() => window.location.href='/day-outing-package'}>
+                                  <button className="image-gallery1-button" onClick={() => window.location.href='/preshoot'}>
                                    <img src="/package/packphotoshoot.webp" alt="PHOTO SHOOT PACKAGE" className="gallery-image1-package" />
                                      <p className="image-gallery1-heading3">View More Details.....</p>
                                     </button>

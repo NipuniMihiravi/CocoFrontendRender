@@ -12,7 +12,7 @@ const Service1 = () => {
     'Birthday Party Celebrations',
     'Special Events Celebrations',
     'Co-operate Events',
-    'Get To Gathers',
+    'BYOC',
     'Photo Shoot',
     'Accommodation',
   ];
@@ -26,7 +26,7 @@ const Service1 = () => {
         'Birthday Party Celebrations': '/images/weddd.jpeg',
         'Special Events Celebrations': '/images/pre1.jpeg',
         'Co-operate Events': '/images/company.jpg',
-        'Get To Gathers': '/images/pacl7.jpeg',
+        'BYOC': '/images/pacl7.jpeg',
         'Photo Shoot': '/images/room2.jpeg',
         'Accommodation': '/images/birth23.jpeg',
   };
@@ -64,7 +64,7 @@ const Service1 = () => {
       navigate('/special'); // Navigate to Birthday Party Celebrations page
     } else if (service === 'Co-Operate Events') {
       navigate('/special'); // Navigate to Office Get Togethers page
-      } else if (service === 'Get To Gathers') {
+      } else if (service === 'BYOC') {
             navigate('/special'); // Navigate to Office Get Togethers page
     } else if (service === 'Accommodation') {
       navigate('/Accommodation'); // Navigate to Accommodation page
