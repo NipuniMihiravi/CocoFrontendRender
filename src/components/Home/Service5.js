@@ -11,48 +11,30 @@ const Service3 = () => {
     };
 
     return (
-        <div className="table-container">
-            <table className="service-table">
-                <tbody>
-                    <tr>
-                        <td className="image2-column">
-                            <div className="image2-grid">
-                                {/* Render four different images manually */}
-                                <img
-                                    src={`${process.env.PUBLIC_URL}/images/dayout1.jpg`}
-                                    className="service2-image"
-                                    alt="Day Out Event 1"
-                                />
-                                <img
-                                    src={`${process.env.PUBLIC_URL}/images/dayout2.jpg`}
-                                    className="service2-image"
-                                    alt="Day Out 2"
-                                />
-                                <img
-                                    src={`${process.env.PUBLIC_URL}/images/dayout3.jpg`}
-                                    className="service2-image"
-                                    alt="Day Out 3"
-                                />
-                                <img
-                                    src={`${process.env.PUBLIC_URL}/images/dayout4.jpg`}
-                                    className="service2-image"
-                                    alt="Day Out 4"
-                                />
-                            </div>
-                        </td>
-                        <td className="content-column">
-                            <h2>Day Outing With Cocoloco</h2>
+    <div className="about-events-container">
+                {/* First table for images and content */}
+                <div className="about-events-grid">
+                <div className="about-events-images">
+                                 <img src="/images/dayout1.jpg" alt="about" />
+                                 <img src="/images/dayout2.jpg" alt="about" />
+                                 <img src="/images/dayout3.jpg" alt="about" />
+                                 <img src="/images/dayout4.jpg" alt="about" />
+                               </div>
+
+                        <div className="about-events-content">
+                            <h2 className="about-header-service">Day Outing With Cocoloco</h2>
+                            <p className="about-events-description">
                             <p>At Cocoloco, we offer exclusive day outing packages designed to cater to all types of gatherings, whether it's an office retreat, a family get-together, or any special occasion. Our day and night packages are thoughtfully crafted to ensure everyone has a memorable and enjoyable experience.</p>
                             <p>Each package includes a refreshing welcome drink to kick off your day, followed by a delicious buffet tailored to your preferences. As the day winds down, enjoy a relaxing evening coffee, perfect for unwinding after your activities. For those looking to cool off, our pool is open to all guests, offering a refreshing escape in the midst of our lush surroundings.</p>
-
+                            </p>
                             <button className="service-button" onClick={handleNavigate}>
                                 Click Here For See More Gallery ..
                             </button>
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
+                        </div>
+                                                          </div>
+                                                        </div>
+
+
     );
 };
 

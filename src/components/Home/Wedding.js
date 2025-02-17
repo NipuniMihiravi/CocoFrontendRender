@@ -1,6 +1,7 @@
 import React from 'react';
 import CoverImageSecond from './CoverImageSecond';
 import Service2 from './Service2';
+import Service2second from './Service2second';
 import ReservationForm from './ReservationForm';
 
 
@@ -12,6 +13,7 @@ const Wedding = () => {
         <div>
             <CoverImageSecond />
             <Service2 />
+            <Service2second />
             <ReservationForm />
 
             <Footer/>

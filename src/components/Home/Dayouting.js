@@ -1,6 +1,7 @@
 import React from 'react';
 import CoverImageSecond from './CoverImageSecond';
 import Service5 from './Service5';
+import Service5Second from './Service5Second';
 
 
 
@@ -12,6 +13,7 @@ const Dayouting = () => {
         <div>
             <CoverImageSecond />
             <Service5 />
+            <Service5Second />
 
 
             <Footer/>

@@ -2929,6 +2929,367 @@ select:disabled {
     }
 }
 
+.about-header-service {
+  font-size: 30px;
+  letter-spacing: 0.01125rem;
+    color:#008080;
+    text-align: center;
+    margin-bottom:80px;
+    weight:bold;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Basic styling for the image grid container */
+.table-wedd-packagecontainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Styling for the wedding package container */
+.wedding-package-container {
+    width: 100%;
+    max-width: 1200px; /* Adjust the maximum width as needed */
+    margin: 0 auto;
+}
+
+/* Grid container for images */
+.image2-grid2 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 images in a row by default */
+    gap: 15px; /* Space between images */
+}
+
+/* Style for each image */
+.service2-image2 {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Media query for smaller screens (e.g., mobile) */
+@media (max-width: 768px) {
+    .image2-grid2 {
+        grid-template-columns: 1fr; /* Stack images vertically on smaller screens */
+    }
+}
+
+/* Media query for large screens (e.g., tablets) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .image2-grid2 {
+        grid-template-columns: repeat(2, 1fr); /* Show 2 images per row on medium screens */
+    }
+}
+
+/*Service about Wedd and orgers*/
+.about-events-container {
+  padding: 20px;
+  max-width: 1300px;
+  margin: 0 auto;
+  margin-top:50px;
+  background-color:#ACE1AF;
+}
+
+.about-events-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Image container styling */
+.about-events-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex: 1;
+  justify-content: center;
+}
+
+.about-events-images img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Content container styling */
+.about-events-content {
+  flex: 1;
+  padding: 20px;
+
+
+}
+
+.about-events-header {
+  font-size: 26px;
+  letter-spacing: 0.01125rem;
+    color:#008080;
+    text-align: center;
+    weight:bold;
+    font-family: "Poppins", sans-serif;
+
+}
+.about-events-headerr  {
+  font-size: 15px;
+  letter-spacing: 0.01125rem;
+    color:gray;
+    text-align: center;
+    line-height: 0.5; /* Set line spacing to 1.5 */
+    margin-bottom: 50px;
+    weight:bold;
+    font-family: "Poppins", sans-serif;
+
+}
+
+.about-events-description {
+  font-size: 15px;
+  letter-spacing: 0.01125rem;
+    margin-bottom: 30px;
+    color: gray; /* Change font color to gray */
+    line-height: 1.75; /* Set line spacing to 1.5 */
+    text-align: center; /* Justify the text */
+    margin-right:20px;
+
+}
+
+.about-events-btn .btn {
+   background-color: #317873;
+    color: white;
+    border: 3px solid #71BC78;
+    padding: 10px 20px;
+    font-size: 13px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto; /* Center the button */
+
+}
+
+.about-events-btn .btn:hover {
+  background-color: #006A4E; /* Darker background on hover */
+    border-color: #8FBC8B; /* Darker border on hover */
+
+}
+
+.about-events-btn .btn a {
+  color: white;
+   text-decoration: none;
+
+}
+
+/* Responsive styling */
+/* Default styles for larger screens */
+.about-events-container {
+  display: flex;
+  flex-direction: row; /* Keep content and image side-by-side on larger screens */
+  align-items: center;
+}
+
+/* Tablet (medium screens) */
+@media (max-width: 768px) {
+  .about-events-container {
+    flex-direction: column; /* Stack content and image vertically */
+  }
+
+  .about-events-content, .about-events-image {
+    padding: 15px; /* Adjust padding for smaller screens */
+    width: 100%; /* Full width for content and image */
+  }
+}
+
+/* Mobile (small screens) */
+@media (max-width: 480px) {
+  .about-events-container {
+    flex-direction: column; /* Stack vertically */
+  }
+
+  .about-events-content {
+    order: 1; /* Show content first */
+    padding: 10px;
+  }
+
+  .about-events-image {
+    order: 2; /* Show image second */
+    margin-top: 20px;
+    width: 100%; /* Ensure full width */
+  }
+
+  .about-events-header {
+    font-size: 22px; /* Slightly smaller font size for mobile */
+  }
+.about-events-headerr {
+    font-size: 15px;
+    font-weight:bold;
+     line-height: 1.5;/* Slightly smaller font size for mobile */
+  }
+  .about-events-description {
+    font-size: 14px; /* Adjust font size */
+    margin: 10px 0;
+  }
+
+  .about-events-btn .btn {
+    padding: 8px 16px;
+    font-size: 12px; /* Adjust button font size */
+  }
+}
+
+/*service specila event second page */
+/* Main Container */
+/* ✅ Outer Container */
+.about-events-main-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f8f9fa; /* Light background for better visibility */
+    padding: 40px 20px;
+}
+
+/* ✅ Main Flexbox Container */
+.about-events-container2 {
+    width: 100%;
+    max-width: 1400px; /* Prevents content from being too wide */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ✅ Wrapper for Content & Image */
+.about-events-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    width: 100%;
+    gap: 20px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ✅ Text Section */
+.about-events-content2 {
+    flex: 1;
+    max-width: 50%;
+}
+
+.about-header-service2 {
+    font-size: 26px;
+      letter-spacing: 0.01125rem;
+        color:#008080;
+        text-align: center;
+        weight:bold;
+        font-family: "Poppins", sans-serif;
+        margin-bottom:50px;
+}
+
+.about-events-description2 {
+    font-size: 15px;
+     letter-spacing: 0.01125rem;
+       margin-bottom: 30px;
+       color: gray; /* Change font color to gray */
+       line-height: 1.75; /* Set line spacing to 1.5 */
+       text-align: center; /* Justify the text */
+       margin-right:20px;
+}
+
+/* ✅ List */
+.about-events-list2 {
+    list-style-type: none;
+    padding: 0;
+    font-size: 1rem;
+}
+
+.about-events-list2 li {
+    margin-bottom: 10px;
+}
+
+/* ✅ Image Section */
+.about-events-grid2 {
+    flex: 1;
+    max-width: 50%;
+    text-align: center;
+}
+
+.about-events-images2 img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #71BC78; /* Small green border */
+}
+
+/* ✅ Responsive Design */
+@media screen and (max-width: 1024px) {
+    .about-events-wrapper {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+        max-width: 90%;
+    }
+
+    .about-events-content2,
+    .about-events-grid2 {
+        max-width: 100%;
+    }
+
+    .about-events-images2 img {
+        max-width: 80%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .about-events-wrapper {
+        padding: 20px;
+        max-width: 90%;
+        margin: 0 auto; /* Center content */
+    }
+
+    .about-header-service2 {
+        font-size: 1.8rem;
+    }
+
+    .about-events-description2 {
+        font-size: 1rem;
+    }
+
+    .about-events-images2 img {
+        max-width: 90%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .about-events-wrapper {
+        padding: 15px;
+        max-width: 95%;
+        margin: 0 auto;
+    }
+
+    .about-header-service2 {
+        font-size: 1.5rem;
+    }
+
+    .about-events-description2 {
+        font-size: 0.9rem;
+    }
+
+    .about-events-list2 li {
+        font-size: 0.9rem;
+    }
+
+    .about-events-images2 img {
+        max-width: 100%;
+    }
+}
+
+
+
 
 
 
