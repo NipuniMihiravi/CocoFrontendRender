@@ -48,28 +48,31 @@ const Service1 = () => {
 
   // Handle button click and navigate to different routes based on service clicked
   const handleRectangleClick = (service) => {
+    console.log(`Navigating to ${service}`); // Add this line to check if the service is selected
     if (service === 'Wedding Events Celebrations') {
-      navigate('/wedding'); // Navigate to Wedding page
+      navigate('/wedding');
     } else if (service === 'Spend the Day - Morning') {
-      navigate('/dayouting'); // Navigate to Day Outing page
-      } else if (service === 'Spend the Day - Evening') {
-            navigate('/dayouting'); // Navigate to Day Outing page
-             } else if (service === 'Auvrudu Celebrations') {
-                        navigate('/awrudhu'); // Navigate to Day Outing page
-                        } else if (service === 'Special Events Celebrations') {
-                                                navigate('/special'); // Navigate to Day Outing page
+      navigate('/dayouting');
+    } else if (service === 'Spend the Day - Evening') {
+      navigate('/dayouting');
+    } else if (service === 'Auvrudu Celebrations') {
+      navigate('/awrudhu');
+    } else if (service === 'Special Events Celebrations') {
+      navigate('/special');
     } else if (service === 'Photo Shoot') {
-      navigate('/preshoot'); // Navigate to Pre Shooting page
-    } else if (service === 'Birthday Events Celebrations') {
-      navigate('/special'); // Navigate to Birthday Party Celebrations page
-    } else if (service === 'Co-Operate Events') {
-      navigate('/special'); // Navigate to Office Get Togethers page
-      } else if (service === 'BYOC') {
-            navigate('/byoc'); // Navigate to Office Get Togethers page
+      navigate('/preshoot');
+    } else if (service === 'Birthday Party Celebrations') {
+      navigate('/special');
+    } else if (service === 'Co-operate Events') {
+      navigate('/special');
+    } else if (service === 'BYOC') {
+      navigate('/byoc');
     } else if (service === 'Accommodation') {
-      navigate('/Accommodation'); // Navigate to Accommodation page
+      navigate('/accommodation');
     }
   };
+
+
 
   return (
     <section className="service-section" id="services">
