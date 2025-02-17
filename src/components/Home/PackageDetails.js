@@ -1,8 +1,6 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './App.css'; // Assuming your CSS file
-
-Modal.setAppElement('#root');
 
 const CoverImageFive = () => {
     const navigate = useNavigate(); // Initialize navigate
