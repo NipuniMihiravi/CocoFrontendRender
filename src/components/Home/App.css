@@ -2930,14 +2930,13 @@ select:disabled {
 }
 
 .about-header-service {
-  font-size: 26px;
-  letter-spacing: 0.01125rem;
-    color:#008080;
-    text-align: center;
-    margin-bottom:80px;
-    weight:bold;
-    font-family: "Poppins", sans-serif;
-    text-transform: uppercase;
+     font-size: 26px;
+        color: #008080;
+        text-align: center;
+        margin-bottom: 50px;
+        font-weight: bold;
+        font-family: "Poppins", sans-serif;
+        text-transform: uppercase;
 }
 
 /* Basic styling for the image grid container */
@@ -2989,7 +2988,7 @@ select:disabled {
   max-width: 1300px;
   margin: 0 auto;
   margin-top:50px;
-  background-color:#ACE1AF;
+  background-color: #E8F5E0;
 }
 
 .about-events-grid {
