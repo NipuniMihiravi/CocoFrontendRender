@@ -1479,201 +1479,232 @@ margin-top:50px;
   }
 
 
-    /* Reservation Form */
-    .reservation-form-container {
-      max-width: 1300px;
-      height: auto;
-      margin: 0 auto;
-      padding: 30px; /* Increase padding for better spacing */
-      border: 3px solid #2E8B57;
-      border-radius: 10px;
-      background-color: #E5E4E2;
-      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    }
+  /* Reservation Form */
+  .reservation-form-container {
+    max-width: 1300px;
+    height: auto;
+    margin: 0 auto;
+    padding: 30px; /* Increase padding for better spacing */
+    border: 3px solid #2E8B57;
+    border-radius: 10px;
+    background-color: #E5E4E2;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
 
-    .reservation-form-container h2 {
-      font-size: 26px;
-      color: #008080;
-      text-align: center;
-      margin-bottom: 20px;
-      font-weight: bold;
-      font-family: "Poppins", sans-serif;
-      text-transform: uppercase;
+  .reservation-form-container h2 {
+    font-size: 26px;
+    color: #008080;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-family: "Poppins", sans-serif;
+    text-transform: uppercase;
+  }
+
+  .form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px; /* Add more space between rows */
+  }
+
+  .inputGroup {
+    flex: 1;
+    margin-right: 15px; /* Space between input groups */
+  }
+
+  .inputGroup:last-child {
+    margin-right: 0;
+  }
+
+  .label {
+    display: block; /* Ensure labels are on their own line */
+    margin-bottom: 10px; /* Add space between label and input */
+    font-weight: bold;
+    font-size: 15px;
+    color: gray; /* Change font color to gray */
+  }
+
+  .input {
+    width: 90%; /* Use full width of container */
+    padding: 10px; /* Increase padding for better readability */
+    margin-bottom: 15px; /* Add space between inputs and rows */
+    border-radius: 5px;
+    border: 3px solid #2E8B57;
+  }
+
+  .PhoneInput {
+    width: 90%; /* Use full width of container */
+    padding: 10px; /* Increase padding for better readability */
+    margin-bottom: 15px; /* Add space between inputs and rows */
+    border-radius: 5px;
+    border: 3px solid #2E8B57;
+  }
+
+  textarea {
+    width: 100%;
+    padding: 10px; /* Match padding with inputs */
+    margin-bottom: 20px; /* Add space below textarea */
+    border-radius: 5px;
+    border: 3px solid #2E8B57;
+    min-height: 100px; /* Slightly increase height */
+  }
+
+  .res-button {
+    background-color: #317873;
+    color: white;
+    border: 3px solid #71BC78;
+    padding: 10px 20px;
+    font-size: 13px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto; /* Center the button */
+  }
+
+  .res-button:hover {
+    background-color: #006A4E; /* Darker background on hover */
+    border-color: #8FBC8B; /* Darker border on hover */
+  }
+
+  .res-button .btn a {
+    color: white;
+    text-decoration: none;
+  }
+  /* Label for the select element */
+  .label {
+    display: block; /* Ensure labels are on their own line */
+    margin-bottom: 10px; /* Add space between label and select */
+    font-weight: bold;
+    font-size: 15px;
+    color: gray; /* Change font color to gray */
+  }
+
+  /* Styling for the select dropdown */
+  select.input {
+    width: 90%; /* Full width of container */
+    padding: 10px; /* Match padding with other inputs */
+    margin-bottom: 15px; /* Add space between select and other fields */
+    border-radius: 5px;
+    border: 3px solid #2E8B57; /* Same border style as other inputs */
+    font-size: 15px; /* Font size to match the input fields */
+    background-color: #fff; /* White background for the select */
+    appearance: none; /* Remove default select dropdown arrow */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    transition: border-color 0.3s ease; /* Smooth transition for focus */
+  }
+
+  /* Add a custom dropdown arrow */
+  select.input::-ms-expand {
+    display: none; /* Remove default dropdown arrow in IE */
+  }
+
+  select.input:hover {
+    border-color: #71BC78; /* Change border color on hover */
+  }
+
+  select.input:focus {
+    outline: none; /* Remove default focus outline */
+    border-color: #317873; /* Change border color on focus */
+  }
+
+  /* Custom style for the select element with a pseudo-arrow */
+  .select-container {
+    position: relative;
+  }
+
+  .select-container::after {
+    content: '▼'; /* Custom dropdown arrow */
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #317873; /* Arrow color */
+    pointer-events: none;
+  }
+
+  input[type="date"].input {
+    width: 90%; /* Full width of the container */
+    padding: 10px; /* Matching padding with other inputs */
+    margin-bottom: 15px; /* Space below the input */
+    border-radius: 5px;
+    border: 3px solid #2E8B57; /* Border matching other inputs */
+    font-size: 15px; /* Font size matching other fields */
+    background-color: #fff; /* White background for clarity */
+    transition: border-color 0.3s ease; /* Smooth border color transition */
+  }
+
+  /* Focus state for the date input */
+  input[type="date"].input:focus {
+    outline: none; /* Remove default focus outline */
+    border-color: #317873; /* Change border color on focus */
+  }
+
+  /* Error message styling */
+  .error {
+    color: red; /* Red color for error messages */
+    font-size: 12px; /* Smaller font size for error messages */
+    margin-top: 5px; /* Space above the error message */
+  }
+
+  /* Media Queries for Responsiveness */
+
+  /* For screens smaller than 768px (tablets and mobile devices) */
+  @media (max-width: 768px) {
+    .reservation-form-container {
+      padding: 20px;
+      font-size: 15px;
     }
+    select.input {
+        width: 100%;
+         color: black;/* Full width on smaller screens */
+      }
+      input[type="date"].input {
+          width: 95%;
+          color: black; /* Make input take full width on smaller screens */
+        }
+
 
     .form {
-      display: flex;
       flex-direction: column;
     }
 
     .row {
-      display: flex;
-      justify-content: space-between;
+      flex-direction: column; /* Stack inputs vertically on small screens */
       margin-bottom: 10px; /* Add more space between rows */
     }
 
     .inputGroup {
-      flex: 1;
-      margin-right: 15px; /* Space between input groups */
-    }
-
-    .inputGroup:last-child {
       margin-right: 0;
+      width: 100%; /* Make inputs take up full width */
+      margin-bottom: 10px; /* Space between input fields */
     }
 
     .label {
-      display: block; /* Ensure labels are on their own line */
-      margin-bottom: 10px; /* Add space between label and input */
-      font-weight: bold;
-      font-size: 15px;
-      color: gray; /* Change font color to gray */
+      font-size: 14px; /* Adjust label font size for better readability on small screens */
     }
 
     .input {
-      width: 90%; /* Use full width of container */
-      padding: 10px; /* Increase padding for better readability */
-      margin-bottom: 15px; /* Add space between inputs and rows */
-      border-radius: 5px;
-      border: 3px solid #2E8B57;
+      width: 95%; /* Make inputs full width on small screens */
     }
 
     .PhoneInput {
-      width: 90%; /* Use full width of container */
-      padding: 10px; /* Increase padding for better readability */
-      margin-bottom: 15px; /* Add space between inputs and rows */
-      border-radius: 5px;
-      border: 3px solid #2E8B57;
+      width: 90%; /* Make phone input full width */
     }
 
     textarea {
-      width: 100%;
-      padding: 10px; /* Match padding with inputs */
-      margin-bottom: 20px; /* Add space below textarea */
-      border-radius: 5px;
-      border: 3px solid #2E8B57;
-      min-height: 100px; /* Slightly increase height */
+      width: 95%; /* Ensure textarea takes up full width */
     }
 
     .res-button {
-      background-color: #317873;
-      color: white;
-      border: 3px solid #71BC78;
-      padding: 10px 20px;
-      font-size: 13px;
-      cursor: pointer;
-      display: block;
-      margin: 0 auto; /* Center the button */
+      width: 100%; /* Make the submit button full width */
     }
-
-    .res-button:hover {
-      background-color: #006A4E; /* Darker background on hover */
-      border-color: #8FBC8B; /* Darker border on hover */
-    }
-
-    .res-button .btn a {
-      color: white;
-      text-decoration: none;
-    }
-    /* Label for the select element */
-    .label {
-      display: block; /* Ensure labels are on their own line */
-      margin-bottom: 10px; /* Add space between label and select */
-      font-weight: bold;
-      font-size: 15px;
-      color: gray; /* Change font color to gray */
-    }
-
-    /* Styling for the select dropdown */
-    select.input {
-      width: 90%; /* Full width of container */
-      padding: 10px; /* Match padding with other inputs */
-      margin-bottom: 15px; /* Add space between select and other fields */
-      border-radius: 5px;
-      border: 3px solid #2E8B57; /* Same border style as other inputs */
-      font-size: 15px; /* Font size to match the input fields */
-      background-color: #fff; /* White background for the select */
-      appearance: none; /* Remove default select dropdown arrow */
-      -webkit-appearance: none;
-      -moz-appearance: none;
-      transition: border-color 0.3s ease; /* Smooth transition for focus */
-    }
-
-    /* Add a custom dropdown arrow */
-    select.input::-ms-expand {
-      display: none; /* Remove default dropdown arrow in IE */
-    }
-
-    select.input:hover {
-      border-color: #71BC78; /* Change border color on hover */
-    }
-
-    select.input:focus {
-      outline: none; /* Remove default focus outline */
-      border-color: #317873; /* Change border color on focus */
-    }
-
-    /* Custom style for the select element with a pseudo-arrow */
-    .select-container {
-      position: relative;
-    }
-
-    .select-container::after {
-      content: '▼'; /* Custom dropdown arrow */
-      position: absolute;
-      right: 10px;
-      top: 50%;
-      transform: translateY(-50%);
-      font-size: 16px;
-      color: #317873; /* Arrow color */
-      pointer-events: none;
-    }
-
-    /* Media Queries for Responsiveness */
-
-    /* For screens smaller than 768px (tablets and mobile devices) */
-    @media (max-width: 768px) {
-      .reservation-form-container {
-        padding: 20px;
-      }
-      select.input {
-          width: 100%; /* Full width on smaller screens */
-        }
-
-      .form {
-        flex-direction: column;
-      }
-
-      .row {
-        flex-direction: column; /* Stack inputs vertically on small screens */
-        margin-bottom: 10px; /* Add more space between rows */
-      }
-
-      .inputGroup {
-        margin-right: 0;
-        width: 100%; /* Make inputs take up full width */
-        margin-bottom: 10px; /* Space between input fields */
-      }
-
-      .label {
-        font-size: 14px; /* Adjust label font size for better readability on small screens */
-      }
-
-      .input {
-        width: 95%; /* Make inputs full width on small screens */
-      }
-
-      .PhoneInput {
-        width: 90%; /* Make phone input full width */
-      }
-
-      textarea {
-        width: 95%; /* Ensure textarea takes up full width */
-      }
-
-      .res-button {
-        width: 100%; /* Make the submit button full width */
-      }
-    }
+  }
     /*Package*/
 
     .package-container{
