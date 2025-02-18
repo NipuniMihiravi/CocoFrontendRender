@@ -1708,7 +1708,7 @@ margin-top:50px;
         width: 100%;
          color: black;/* Full width on smaller screens */
       }
-      input[type="date"].input {
+      .input[type="date"].input {
                 width: 95% important!; /* Full width */
                     color: black; /* Ensure text is black */
                     padding: 10px; /* Match padding for consistent look */
