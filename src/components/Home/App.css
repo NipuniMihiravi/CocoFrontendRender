@@ -1640,10 +1640,11 @@ margin-top:50px;
   }
 
   /* Focus state for the date input */
-  input[type="date"].input:focus {
-    outline: none; /* Remove default focus outline */
-    border-color: #317873; /* Change border color on focus */
-  }
+  input[type="date"].input {
+            width: 95% important!; /* Full width */
+                color: black; /* Ensure text is black */
+                padding: 10px; /* Match padding for consistent look */
+                box-sizing: border-box; /* Ensure padding is included in width */
 
   /* Error message styling */
   .error {
