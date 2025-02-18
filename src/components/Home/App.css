@@ -1684,7 +1684,7 @@ margin-top:50px;
 
   /* Focus state for the date input */
   .input[type="date"].input {
-            width: 95% !important; /* Full width */
+            width: 95%; /* Full width */
                 color: black; /* Ensure text is black */
                 padding: 10px; /* Match padding for consistent look */
                 box-sizing: border-box; /* Ensure padding is included in width */
@@ -1709,7 +1709,7 @@ margin-top:50px;
          color: black;/* Full width on smaller screens */
       }
       .input[type="date"].input {
-                width: 95% important!; /* Full width */
+                width: 95% ; /* Full width */
                     color: black; /* Ensure text is black */
                     padding: 10px; /* Match padding for consistent look */
                     box-sizing: border-box; /* Ensure padding is included in width */
