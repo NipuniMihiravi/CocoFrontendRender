@@ -3277,6 +3277,13 @@ select:disabled {
     padding: 15px; /* Adjust padding for smaller screens */
     width: 100%; /* Full width for content and image */
   }
+  .about-events-images img {
+    width: 95%;
+    max-width: 200px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+  }
 }
 
 /* Mobile (small screens) */
@@ -3284,6 +3291,13 @@ select:disabled {
   .about-events-container {
     flex-direction: column; /* Stack vertically */
   }
+    .about-events-images img {
+      width: 95%;
+      max-width: 200px;
+      height: auto;
+      object-fit: cover;
+      border-radius: 8px;
+    }
 
   .about-events-content {
     order: 1; /* Show content first */
