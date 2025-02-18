@@ -80,12 +80,13 @@ html {
 
 /* Style for the cover image container to fit the viewport width */
 .cover-image {
-  position: relative;
+  object-fit: cover; /* Ensures the image maintains its aspect ratio while filling the container */
+       object-position: center;
   width: 100%;
   height: 95vh; /* Full height for larger screens */
 }
 .cover-image img {
-  position: relative;
+
   width: 100%;
   height: 95vh;
     object-fit: cover; /* Ensures the image maintains its aspect ratio while filling the container */
