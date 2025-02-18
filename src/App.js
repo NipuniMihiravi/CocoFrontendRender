@@ -12,16 +12,11 @@ import Special from './components/Home/Special';
 import Dayouting from './components/Home/Dayouting';
 import Preshoot from './components/Home/Preshoot';
 import Accomadation from './components/Home/Accomadation';
-import Awrudhu from './components/Home/Awrudhu';
-import BYOC from './components/Home/BYOC';
-
 import About from './components/Home/About';
 import Contact from './components/Home/Contact';
 import Package from './components/Home/Package';
 
-
 import ReservationForm2 from './components/Home/ReservationForm2';
-
 import MenuTable from './components/Home/MenuTable';
 import Offer from './components/Home/Offer';
 
@@ -51,11 +46,32 @@ const App = () => {
     };
   }, [location.pathname]); // Re-run effect when route changes
 
+  // Close menu when a link is clicked
+  const closeMenu = () => {
+    setMenuOpen(false);
+  };
 
-
+  // Toggle the menu
   const toggleMenu = () => {
     setMenuOpen(!isMenuOpen);
   };
+
+  // Close the menu when clicking outside
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      const menu = document.querySelector('.nav-links-container');
+      const hamburger = document.querySelector('.hamburger-icon');
+      if (menu && !menu.contains(event.target) && !hamburger.contains(event.target)) {
+        setMenuOpen(false);
+      }
+    };
+
+    window.addEventListener('click', handleClickOutside);
+
+    return () => {
+      window.removeEventListener('click', handleClickOutside);
+    };
+  }, []);
 
   return (
     <div>
@@ -64,8 +80,8 @@ const App = () => {
         <div className="navbar-container">
           <div className="logo-container">
             <Link to="/home">
-                         <img src={`${process.env.PUBLIC_URL}/images/logo.png`} alt="Logo" className="logo" />
-                        </Link>
+              <img src={`${process.env.PUBLIC_URL}/images/logo.jpg`} alt="Logo" className="logo" />
+            </Link>
           </div>
 
           {/* Hamburger Icon */}
@@ -75,27 +91,22 @@ const App = () => {
 
           <div className={`nav-links-container ${isMenuOpen ? 'open' : ''}`}>
             <ul className="nav-links">
-              <li><NavLink to="/home" className={({ isActive }) => (isActive ? 'active' : '')}>HOME</NavLink></li>
-              <li><NavLink to="/about" className={({ isActive }) => (isActive ? 'active' : '')}>ABOUT</NavLink></li>
+              <li><NavLink to="/home" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>HOME</NavLink></li>
+              <li><NavLink to="/about" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>ABOUT</NavLink></li>
               <li className="dropdown">
-                <NavLink to="/wedding" className={({ isActive }) => (isActive ? 'active' : '')}>SERVICE</NavLink>
+                <NavLink to="/wedding" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>SERVICE</NavLink>
                 <ul className="dropdown-content">
-                <li><NavLink to="/dayouting" className={({ isActive }) => (isActive ? 'active' : '')}>SPEND THE DAY</NavLink></li>
-                  <li><NavLink to="/wedding" className={({ isActive }) => (isActive ? 'active' : '')}>WEDDING EVENT</NavLink></li>
-
-                  <li><NavLink to="/special" className={({ isActive }) => (isActive ? 'active' : '')}>SPECIAL EVENTS</NavLink></li>
-                    <li><NavLink to="/awrudhu" className={({ isActive }) => (isActive ? 'active' : '')}>AWRUDHU EVENTS</NavLink></li>
-                    <li><NavLink to="/byoc" className={({ isActive }) => (isActive ? 'active' : '')}>BYOC</NavLink></li>
-                  <li><NavLink to="/preshoot" className={({ isActive }) => (isActive ? 'active' : '')}>PHOTO SHOOT</NavLink></li>
-                  <li><NavLink to="/accomadation" className={({ isActive }) => (isActive ? 'active' : '')}>ACCOMMODATION</NavLink></li>
+                  <li><NavLink to="/wedding" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>WEDDING EVENT</NavLink></li>
+                  <li><NavLink to="/special" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>SPECIAL EVENTS</NavLink></li>
+                  <li><NavLink to="/dayouting" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>DAY OUTING</NavLink></li>
+                  <li><NavLink to="/preshoot" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>PRE-SHOOT LOCATION</NavLink></li>
+                  <li><NavLink to="/accomadation" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>ACCOMMODATION</NavLink></li>
                 </ul>
               </li>
-              <li><NavLink to="/package" className={({ isActive }) => (isActive ? 'active' : '')}>PACKAGE</NavLink></li>
-              <li><NavLink to="/galleries" className={({ isActive }) => (isActive ? 'active' : '')}>GALLERY</NavLink></li>
-              <li><NavLink to="/contact" className={({ isActive }) => (isActive ? 'active' : '')}>CONTACT</NavLink></li>
+              <li><NavLink to="/package" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>PACKAGE</NavLink></li>
+              <li><NavLink to="/galleries" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>GALLERY</NavLink></li>
+              <li><NavLink to="/contact" onClick={closeMenu} className={({ isActive }) => (isActive ? 'active' : '')}>CONTACT</NavLink></li>
             </ul>
-            {/* Order Online button */}
-
           </div>
         </div>
       </nav>
@@ -117,10 +128,6 @@ const App = () => {
           <Route path="/about" element={<About />} />
           <Route path="/package" element={<Package />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/awrudhu" element={<Awrudhu />} />
-          <Route path="/byoc" element={<BYOC />} />
-
-
           <Route path="/booking" element={<ReservationForm2 />} />
         </Routes>
       </main>
@@ -135,4 +142,4 @@ const AppWrapper = () => (
   </Router>
 );
 
-export default AppWrapper
+export default AppWrapper;
