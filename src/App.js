@@ -19,9 +19,7 @@ import About from './components/Home/About';
 import Contact from './components/Home/Contact';
 import Package from './components/Home/Package';
 
-
 import ReservationForm2 from './components/Home/ReservationForm2';
-
 import MenuTable from './components/Home/MenuTable';
 import Offer from './components/Home/Offer';
 
@@ -42,7 +40,6 @@ const App = () => {
     };
 
     window.addEventListener('scroll', handleScroll);
-
     // Trigger handleScroll immediately to apply the effect on page load
     handleScroll();
 
@@ -85,8 +82,8 @@ const App = () => {
         <div className="navbar-container">
           <div className="logo-container">
             <Link to="/home">
-                         <img src={`${process.env.PUBLIC_URL}/images/logo.png`} alt="Logo" className="logo" />
-                        </Link>
+              <img src={`${process.env.PUBLIC_URL}/images/logo.png`} alt="Logo" className="logo" />
+            </Link>
           </div>
 
           {/* Hamburger Icon */}
@@ -96,27 +93,75 @@ const App = () => {
 
           <div className={`nav-links-container ${isMenuOpen ? 'open' : ''}`}>
             <ul className="nav-links">
-              <li><NavLink to="/home" className={({ isActive }) => (isActive ? 'active' : '')}>HOME</NavLink></li>
-              <li><NavLink to="/about" className={({ isActive }) => (isActive ? 'active' : '')}>ABOUT</NavLink></li>
+              <li>
+                <NavLink to="/home" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                  HOME
+                </NavLink>
+              </li>
+              <li>
+                <NavLink to="/about" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                  ABOUT
+                </NavLink>
+              </li>
               <li className="dropdown">
-                <NavLink to="/wedding" className={({ isActive }) => (isActive ? 'active' : '')}>SERVICE</NavLink>
+                <NavLink to="/wedding" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                  SERVICE
+                </NavLink>
                 <ul className="dropdown-content">
-                <li><NavLink to="/dayouting" className={({ isActive }) => (isActive ? 'active' : '')}>SPEND THE DAY</NavLink></li>
-                  <li><NavLink to="/wedding" className={({ isActive }) => (isActive ? 'active' : '')}>WEDDING EVENT</NavLink></li>
-
-                  <li><NavLink to="/special" className={({ isActive }) => (isActive ? 'active' : '')}>SPECIAL EVENTS</NavLink></li>
-                    <li><NavLink to="/awrudhu" className={({ isActive }) => (isActive ? 'active' : '')}>AWRUDHU EVENTS</NavLink></li>
-                    <li><NavLink to="/byoc" className={({ isActive }) => (isActive ? 'active' : '')}>BYOC</NavLink></li>
-                  <li><NavLink to="/preshoot" className={({ isActive }) => (isActive ? 'active' : '')}>PHOTO SHOOT</NavLink></li>
-                  <li><NavLink to="/accomadation" className={({ isActive }) => (isActive ? 'active' : '')}>ACCOMMODATION</NavLink></li>
+                  <li>
+                    <NavLink to="/dayouting" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                      SPEND THE DAY
+                    </NavLink>
+                  </li>
+                  <li>
+                    <NavLink to="/wedding" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                      WEDDING EVENT
+                    </NavLink>
+                  </li>
+                  <li>
+                    <NavLink to="/special" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                      SPECIAL EVENTS
+                    </NavLink>
+                  </li>
+                  <li>
+                    <NavLink to="/awrudhu" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                      AWRUDHU EVENTS
+                    </NavLink>
+                  </li>
+                  <li>
+                    <NavLink to="/byoc" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                      BYOC
+                    </NavLink>
+                  </li>
+                  <li>
+                    <NavLink to="/preshoot" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                      PHOTO SHOOT
+                    </NavLink>
+                  </li>
+                  <li>
+                    <NavLink to="/accomadation" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                      ACCOMMODATION
+                    </NavLink>
+                  </li>
                 </ul>
               </li>
-              <li><NavLink to="/package" className={({ isActive }) => (isActive ? 'active' : '')}>PACKAGE</NavLink></li>
-              <li><NavLink to="/galleries" className={({ isActive }) => (isActive ? 'active' : '')}>GALLERY</NavLink></li>
-              <li><NavLink to="/contact" className={({ isActive }) => (isActive ? 'active' : '')}>CONTACT</NavLink></li>
+              <li>
+                <NavLink to="/package" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                  PACKAGE
+                </NavLink>
+              </li>
+              <li>
+                <NavLink to="/galleries" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                  GALLERY
+                </NavLink>
+              </li>
+              <li>
+                <NavLink to="/contact" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                  CONTACT
+                </NavLink>
+              </li>
             </ul>
             {/* Order Online button */}
-
           </div>
         </div>
       </nav>
@@ -140,8 +185,6 @@ const App = () => {
           <Route path="/contact" element={<Contact />} />
           <Route path="/awrudhu" element={<Awrudhu />} />
           <Route path="/byoc" element={<BYOC />} />
-
-
           <Route path="/booking" element={<ReservationForm2 />} />
         </Routes>
       </main>
@@ -156,4 +199,4 @@ const AppWrapper = () => (
   </Router>
 );
 
-export default AppWrapper
+export default AppWrapper;
