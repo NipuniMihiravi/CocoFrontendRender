@@ -3152,6 +3152,15 @@ select:disabled {
     .image2-grid2 {
         grid-template-columns: 1fr; /* Stack images vertically on smaller screens */
     }
+    .about-header-service {
+         font-size: 18px;
+            color: #008080;
+            text-align: center;
+            margin-bottom: 50px;
+            font-weight: bold;
+            font-family: "Poppins", sans-serif;
+            text-transform: uppercase;
+    }
 }
 
 /* Media query for large screens (e.g., tablets) */
