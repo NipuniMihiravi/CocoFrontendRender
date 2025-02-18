@@ -2449,11 +2449,12 @@ p {
     align-items: center;
     padding: 20px;
     width: 100%;
-    height: auto;
-    max-height: 800px;
-    background-color: #87A96B; /* Light background color for contrast */
+    max-width: 1550px; /* Max width for large screens */
+    background-color: #87A96B; /* Light background color */
     flex-wrap: wrap; /* Allows wrapping of content on smaller screens */
-}
+    margin: 0 auto; /* Centers the container */
+    box-sizing: border-box;
+    }
 
 /* Table styling */
 .contact-table {

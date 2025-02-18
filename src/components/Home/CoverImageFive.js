@@ -12,7 +12,7 @@ const CoverImageFive = () => {
 
                         <td className="package-content">
                             <div className="package-content-text">
-                                <h1>Our Packages and Menu</h1>
+                                <h1>Cocoloco Packages </h1>
                                 <p>
                                     At Cocoloca Garden, we present you with exceptional packages designed for a memorable day spent with your loved ones.
                                 </p>
