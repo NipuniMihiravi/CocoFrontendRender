@@ -2293,7 +2293,7 @@ margin-top:50px;
 
 /* Masonry Grid for Natural Image Display */
 .image-grid {
-  column-count: 4; /* Creates a masonry effect with 4 columns */
+  column-count: 4; /* Default: 4 columns */
   column-gap: 10px; /* Space between columns */
 }
 
@@ -2319,18 +2319,24 @@ margin-top:50px;
 }
 
 /* Responsive Design */
+
+/* For screens smaller than 1024px (Tablets) */
 @media (max-width: 1024px) {
   .image-grid {
     column-count: 3; /* Reduce to 3 columns on tablets */
   }
 }
 
+/* For screens smaller than 768px (Mobile Devices) */
 @media (max-width: 767px) {
   .image-grid {
-    column-count: 2; /* Reduce to 2 columns on mobile */
+    column-count: 1; /* Display 1 column on mobile devices */
+  }
+
+  .galleries-image-item {
+    margin-bottom: 15px; /* Add a bit more space between images */
   }
 }
-
 
 
 
