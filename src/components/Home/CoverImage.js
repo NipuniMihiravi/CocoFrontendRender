@@ -13,6 +13,7 @@ const CoverImage = () => {
         // Hard-coded image paths instead of base64 data
         const hardCodedImages = [
             { imageData: "/images/serv4.webp" }, // Replace with the actual paths to your images
+            { imageData: "/images/new.webp" },
             { imageData: "/images/new2.webp" },
             { imageData: "/images/cover5.webp" },
 
