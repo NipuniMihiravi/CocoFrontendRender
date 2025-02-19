@@ -69,7 +69,7 @@ const Service1 = () => {
     } else if (service === 'BYOC') {
       navigate('/byoc');
     } else if (service === 'Accommodation') {
-      navigate('/accommodation');
+      navigate('/accomadation');
     }
   };
 

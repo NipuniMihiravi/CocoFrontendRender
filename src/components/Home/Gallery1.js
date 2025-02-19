@@ -24,7 +24,7 @@ const Gallery1 = () => {
 
     const navigateMoreGallery = () => {
         // Replace with the actual navigation logic, e.g., using react-router-dom
-        window.location.href = '/more-gallery';
+        window.location.href = '/galleries';
     };
 
     return (
