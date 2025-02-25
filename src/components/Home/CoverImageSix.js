@@ -27,7 +27,7 @@ const CoverImageSix = () => {
                                     </p>
                                     <ul>
                                         <li><strong>Phone:</strong> +94 77 782 8629</li>
-                                        <li><strong>Email:</strong> info@cocolocagarden.com</li>
+                                        <li><strong>Email:</strong> cocolocogardens@gmail.com</li>
                                         <li><strong>Address:</strong> 179/2 Sambodhi Mawatha, Polgasowita, Sri Lanka</li>
                                         <li><strong>Operating Hours:</strong> Monday-Sunday, 9 AM - 11 PM</li>
                                     </ul>

@@ -1,12 +1,14 @@
-import React, { useState } from "react";
+import React, { useState, useRef } from "react";
 import axios from "axios";
 import { Dialog, DialogActions, DialogContent, DialogContentText, DialogTitle, Button } from "@mui/material";
 import PhoneInput from 'react-phone-input-2';
 import 'react-phone-input-2/lib/style.css';
+import emailjs from '@emailjs/browser';
 
 import "./App.css";
 
 const ReservationForm = () => {
+  const form = useRef();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -57,27 +59,29 @@ const ReservationForm = () => {
     return Object.keys(tempErrors).length === 0;
   };
 
-  const handleSubmit = async () => {
+  const handleSubmit = (e) => {
+    e.preventDefault();
     if (validateForm()) {
-      try {
-        const response = await axios.post("/contact", formData);
-        console.log("Form Submitted:", response.data);
-        setOpenConfirmDialog(false);
-        setOpenSuccessDialog(true);
-      } catch (error) {
-        console.error("Error submitting form:", error);
-        alert("There was an error submitting the form.");
-      }
-    } else {
-      setOpenConfirmDialog(false);
+      sendEmail(e);
     }
   };
 
-  const handleFormSubmit = (e) => {
+  const sendEmail = (e) => {
     e.preventDefault();
-    if (validateForm()) {
-      setOpenConfirmDialog(true);
-    }
+
+    emailjs
+      .sendForm('service_jbic07o', 'template_0u4bock', form.current, {
+        publicKey: 'BLE7nR9bvo_Yd58YRaleB',
+      })
+      .then(
+        () => {
+          console.log('SUCCESS!');
+          setOpenSuccessDialog(true);  // Show success dialog
+        },
+        (error) => {
+          console.log('FAILED...', error.text);
+        }
+      );
   };
 
   const handleCloseConfirmDialog = () => {
@@ -91,7 +95,7 @@ const ReservationForm = () => {
   return (
     <div className="reservation-form-container">
       <h2>Contact Us For Your Reservation</h2>
-      <form onSubmit={handleFormSubmit} className="form">
+      <form ref={form} onSubmit={handleSubmit}>
         {/* Name and Email in same row */}
         <div className="row">
           <div className="inputGroup">
@@ -114,7 +118,6 @@ const ReservationForm = () => {
               country={"us"} // Default country
               value={formData.phone}
               onChange={handlePhoneChange}
-
             />
             {errors.phone && <span className="error">{errors.phone}</span>}
           </div>
@@ -153,7 +156,7 @@ const ReservationForm = () => {
           If you do not consent we will not store any personal information and will only send an email with the relevant details in order to service your requests.
         </p>
 
-        <button type="submit" className="res-button">Submit</button>
+        <button type="submit" className="res-button" value="Send">Submit</button>
       </form>
 
       {/* Confirmation Dialog */}

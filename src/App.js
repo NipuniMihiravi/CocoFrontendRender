@@ -82,7 +82,7 @@ const App = () => {
         <div className="navbar-container">
           <div className="logo-container">
             <Link to="/home">
-              <img src={`${process.env.PUBLIC_URL}/images/logo.png`} alt="Logo" className="logo" />
+              <img src={`${process.env.PUBLIC_URL}/images/logo.webp`} alt="Logo" className="logo" />
             </Link>
           </div>
 
