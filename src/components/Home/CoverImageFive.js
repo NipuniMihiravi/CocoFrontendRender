@@ -5,25 +5,16 @@ import './App.css'; // Assuming your CSS file
 const CoverImageFive = () => {
 
     return (
-        <div className="package-container">
-            <table className="package-table">
-                <tbody>
-                    <tr>
 
-                        <td className="package-content">
-                            <div className="package-content-text">
-                                <h1>Cocoloco Packages </h1>
-                                <p>
-                                    At Cocoloca Garden, we present you with exceptional packages designed for a memorable day spent with your loved ones.
-                                </p>
-                            </div>
-                        </td>
+    <div className="cover-image-background">
+                <div className="image1-text reveal">
+                    <h1>Cocoloco Packages</h1>
+                    <p>
+                         At Cocoloca Garden, we present you with exceptional packages designed for a memorable day spent with your loved ones.
+                    </p>
+                </div>
+            </div>
 
-
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     );
 };
 

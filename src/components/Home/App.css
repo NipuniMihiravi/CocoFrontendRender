@@ -267,7 +267,7 @@ margin-top:50px;
 
 /* Navbar default state */
 .navbar {
-    background-color: transparent; /* Default background color */
+     background-color: rgba(53, 96, 53, 0.9); /* Default background color */
     transition: background-color 0.3s ease; /* Smooth transition effect */
     height: 80px;
     position: fixed;
@@ -279,7 +279,7 @@ margin-top:50px;
 
 /* Navbar color when scrolled */
 .navbar.scrolled {
-    background-color: rgba(103, 146, 103, 0.7);
+    background-color: rgba(53, 96, 53, 0.9);
     color: #006241;
 }
 
@@ -1273,8 +1273,8 @@ margin-top:50px;
 /* Container for the cover image */
 .cover-image-background {
     background-color: #87A96B;
-    width: 100%;
-    height: 400px; /* Adjust height as needed */
+    width: 90%;
+    height: 300px; /* Adjust height as needed */
     position: relative;
     display: flex;
     justify-content: center;
@@ -1539,7 +1539,7 @@ margin-top:50px;
 
   /* Reservation Form */
   .reservation-form-container {
-    max-width: 1300px;
+    max-width: 800px;
     height: auto;
     margin: 0 auto;
     padding: 30px; /* Increase padding for better spacing */
