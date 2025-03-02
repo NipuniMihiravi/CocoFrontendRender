@@ -492,85 +492,81 @@ margin-top:50px;
   box-sizing: border-box;
   overflow-y: auto;
 }
-.nav-links.hamburger-icon {
-  padding: 0;
-  margin: 0;
-  margin-top:20px;
-  display: flex;
-  flex-direction: column; /* Make links stack vertically */
-  align-items: left; /* Center align the links */
-  width: 100%;
-}
+
 /* Stack nav links vertically inside the hamburger menu */
 .nav-links-container.open .nav-links {
   display: flex;
   flex-direction: column; /* Stack links vertically */
-   align-items: flex-start; /* Align links to the left */
-  width: 100%; /* Ensure it takes the full width */
+  align-items: flex-start; /* Align links to the left */
+  width: 100%;
   margin: 0;
   letter-spacing: 1px;
   padding: 0;
 }
 
+/* Styling for each link in the menu */
 .nav-links-container.open .nav-links li {
-  width: 100%; /* Make each item take full width of the container */
-  margin-bottom: 10px; /* Space between each link */
-
+  width: 100%;
+  margin-bottom: 5px; /* Space between each link */
 }
 
 .nav-links-container.open .nav-links a {
   padding: 15px; /* Add padding to make links taller */
-  font-size: 15px; /* Slightly larger font size for better visibility */
+  font-size: 14px; /* Slightly larger font size for better visibility */
   text-align: left;
-  letter-spacing: 1px;
+  letter-spacing: 1.5px;
   display: block; /* Make the link block level */
-    padding: 15px; /* Add padding to make links taller */
-    font-size: 15px; /* Adjust font size */
-    height: 1px; /* Set link height to 1.5rem */
-    margin-top:10px;
-    margin-left:30px;
-    text-align: left; /* Align text to the left */
+  height: 1.5rem; /* Set link height to 1.5rem */
+  margin-top: 2px;
+  margin-left: 30px;
+  text-align: left;
 }
+
+/* Dropdown content hidden by default */
 .nav-links-container li .dropdown-content {
-    display: none; /* Hidden by default */
-    position: absolute;
-    top: 100%; /* Places the dropdown directly below the parent link */
-    left: 0;
-    background-color: #87A96B; /* Background color for the dropdown */
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Adds a shadow to the dropdown */
-    min-width: 200px; /* Minimum width for the dropdown */
-    z-index: 1;
-    padding: 0; /* Remove extra padding */
-    text-align: left; /* Left align the dropdown content */
+  display: none; /* Hidden by default */
+  position: absolute;
+  top: 100%; /* Places the dropdown directly below the parent link */
+  left: 0;
+  background-color: #87A96B; /* Background color for the dropdown */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Adds a shadow to the dropdown */
+  min-width: 200px; /* Minimum width for the dropdown */
+  z-index: 2; /* Ensure the dropdown is on top of other content */
+  padding: 0;
+  text-align: left;
+  transition: opacity 0.3s ease-in-out; /* Smooth transition for visibility */
 }
 
 /* Show dropdown on hover */
 .nav-links-container li:hover .dropdown-content {
-    display: block;
+  display: block;
+  opacity: 1; /* Ensure it's visible */
 }
-.nav-links-container dropdown-content li {
-    display: block;
-    padding: 1px 1px;
+
+/* Style for dropdown items */
+.nav-links-container .dropdown-content li {
+  display: block;
+  padding: 1px 1px;
 }
 
 /* Links in the dropdown */
-.nav-links-container dropdown-content li a {
-    color: white; /* Same color as the main navbar links */
-    text-decoration: none;
-    font-size: 13px;
-    padding: 10px 16px;
-    display: block; /* Full-width clickable area */
-    transition: background-color 0.3s;
+.nav-links-container .dropdown-content li a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 10px 16px;
+  display: block; /* Full-width clickable area */
+  transition: background-color 0.3s;
 }
 
 /* Hover effect for dropdown links */
-.nav-links-container dropdown-content li a:hover {
-    color: #f8f0f0; /* Changes link color on hover */
+.nav-links-container .dropdown-content li a:hover {
+  color: #f8f0f0;
 }
 
 /* Optional: Active link style in the dropdown */
-.nav-links-container dropdown-content li a.active {
-    color: pink;
+.nav-links-container .dropdown-content li a.active {
+  color: pink;
 }
 
 /* Ensure the nav links are hidden by default on smaller screens */
@@ -583,7 +579,6 @@ margin-top:50px;
   display: block;
 }
 
-
 /* On larger screens, show the links and hide the hamburger */
 @media (min-width: 768px) {
   .nav-links-container {
@@ -592,7 +587,6 @@ margin-top:50px;
   .navbar .hamburger-icon {
     display: none;
   }
-
 }
 
 
