@@ -2713,7 +2713,7 @@ p {
     justify-content: flex-start; /* Align the logo to the left */
     align-items: flex-start; /* Align the logo to the top */
     margin-top: 30px;
-    margin-left:100px;
+    margin-left:70px;
 }
 
 .logos img {
