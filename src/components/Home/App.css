@@ -548,6 +548,30 @@ margin-top:50px;
 .nav-links-container li:hover .dropdown-content {
     display: block;
 }
+.nav-links-container dropdown-content li {
+    display: block;
+    padding: 1px 1px;
+}
+
+/* Links in the dropdown */
+.nav-links-container dropdown-content li a {
+    color: white; /* Same color as the main navbar links */
+    text-decoration: none;
+    font-size: 13px;
+    padding: 10px 16px;
+    display: block; /* Full-width clickable area */
+    transition: background-color 0.3s;
+}
+
+/* Hover effect for dropdown links */
+.nav-links-container dropdown-content li a:hover {
+    color: #f8f0f0; /* Changes link color on hover */
+}
+
+/* Optional: Active link style in the dropdown */
+.nav-links-container dropdown-content li a.active {
+    color: pink;
+}
 
 /* Ensure the nav links are hidden by default on smaller screens */
 .nav-links-container {
