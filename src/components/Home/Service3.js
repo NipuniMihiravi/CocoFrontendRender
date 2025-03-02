@@ -25,7 +25,7 @@ const Service3 = () => {
                                  <h2 className="about-header-service">Special Event Celebrations</h2>
                                  <p className="about-events-description">
                                 <p>At Cocoloco, we believe every celebration deserves to be unforgettable, and that’s why we go above and beyond to make your special events extraordinary. Whether it's a <strong>lively birthday bash, a charming bridal shower, Anniversary, Co-Operate Events or any other gathering close to your heart,</strong> our garden venue offers an ideal blend of elegance and fun. The expansive, lush outdoor space is designed to host events of all sizes, from intimate gatherings to large-scale celebrations, surrounded by nature’s beauty.</p>
-                                <p>At Cocoloco Garden, it’s not just a party—it’s an experience where memories are made, laughter is shared, and moments are cherished forever. Let us help you create the perfect atmosphere to celebrate life’s milestones, making your event as vibrant and unforgettable as our surroundings.</p>
+                                <p>At Cocoloco Garden, it’s not just a party, it’s an experience where memories are made, laughter is shared, and moments are cherished forever. Let us help you create the perfect atmosphere to celebrate life’s milestones, making your event as vibrant and unforgettable as our surroundings.</p>
                                 </p>
 
                                <button className="service-button" onClick={handleNavigate}>
