@@ -1,35 +1,49 @@
 import React, { useState, useRef } from "react";
 import axios from "axios";
 import { Dialog, DialogActions, DialogContent, DialogContentText, DialogTitle, Button } from "@mui/material";
-import PhoneInput from 'react-phone-input-2';
-import 'react-phone-input-2/lib/style.css';
 import emailjs from '@emailjs/browser';
 
 import "./App.css";
 
 const ReservationForm = () => {
   const form = useRef();
+
+  // EmailJS Configuration Variables
+  const SERVICE_ID = "service_81tsk46";
+  const TEMPLATE_ID = "template_eu7wec1";
+  const USER_ID = "xTO7fyT-GZuWL8lwM"; // Use your actual user ID
+
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     phone: "",
     functionDate: "",
     event: "",
-    specialNote: "",
+    specialNote: ""
   });
 
   const [errors, setErrors] = useState({});
   const [openConfirmDialog, setOpenConfirmDialog] = useState(false);
   const [openSuccessDialog, setOpenSuccessDialog] = useState(false);
 
+  // Handle form field changes
   const handleChange = (e) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
+    const { name, value } = e.target;
+    setFormData(prevState => ({
+      ...prevState,
+      [name]: value
+    }));
   };
 
-  const handlePhoneChange = (value) => {
-    setFormData({ ...formData, phone: value });
+  // Handle phone number change
+  const handlePhoneChange = (e) => {
+    setFormData(prevState => ({
+      ...prevState,
+      phone: e.target.value
+    }));
   };
 
+  // Validate the form fields
   const validateForm = () => {
     let tempErrors = {};
 
@@ -59,31 +73,32 @@ const ReservationForm = () => {
     return Object.keys(tempErrors).length === 0;
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    if (validateForm()) {
-      sendEmail(e);
-    }
-  };
-
+  // Send email using EmailJS
   const sendEmail = (e) => {
     e.preventDefault();
 
-    emailjs
-      .sendForm('service_jbic07o', 'template_0u4bock', form.current, {
-        publicKey: 'BLE7nR9bvo_Yd58YRaleB',
-      })
-      .then(
-        () => {
-          console.log('SUCCESS!');
-          setOpenSuccessDialog(true);  // Show success dialog
-        },
-        (error) => {
-          console.log('FAILED...', error.text);
-        }
-      );
+    // Validate form before sending
+    if (!validateForm()) {
+      return;
+    }
+
+    emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, form.current, USER_ID)
+      .then(() => {
+        setOpenSuccessDialog(true);
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          functionDate: "",
+          event: "",
+          specialNote: ""
+        });
+      }, (error) => {
+        console.error("Email sending error:", error);
+      });
   };
 
+  // Close dialogs
   const handleCloseConfirmDialog = () => {
     setOpenConfirmDialog(false);
   };
@@ -95,50 +110,81 @@ const ReservationForm = () => {
   return (
     <div className="reservation-form-container">
       <h2>Contact Us For Your Reservation</h2>
-      <form ref={form} onSubmit={handleSubmit}>
+      <form ref={form} onSubmit={sendEmail}>
         {/* Name and Email in same row */}
         <div className="row">
           <div className="inputGroup">
-            <label className="label">Name:</label>
-            <input type="text" name="name" value={formData.name} onChange={handleChange} className="input" required />
+            <input
+              type="text"
+              name="name"
+              value={formData.name}
+              onChange={handleChange}
+              className="input"
+              placeholder="Name"
+              required
+            />
             {errors.name && <span className="error">{errors.name}</span>}
           </div>
           <div className="inputGroup">
-            <label className="label">Email:</label>
-            <input type="email" name="email" value={formData.email} onChange={handleChange} className="input" required />
+            <input
+              type="email"
+              name="email"
+              value={formData.email}
+              onChange={handleChange}
+              className="input"
+              placeholder="Email"
+              required
+            />
             {errors.email && <span className="error">{errors.email}</span>}
           </div>
         </div>
 
-        {/* Phone, Date, and Event selection in same row */}
+        {/* Phone number */}
+
+
+        {/* Date and Event selection in same row */}
         <div className="row">
+        <div className="inputGroup">
+                    <input
+                      type="text"
+                      name="phone"
+                      value={formData.phone}
+                      onChange={handlePhoneChange}
+                      className="input"
+                      placeholder="Phone Number"
+                      required
+                    />
+                    {errors.phone && <span className="error">{errors.phone}</span>}
+                  </div>
           <div className="inputGroup">
-            <label className="label">Phone:</label>
-            <PhoneInput
-              country={"us"} // Default country
-              value={formData.phone}
-              onChange={handlePhoneChange}
+            <input
+              type="date"
+              name="functionDate"
+              value={formData.functionDate}
+              onChange={handleChange}
+              className="input"
+              required
             />
-            {errors.phone && <span className="error">{errors.phone}</span>}
-          </div>
-          <div className="inputGroup">
-            <label className="label">Function Date:</label>
-            <input type="date" name="functionDate" value={formData.functionDate} onChange={handleChange} className="input" required />
             {errors.functionDate && <span className="error">{errors.functionDate}</span>}
           </div>
           <div className="inputGroup">
-            <label className="label">Event:</label>
-            <select name="event" value={formData.event} onChange={handleChange} className="input" required>
+            <select
+              name="event"
+              value={formData.event}
+              onChange={handleChange}
+              className="input"
+              required
+            >
               <option value="">Select an event</option>
-              <option value="wedding">Wedding Event</option>
-              <option value="birthday">Birthday Event</option>
-              <option value="special">Special Event</option>
-              <option value="auvrudu">Auvrudhu Event</option>
-              <option value="day">Spend The Day - Morning</option>
-              <option value="night">Spend The Day - Evening</option>
-              <option value="cooperate">Co-operate Event</option>
-              <option value="shoot">Photo Shoot</option>
-              <option value="accommodation">Accommodation</option>
+              <option value="Wedding Event">Wedding Event</option>
+              <option value="Birthday Event">Birthday Event</option>
+              <option value="Special Event">Special Event</option>
+              <option value="Auvrudhu Event">Auvrudhu Event</option>
+              <option value="Spend The Day - Morning">Spend The Day - Morning</option>
+              <option value="Spend The Day - Evening">Spend The Day - Evening</option>
+              <option value="Co-operate Event">Co-operate Event</option>
+              <option value="Photo Shoot">Photo Shoot</option>
+              <option value="Accommodation">Accommodation</option>
             </select>
             {errors.event && <span className="error">{errors.event}</span>}
           </div>
@@ -146,8 +192,12 @@ const ReservationForm = () => {
 
         {/* Special Note */}
         <div className="inputGroup">
-          <label className="label">Special Note:</label>
-          <textarea name="specialNote" value={formData.specialNote} onChange={handleChange} />
+          <textarea
+            name="specialNote"
+            value={formData.specialNote}
+            onChange={handleChange}
+            placeholder="Special Note"
+          />
         </div>
 
         {/* Consent Paragraph */}
@@ -169,7 +219,7 @@ const ReservationForm = () => {
         </DialogContent>
         <DialogActions>
           <Button onClick={handleCloseConfirmDialog} color="secondary">No</Button>
-          <Button onClick={handleSubmit} color="primary" autoFocus>Yes</Button>
+          <Button onClick={sendEmail} color="primary" autoFocus>Yes</Button>
         </DialogActions>
       </Dialog>
 
