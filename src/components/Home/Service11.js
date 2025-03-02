@@ -14,7 +14,7 @@ const Service11 = () => {
 
     <div className="about-events-container">
                     {/* First table for images and content */}
-                    <div className="about-events-grid">
+
                     <div className="about-events-images">
                                      <img src="/images/company.webp" alt="about" />
                                      <img src="/images/special1.webp" alt="about" />
@@ -43,7 +43,7 @@ const Service11 = () => {
                                 Click Here For See More Gallery ..
                             </button>
                        </div>
-                                                                                 </div>
+
                                                                                </div>
     );
 };

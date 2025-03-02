@@ -13,7 +13,7 @@ const Service3 = () => {
     return (
     <div className="about-events-container">
                 {/* First table for images and content */}
-                <div className="about-events-grid">
+
                 <div className="about-events-images">
                                  <img src="/images/dayout.webp" alt="about" />
                                  <img src="/images/dayout2.webp" alt="about" />
@@ -31,7 +31,7 @@ const Service3 = () => {
                                 Click Here For See More Gallery ..
                             </button>
                         </div>
-                                                          </div>
+
                                                         </div>
 
 

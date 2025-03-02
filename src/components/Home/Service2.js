@@ -12,7 +12,7 @@ const Service2 = () => {
 
     return (
        <div className="about-events-container">
-             <div className="about-events-grid">
+
                {/* First section: Images */}
                <div className="about-events-images">
                  <img src="/images/coco6.webp" alt="about" />
@@ -37,7 +37,7 @@ const Service2 = () => {
 
 
                </div>
-             </div>
+
            </div>
     );
 };

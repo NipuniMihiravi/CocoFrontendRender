@@ -13,7 +13,7 @@ const Service9 = () => {
     return (
      <div className="about-events-container">
                     {/* First table for images and content */}
-                    <div className="about-events-grid">
+
                     <div className="about-events-images">
                                      <img src="/images/dayout1.webp" alt="about" />
                                      <img src="/images/dayout2.webp" alt="about" />

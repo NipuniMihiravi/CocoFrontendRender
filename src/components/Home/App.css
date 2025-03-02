@@ -6,7 +6,7 @@ body {
   padding: 0;
   background-color: white; /* Change this color to your desired background color */
   overflow-x: hidden; /* Prevent horizontal scrolling */
-  letter-spacing: 0.01125rem;
+  letter-spacing: 1px;
   font-size: 16px; /* Default font size */
   line-height: 1.5; /* Improve text readability */
   height: 100%; /* Ensure the body takes up the full height of the viewport */
@@ -28,7 +28,7 @@ body {
   body {
     font-size: 14px; /* Adjust font size for tablet screens */
     line-height: 1.6; /* Increase line-height for better readability on smaller screens */
-    letter-spacing: 0.009rem;
+    letter-spacing: 1px;
     padding: 10px; /* Ensure some padding on the sides for better content presentation */
   }
   /* Make the body use the full viewport height */
@@ -42,7 +42,7 @@ body {
   body {
     font-size: 13px; /* Smaller font for mobile screens */
     line-height: 1.7; /* Increase line-height further for small screens */
-    letter-spacing: 0.008rem; /* Slightly reduced letter spacing */
+    letter-spacing: 1px;
     padding: 5px; /* Add small padding for mobile screens */
   }
   /* Make the body content more adaptable to screen size */
@@ -469,6 +469,7 @@ margin-top:50px;
   display: block;
   font-size: 20px;
   cursor: pointer;
+  letter-spacing: 1px;
   color: white;
   z-index: 11;
   position: absolute;
@@ -481,10 +482,11 @@ margin-top:50px;
   display: block;
   background-color: #679267;
   position: fixed;
+  letter-spacing: 1px;
   top: 0;
   left: 0;
   height: 100%;
-  width: 200px;
+  width: 440px;
   z-index: 10;
   padding: 20px;
   box-sizing: border-box;
@@ -493,10 +495,51 @@ margin-top:50px;
 .nav-links.hamburger-icon {
   padding: 0;
   margin: 0;
+  margin-top:20px;
   display: flex;
   flex-direction: column; /* Make links stack vertically */
-  align-items: center; /* Center align the links */
+  align-items: left; /* Center align the links */
   width: 100%;
+}
+/* Stack nav links vertically inside the hamburger menu */
+.nav-links-container.open .nav-links {
+  display: flex;
+  flex-direction: column; /* Stack links vertically */
+   align-items: flex-start; /* Align links to the left */
+  width: 100%; /* Ensure it takes the full width */
+  margin: 0;
+  letter-spacing: 1px;
+  padding: 0;
+}
+
+.nav-links-container.open .nav-links li {
+  width: 100%; /* Make each item take full width of the container */
+  margin-bottom: 10px; /* Space between each link */
+
+}
+
+.nav-links-container.open .nav-links a {
+  padding: 15px; /* Add padding to make links taller */
+  font-size: 15px; /* Slightly larger font size for better visibility */
+  text-align: left;
+  letter-spacing: 1px;
+  display: block; /* Make the link block level */
+    padding: 15px; /* Add padding to make links taller */
+    font-size: 15px; /* Adjust font size */
+    height: 1px; /* Set link height to 1.5rem */
+    margin-top:10px;
+    margin-left:30px;
+    text-align: left; /* Align text to the left */
+}
+
+/* Ensure the nav links are hidden by default on smaller screens */
+.nav-links-container {
+  display: none;
+}
+
+/* Show nav links container when hamburger icon is clicked (open) */
+.nav-links-container.open {
+  display: block;
 }
 
 
@@ -559,7 +602,7 @@ margin-top:50px;
 
 .about-header {
   font-size: 26px;
-  letter-spacing: 0.01125rem;
+  letter-spacing: 1px;
     color:#008080;
     text-align: center;
     weight:bold;
@@ -568,7 +611,7 @@ margin-top:50px;
 }
 .about-headerr  {
   font-size: 15px;
-  letter-spacing: 0.01125rem;
+  letter-spacing: 1px;
     color:gray;
     text-align: center;
     line-height: 0.5; /* Set line spacing to 1.5 */
@@ -580,7 +623,7 @@ margin-top:50px;
 
 .about-description {
   font-size: 15px;
-  letter-spacing: 0.01125rem;
+  letter-spacing: 1px;
     margin-bottom: 30px;
     color: gray; /* Change font color to gray */
     line-height: 1.75; /* Set line spacing to 1.5 */
@@ -595,6 +638,7 @@ margin-top:50px;
     border: 3px solid #71BC78;
     padding: 10px 20px;
     font-size: 13px;
+    letter-spacing: 1px;
     cursor: pointer;
     display: block;
     margin: 0 auto; /* Center the button */
@@ -610,6 +654,7 @@ margin-top:50px;
 .about-btn .btn a {
   color: white;
    text-decoration: none;
+   letter-spacing: 1px;
 
 }
 
@@ -689,6 +734,7 @@ margin-top:50px;
 .section-header {
     font-size: 26px;
     color: #008080;
+    letter-spacing: 1px;
     text-align: center;
     margin-bottom: 50px;
     font-weight: bold; /* Corrected from 'weight' to 'font-weight' */
@@ -725,6 +771,7 @@ margin-top:50px;
   grid-template-columns: repeat(2, 1fr); /* Two equal columns */
   gap: 15px; /* Space between buttons */
   min-width: 300px;
+
 }
 
 .service-rectangle {
@@ -734,6 +781,7 @@ margin-top:50px;
     font-size: 15px;
     border-radius: 10px;
     transition: background-color 0.3s ease;
+    letter-spacing:1px;
     cursor: pointer;
      color: white;
       border: none;
@@ -815,6 +863,7 @@ margin-top:50px;
 
 .facility-header {
     font-size: 26px;
+    letter-spacing: 1px;
     color: #008080;
     text-align: center;
     margin-bottom: 50px;
@@ -828,6 +877,7 @@ margin-top:50px;
     justify-content: space-around;
     align-items: flex-start; /* Align items at the start */
     margin-bottom: 20px;
+    letter-spacing: 1px;
 }
 
 .facility-square {
@@ -995,6 +1045,7 @@ margin-top:50px;
 /* Button styling */
 .gallery-button {
     background-color: #317873;
+    letter-spacing: 1px;
     color: white;
     border: 3px solid #71BC78;
     padding: 10px 20px;
@@ -1062,11 +1113,13 @@ margin-top:50px;
     animation: fadeIn 2s ease-in-out; /* Animation added */
     text-align: center; /* Center align text for mobile */
     padding: 10px; /* Add padding for better spacing */
+    letter-spacing: 1px;
 }
 
 .image4-textt h1 {
     color: black;
     line-height: 1.2;
+    letter-spacing: 1px;
     font-size: 28px; /* Adjust font size for mobile */
     font-family: "Poppins", sans-serif;
     font-weight: bold;
@@ -1077,6 +1130,7 @@ margin-top:50px;
     margin-top: 50px;
     font-size: 15px; /* Adjust for smaller screens */
     margin-bottom: 20px;
+    letter-spacing: 1px;
     margin-right: 20px;
     color: gray;
     line-height: 1.75; /* Set line spacing */
@@ -1138,10 +1192,12 @@ margin-top:50px;
 .facility-header {
     text-align: center;
     margin: 40px 0;
+    letter-spacing: 1px;
 }
 
 .facility-header h2 {
     font-size: 26px;
+    letter-spacing: 1px;
     color: #008080;
     font-family: "Poppins", sans-serif;
     margin-top: 90px;
@@ -1204,18 +1260,21 @@ margin-top:50px;
     flex: 2;
     padding: 20px; /* Add padding for better spacing */
     text-align: center; /* Align text to the center for better readability */
+    letter-spacing: 1px;
 }
 
 .facility-info h2 {
     color: #006241; /* Facility heading color */
     font-size: 18px; /* Slightly smaller heading size */
     margin-bottom: 10px; /* Space below the heading */
+    letter-spacing: 1px;
 }
 
 .facility-info p {
     font-size: 15px; /* Adjusted paragraph size */
     color: #555; /* Darker gray for better readability */
     line-height: 1.6; /* Increase line spacing for better readability */
+    letter-spacing: 1px;
 }
 
 /* Responsive Styles */
@@ -1273,7 +1332,8 @@ margin-top:50px;
 /* Container for the cover image */
 .cover-image-background {
     background-color: #87A96B;
-    width: 90%;
+    letter-spacing:1px;
+    width: 95%;
     height: 300px; /* Adjust height as needed */
     position: relative;
     display: flex;
@@ -1288,6 +1348,7 @@ margin-top:50px;
 .image1-text h1 {
     font-size: 35px;
     margin-bottom: 30px;
+    letter-spacing: 1.5px;
     margin-top: 100px;
     font-family: "Poppins", sans-serif;
     text-transform: uppercase;
@@ -1299,6 +1360,7 @@ margin-top:50px;
 /* Paragraph text under the heading */
 .image1-text p {
     max-width: 1200px;
+    letter-spacing: 1px;
     font-size: 15px;
     margin-bottom: 20px;
     color: white; /* White text for contrast */
@@ -1460,6 +1522,7 @@ margin-top:50px;
   .content-column h2 {
       font-size: 26px;
                color:#008080;
+               letter-spacing: 1px;
                text-align: center;
                margin-bottom: 50px;
                weight:bold;
@@ -1473,6 +1536,7 @@ margin-top:50px;
             margin-bottom: 30px;
             color: gray; /* Change font color to gray */
             line-height: 1.7; /* Set line spacing to 1.5 */
+            letter-spacing: 1px;
             text-align: center; /* Justify the text */
 
   }
@@ -1481,6 +1545,7 @@ margin-top:50px;
       background-color: #317873;
           color: white;
           border: 3px solid #71BC78;
+          letter-spacing: 1px;
           padding: 10px 20px;
           font-size: 13px;
           cursor: pointer;
@@ -1551,6 +1616,7 @@ margin-top:50px;
 
   .reservation-form-container h2 {
     font-size: 26px;
+    letter-spacing: 1px;
     color: #008080;
     text-align: center;
     margin-bottom: 20px;
@@ -1562,6 +1628,7 @@ margin-top:50px;
   .form {
     display: flex;
     flex-direction: column;
+    letter-spacing: 1px;
   }
 
   .row {
@@ -1579,19 +1646,14 @@ margin-top:50px;
     margin-right: 0;
   }
 
-  .label {
-    display: block; /* Ensure labels are on their own line */
-    margin-bottom: 10px; /* Add space between label and input */
-    font-weight: bold;
-    font-size: 15px;
-    color: gray; /* Change font color to gray */
-  }
+
 
   .input {
     width: 90%; /* Use full width of container */
     padding: 10px; /* Increase padding for better readability */
     margin-bottom: 15px; /* Add space between inputs and rows */
     border-radius: 5px;
+    letter-spacing:1.5px;
     border: 3px solid #2E8B57;
   }
 
@@ -1600,6 +1662,7 @@ margin-top:50px;
     padding: 10px; /* Increase padding for better readability */
     margin-bottom: 15px; /* Add space between inputs and rows */
     border-radius: 5px;
+    letter-spacing:1.5px;
     border: 3px solid #2E8B57;
   }
 
@@ -1608,18 +1671,22 @@ margin-top:50px;
     padding: 10px; /* Match padding with inputs */
     margin-bottom: 20px; /* Add space below textarea */
     border-radius: 5px;
+    letter-spacing:1.5px;
     border: 3px solid #2E8B57;
     min-height: 100px; /* Slightly increase height */
   }
 
   .res-button {
     background-color: #317873;
+    letter-spacing: 1px;
     color: white;
+    width:300px;
     border: 3px solid #71BC78;
     padding: 10px 20px;
-    font-size: 13px;
+    font-size: 15px;
     cursor: pointer;
     display: block;
+    letter-spacing:1.5px;
     margin: 0 auto; /* Center the button */
   }
 
@@ -1646,6 +1713,7 @@ margin-top:50px;
     width: 90%; /* Full width of container */
     padding: 10px; /* Match padding with other inputs */
     margin-bottom: 15px; /* Add space between select and other fields */
+    letter-spacing: 1px;
     border-radius: 5px;
     border: 3px solid #2E8B57; /* Same border style as other inputs */
     font-size: 15px; /* Font size to match the input fields */
@@ -1824,6 +1892,7 @@ margin-top:50px;
 .package-content-text h1 {
     font-size: 30px;
     margin-bottom: 30px;
+    letter-spacing: 1px;
     margin-top: 100px;
     font-family: "Poppins", sans-serif;
     text-transform: uppercase;
@@ -1832,6 +1901,7 @@ margin-top:50px;
 
 .package-content-text p {
     max-width: 1200px;
+    letter-spacing: 1px;
     font-size: 15px;
     margin-bottom: 20px;
     color: white; /* Change font color to gray */
@@ -1918,6 +1988,7 @@ margin-top:50px;
    /* Heading for the package section */
    .package-heading1 h1 {
        font-size: 26px;
+       letter-spacing: 1px;
        color: #008080;
        text-align: center;
        margin-bottom: 50px;
@@ -1968,6 +2039,7 @@ margin-top:50px;
    /* Styles for the content text */
    .package-content-text1 h2 {
        color: #006241;
+       letter-spacing: 1px;
        font-size: 25px;
        font-weight: bold;
        font-family: "Poppins", sans-serif;
@@ -1981,6 +2053,7 @@ margin-top:50px;
    }
    .image-gallery1-heading {
      font-size: 18px !important; /* Adjust the size of the text */
+     letter-spacing: 1px;
      font-weight: bold; /* Make the text bold */
      color:#006400 !important;
    }
@@ -2009,6 +2082,7 @@ margin-top:50px;
    }
    .image-gallery1-button {
        border: none;
+       letter-spacing: 1px;
        background: none;
        cursor: pointer;
        display: inline-block;
@@ -2046,6 +2120,7 @@ margin-top:50px;
 /* Style for the reservation button */
 .reservations-button {
    background-color: #317873;
+   letter-spacing: 1px;
        border: 3px solid #71BC78;
        padding: 10px 20px;
        font-size: 13px;
@@ -2067,6 +2142,7 @@ margin-top:50px;
     margin: 0;
     color: white !important;
     font-weight: bold;
+    letter-spacing: 1px;
     align-items: center;
 }
 
@@ -2375,6 +2451,7 @@ p {
 
 .image1-text2 h1 {
   font-size: 26x;
+  letter-spacing: 1px;
   margin-bottom: 30px;
   margin-top: 100px;
   font-family: "Poppins", sans-serif;
@@ -2487,6 +2564,7 @@ p {
 /* Contact details styling */
 .contact-details1 h1 {
     font-size: 35px;
+    letter-spacing: 1px;
     margin-bottom: 30px;
     margin-top: 100px;
     margin-right: 200px;
@@ -2497,6 +2575,7 @@ p {
 
 .contact-details1 p {
     max-width: 1200px;
+    letter-spacing: 1px;
     font-size: 15px;
     margin-bottom: 20px;
     color: white; /* Change font color to white */
@@ -2524,6 +2603,7 @@ p {
 /* Additional info section */
 .additional-info p {
     max-width: 100%;
+    letter-spacing: 1px;
     font-size: 15px;
     margin: 50px 20px;
     color: gray;
@@ -2534,6 +2614,7 @@ p {
 
 .additional-info h1 {
     font-size: 26px;
+    letter-spacing: 1px;
     color: #008080; /* Change heading color */
     text-align: center;
     margin-bottom: 50px;
@@ -2587,6 +2668,7 @@ p {
 /* Footer Container */
 .footer {
   background-color: #679267;
+  letter-spacing: 1px;
   width:100%;
   margin-top:30px;
 
@@ -2596,6 +2678,7 @@ p {
     justify-content: flex-start; /* Align the logo to the left */
     align-items: flex-start; /* Align the logo to the top */
     margin-top: 30px;
+    margin-left:100px;
 }
 
 .logos img {
@@ -2607,6 +2690,7 @@ p {
 .section__container {
   display: flex;
   flex-wrap: wrap;
+  letter-spacing: 1px;
   justify-content: space-between;
 
   margin: 0 auto;
@@ -2615,7 +2699,7 @@ p {
 
 .footer__col {
   flex: 1;
-margin-left:30px;
+margin-left:50px;
   min-width: 200px;
 }
 .footer__col h4{
@@ -2627,11 +2711,13 @@ margin-left:30px;
 
 .section__header {
   font-size: 25px;
+  letter-spacing: 1px;
   margin-bottom: 1rem;
 }
 
 .section__description {
   font-size: 15px;
+  letter-spacing: 1px;
   color: white;
   line-height: 1.75;
   margin-top:40px;
@@ -2639,6 +2725,7 @@ margin-left:30px;
 }
 .section__description1 {
   font-size: 15px;
+  letter-spacing: 1px;
   color: white;
   line-height: 1.5;
   margin-left:-100px;
@@ -2646,15 +2733,18 @@ margin-left:30px;
 }
 .section__description2 {
   font-size: 15px;
+  letter-spacing: 1px;
   color: white;
   line-height: 1.5;
   text-align:left;
+  margin-left:70px;
 
 
 }
 
 .btn {
   display: inline-block;
+  letter-spacing: 1px;
   padding: 0.5rem 1rem;
   font-size: 1rem;
   font-weight: bold;
@@ -2675,6 +2765,8 @@ margin-left:30px;
 .footer__links {
   list-style-type: none;
   padding: 0;
+  text-align:left;
+  margin-left:100px;
 
 
 }
@@ -2686,6 +2778,7 @@ margin-left:30px;
 .footer__links a {
   color: white;
   text-decoration: none;
+  letter-spacing: 1px;
   font-size:13px;
 }
 
@@ -2697,6 +2790,7 @@ margin-left:30px;
 .footer__socials {
   display: flex;
   gap: 1rem;
+  margin-left:100px;
 }
 
 .footer__socials a img {
@@ -2736,6 +2830,7 @@ margin-left:30px;
 
 .image-section h2 {
     margin-bottom: 30px;
+    letter-spacing: 1px;
     color: white;
     font-size: 26px;
     display: flex;
@@ -2747,6 +2842,7 @@ margin-left:30px;
 
 .image-section p {
     font-size: 15px;
+    letter-spacing: 1px;
     margin-bottom: 30px;
     color: white; /* Change font color to gray */
     line-height: 1.75; /* Set line spacing to 1.5 */
@@ -2785,6 +2881,7 @@ margin-left:30px;
 
 .h2 {
     margin-bottom: 20px;
+    letter-spacing: 1px;
     margin-bottom: 50px;
     color: white;
     font-size: 26px;
@@ -2807,6 +2904,7 @@ margin-left:30px;
 
 .calendar-view h3 {
     margin-bottom: 20px;
+    letter-spacing: 1px;
     color: white;
     font-size: 22px;
     font-weight: bold;
@@ -3124,7 +3222,7 @@ select:disabled {
 }
 
 .about-header-service {
-     font-size: 26px;
+     font-size: 27px;
         color: #008080;
         text-align: center;
         margin-bottom: 50px;
@@ -3187,15 +3285,25 @@ select:disabled {
 
 /*Service about Wedd and orgers*/
 .about-events-container {
-  padding: 20px;
-  max-width: 1300px;
-  margin: 0 auto;
-  margin-top: 50px;
+  padding: 30px; /* Increase padding for more space inside the container */
+  width: 100%;
+  max-width: 1500px;
+  margin: 50px auto; /* Add margin around the container to space it out from top and bottom */
   background-color: #E8F5E0;
   display: flex;
   flex-direction: row; /* Default for larger screens */
   align-items: center;
+  box-sizing: border-box; /* Ensure padding is included in the width and height */
 }
+
+/* Optional: If you want to add extra space on the sides on smaller screens */
+@media (max-width: 768px) {
+  .about-events-container {
+    margin: 20px auto; /* Reduce the margin on smaller screens */
+    padding: 20px; /* Adjust padding for mobile */
+  }
+}
+
 
 /* Image container styling */
 .about-events-images {
@@ -3222,7 +3330,7 @@ select:disabled {
 
 .about-events-header {
   font-size: 26px;
-  letter-spacing: 0.01125rem;
+  letter-spacing: 1.5px;
   color: #008080;
   text-align: center;
   font-weight: bold;
@@ -3231,7 +3339,7 @@ select:disabled {
 
 .about-events-headerr {
   font-size: 15px;
-  letter-spacing: 0.01125rem;
+  letter-spacing: 1.5px;
   color: gray;
   text-align: center;
   line-height: 0.5;
@@ -3242,7 +3350,7 @@ select:disabled {
 
 .about-events-description {
   font-size: 15px;
-  letter-spacing: 0.01125rem;
+  letter-spacing: 1px;
   margin-bottom: 30px;
   color: gray;
   line-height: 1.75;
@@ -3411,7 +3519,7 @@ select:disabled {
 
 .about-header-service2 {
     font-size: 26px;
-      letter-spacing: 0.01125rem;
+      letter-spacing: 1px;
         color:#008080;
         text-align: center;
         weight:bold;
@@ -3421,7 +3529,7 @@ select:disabled {
 }
 .about-subheader-service2 {
     font-size: 20px;
-      letter-spacing: 0.01125rem;
+      letter-spacing: 1px;
         color:#008080;
         text-align: left;
         weight:bold;
@@ -3432,7 +3540,7 @@ select:disabled {
 
 .about-events-description2 {
     font-size: 15px;
-     letter-spacing: 0.01125rem;
+     letter-spacing: 1px;
        margin-bottom: 30px;
        color: gray; /* Change font color to gray */
        line-height: 1.75; /* Set line spacing to 1.5 */
@@ -3445,7 +3553,7 @@ select:disabled {
     list-style-type: none;
     padding: 0;
     font-size: 15px;
-         letter-spacing: 0.01125rem;
+        letter-spacing: 1px;
            color: gray; /* Change font color to gray */
            line-height: 1.5; /* Set line spacing to 1.5 */
            text-align: left; /* Justify the text */

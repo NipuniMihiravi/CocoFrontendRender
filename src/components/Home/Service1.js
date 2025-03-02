@@ -27,9 +27,9 @@ const Service1 = () => {
         'Birthday Party Celebrations': '/images/weddd.webp',
         'Special Events Celebrations': '/images/pre1.webp',
         'Co-operate Events': '/images/company.webp',
-        'BYOC': '/images/pacl7.jpeg',
-        'Photo Shoot': '/images/room2.jpeg',
-        'Accommodation': '/images/birth23.jpeg',
+        'BYOC': '/images/pacl7.webp',
+        'Photo Shoot': '/images/room2.webp',
+        'Accommodation': '/images/birth23.webp',
   };
 
   const [selectedServiceIndex, setSelectedServiceIndex] = useState(0);

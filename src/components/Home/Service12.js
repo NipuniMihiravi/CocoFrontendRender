@@ -13,7 +13,7 @@ const Service12 = () => {
     return (
         <div className="about-events-container">
             {/* First section for images and content */}
-            <div className="about-events-grid">
+
                 <div className="about-events-images">
                     <img src="/images/weddd.webp" alt="about" />
                     <img src="/images/wedd3.webp" alt="about" />
@@ -40,7 +40,7 @@ const Service12 = () => {
                         Click Here To See More Gallery ..
                     </button>
                 </div>
-            </div>
+
         </div>
     );
 };

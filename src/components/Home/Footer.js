@@ -23,9 +23,9 @@ const Footer = () => {
                     <ul className="footer__links">
                         <li><a href="/home">HOME</a></li>
                         <li><a href="/about">ABOUT</a></li>
-                        <li><a href="/service">SERVICE</a></li>
+                        <li><a href="/wedding">SERVICE</a></li>
                         <li><a href="/package">PACKAGE</a></li>
-                        <li><a href="/gallery">GALLERY</a></li>
+                        <li><a href="/galleriesy">GALLERY</a></li>
                         <li><a href="/contact">CONTACT</a></li>
 
                     </ul>
@@ -48,7 +48,7 @@ const Footer = () => {
                         179/2 Sambodhi Mawatha, <br />
                         Polgasowita, Sri Lanka<br /><br />
                         <strong>Phone:</strong> +94 77 782 8629<br />
-                        <strong>Email:</strong> cocolco@gmail.com<br />
+                        <strong>Email:</strong> cocolocogardens@gmail.com<br />
                     </p>
                     <div className="footer__socials">
                         <a href="https://www.facebook.com/CocolocoGardens/">
