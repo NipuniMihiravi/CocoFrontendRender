@@ -448,14 +448,15 @@ margin-top:50px;
 
     .logo-container {
             display: flex;
-            justify-content: center; /* Center the logo horizontally */
-            align-items: left;
+            justify-content: flex-end; /* Align logo to the right */
+            align-items: center;
             width: 100%;
-            position: relative;
-            margin-top: 20px; /* Push logo below the navbar */
-            margin-left:300px;
-
+            position: absolute; /* Position relative to the navbar */
+            top: 20px; /* Adjust based on navbar height */
+            right: 20px; /* Align logo to the right with some margin */
+            text-align: center;
         }
+
 
         .logo-container img {
             width: 100px; /* Adjust size if needed */
