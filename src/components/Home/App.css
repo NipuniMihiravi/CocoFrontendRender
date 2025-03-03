@@ -492,14 +492,13 @@ margin-top:50px;
 /* Hamburger icon style */
 .navbar .hamburger-icon {
   display: block;
-  font-size: 30px;
+  font-size: 25px;
   cursor: pointer;
-  letter-spacing: 1px;
   color: #006400;
   z-index: 11;
   position: absolute;
   left: 20px; /* Align hamburger to the left */
-  top: 25px; /* Align hamburger vertically */
+  top: 40px; /* Align hamburger vertically */
 }
 .nav-links-container.logo-container {
     flex-shrink: 0;
