@@ -301,6 +301,7 @@ margin-top:50px;
     width: 200px;
     height: auto;
     margin-left: 0;
+    text-align: left; /* Align normally on larger screens */
 }
 
 .logo {
@@ -429,15 +430,38 @@ margin-top:50px;
 
 /* Responsive design for smaller screens */
 @media (max-width: 768px) {
+
+.navbar {
+          background-color: rgba(53, 96, 53, 0.9); /* Default background color */
+            transition: background-color 0.3s ease; /* Smooth transition effect */
+            height: 40px;
+            position: fixed;
+            width: 100%; /* Ensure navbar spans full width */
+            top: 0;
+            left: 0; /* Ensure navbar starts from the left edge of the viewport */
+            z-index: 10;
+    }
     .navbar-container {
         flex-direction: column; /* Stack navbar items vertically on smaller screens */
         height: auto; /* Allow height to adjust */
     }
 
     .logo-container {
-        margin-left: 0;
-        text-align: center; /* Center logo on mobile */
-    }
+            display: flex;
+            justify-content: center; /* Center the logo horizontally */
+            align-items: left;
+            width: 100%;
+            position: relative;
+            margin-top: 20px; /* Push logo below the navbar */
+            margin-left:300px;
+
+        }
+
+        .logo-container img {
+            width: 100px; /* Adjust size if needed */
+            height: auto;
+        }
+
 
     .nav-links-container {
         justify-content: center;
@@ -476,7 +500,27 @@ margin-top:50px;
   left: 20px; /* Align hamburger to the left */
   top: 25px; /* Align hamburger vertically */
 }
+.nav-links-container.logo-container {
+    flex-shrink: 0;
+    width: 200px;
+    height: auto;
+    margin-left: 0;
+    position: absolute;
+    top: 10px; /* Adjust to move the logo to the top */
+    left: 50%; /* Center horizontally */
+    transform: translateX(-50%); /* Ensure proper centering */
+    z-index: 12; /* Ensure it's above other elements */
+}
 
+/* Adjust logo size */
+.nav-links-container.logo {
+    width: 100px; /* Set width of the logo */
+    height: 70px; /* Set height of the logo */
+}
+/* Ensure the navigation menu has enough padding on top */
+.nav-links-container.open {
+    padding-top: 80px; /* Space for logo at the top */
+}
 /* Menu becomes visible when toggled */
 .nav-links-container.open {
   display: block;

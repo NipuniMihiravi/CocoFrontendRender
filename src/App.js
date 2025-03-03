@@ -92,6 +92,8 @@ const App = () => {
           </div>
 
           <div className={`nav-links-container ${isMenuOpen ? 'open' : ''}`}>
+
+
             <ul className="nav-links">
               <li>
                 <NavLink to="/home" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
