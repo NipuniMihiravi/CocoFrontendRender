@@ -82,7 +82,7 @@ const App = () => {
         <div className="navbar-container">
           <div className="logo-container">
             <Link to="/home">
-              <img src={`${process.env.PUBLIC_URL}/images/logo.webp`} alt="Logo" className="logo" />
+              <img src={`${process.env.PUBLIC_URL}/images/logo.webp`} className="logo" />
             </Link>
           </div>
 
@@ -186,7 +186,11 @@ const App = () => {
           <Route path="/awrudhu" element={<Awrudhu />} />
           <Route path="/byoc" element={<BYOC />} />
           <Route path="/booking" element={<ReservationForm2 />} />
+
+          {/* Catch-all route */}
+          <Route path="*" element={<Navigate to="/home" />} />
         </Routes>
+
       </main>
     </div>
   );
