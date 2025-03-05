@@ -9,7 +9,7 @@ const Footer = () => {
                     <div className="logos">
                         <a href="#home"><img src={`${process.env.PUBLIC_URL}/images/logo.webp`} alt="logo" /></a>
                     </div>
-                    <h1 className="section__header">Cocoloco Garden</h1>
+                    <h1 className="section__header">Cocoloco Gardens</h1>
                     <p className="section__description">
                         Where Moments Become Memories. <br />
                         Cocoloco Garden Resort - Your Ultimate Destination for Unforgettable Events, <br />
@@ -62,7 +62,7 @@ const Footer = () => {
             </div>
 
             <div className="footer__bar">
-                Copyright © 2024 Cocoloco Garden. All rights reserved.
+                Copyright © 2025 Cocoloco Gardens. All rights reserved.
             </div>
         </footer>
     );

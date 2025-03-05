@@ -1237,7 +1237,7 @@ margin-top:50px;
     }
 
     .image4-textt h1 {
-        font-size: 26px; /* Adjust heading size for larger screens */
+        font-size: 20px; /* Adjust heading size for larger screens */
     }
 
     .image4-textt p {
@@ -1275,8 +1275,8 @@ margin-top:50px;
 }
 
 .facility-header h2 {
-    font-size: 26px;
-    letter-spacing: 1px;
+    font-size: 28px;
+    letter-spacing: 1.5px;
     color: #008080;
     font-family: "Poppins", sans-serif;
     margin-top: 90px;
@@ -1367,28 +1367,7 @@ margin-top:50px;
     }
 }
 
-@media (max-width: 768px) {
-    .facility-grid {
-        grid-template-columns: 1fr; /* One column layout for small devices */
-    }
 
-    .facility-image-container {
-        width: 100%; /* Make image container full width on small screens */
-        height: auto; /* Allow height to adjust automatically */
-    }
-
-    .facility-image {
-        max-height: 200px; /* Limit height for smaller screens */
-    }
-
-    .facility-info h2 {
-        font-size: 20px; /* Smaller heading size for mobile */
-    }
-
-    .facility-detail {
-        font-size: 14px; /* Adjust font size for detail text */
-    }
-}
 
 @media (max-width: 480px) {
     .facility-image {
@@ -1403,7 +1382,36 @@ margin-top:50px;
         font-size: 13px; /* Smaller font size for detail text */
     }
 }
+@media (max-width: 768px) {
+.facility-header h2 {
+        font-size: 24px;
 
+    }
+    .facility-row {
+        flex-direction: column-reverse; /* Facility image will appear after info */
+    }
+
+    .facility-grid {
+        grid-template-columns: 1fr; /* One column layout for small devices */
+    }
+
+    .facility-image-container {
+        width: 100%; /* Make image container full width on small screens */
+        height: auto; /* Allow height to adjust automatically */
+    }
+
+    .facility-image {
+        max-height: 400px; /* Limit height for smaller screens */
+    }
+
+    .facility-info h2 {
+        font-size: 20px; /* Smaller heading size for mobile */
+    }
+
+    .facility-detail {
+        font-size: 15px; /* Adjust font size for detail text */
+    }
+}
 
 
   /*service cover*/
