@@ -7,7 +7,7 @@ body {
   background-color: white; /* Change this color to your desired background color */
   overflow-x: hidden; /* Prevent horizontal scrolling */
   letter-spacing: 1px;
-  font-size: 16px; /* Default font size */
+  font-size: 15px; /* Default font size */
   line-height: 1.5; /* Improve text readability */
   height: 100%; /* Ensure the body takes up the full height of the viewport */
   box-sizing: border-box; /* Include padding and borders in element’s total width and height */
@@ -18,7 +18,7 @@ body {
 /* For medium screens (1200px and below) */
 @media screen and (max-width: 1200px) {
   body {
-    font-size: 15px; /* Slightly smaller font for medium screens */
+    font-size: 14px; /* Slightly smaller font for medium screens */
     letter-spacing: 0.01rem;
   }
 }
@@ -40,7 +40,7 @@ body {
 /* For mobile screens (480px and below) */
 @media screen and (max-width: 480px) {
   body {
-    font-size: 13px; /* Smaller font for mobile screens */
+    font-size: 14px; /* Smaller font for mobile screens */
     line-height: 1.7; /* Increase line-height further for small screens */
     letter-spacing: 1px;
     padding: 5px; /* Add small padding for mobile screens */
@@ -716,7 +716,7 @@ margin-top:50px;
     color: white;
     border: 3px solid #71BC78;
     padding: 10px 20px;
-    font-size: 13px;
+    font-size: 14px;
     letter-spacing: 1px;
     cursor: pointer;
     display: block;
@@ -865,7 +865,6 @@ margin-top:50px;
      color: white;
       border: none;
       border-radius: 5px;
-      font-size: 16px;
       cursor: pointer;
       text-align: center;
     font-family: "Poppins", sans-serif;
@@ -882,7 +881,7 @@ margin-top:50px;
     }
 
     .section-header {
-        font-size: 24px; /* Slightly smaller font size for header */
+        font-size: 22px; /* Slightly smaller font size for header */
     }
 
     .service-rectangle {
@@ -909,7 +908,7 @@ margin-top:50px;
     }
 
     .service-rectangle {
-        font-size: 13px; /* Smaller font size for rectangles */
+        font-size: 14px; /* Smaller font size for rectangles */
     }
 }
 
@@ -919,11 +918,11 @@ margin-top:50px;
     }
 
     .section-header {
-        font-size: 20px; /* Smaller font size for very small screens */
+        font-size: 22px; /* Smaller font size for very small screens */
     }
 
     .service-rectangle {
-        font-size: 12px; /* Further decrease for mobile */
+        font-size: 14px; /* Further decrease for mobile */
     }
 }
 
@@ -1001,7 +1000,7 @@ margin-top:50px;
     }
 
     .facility-header {
-        font-size: 24px; /* Slightly smaller font size for header */
+        font-size: 22px; /* Slightly smaller font size for header */
     }
 
     .facility-name {
@@ -1024,7 +1023,7 @@ margin-top:50px;
     }
 
     .facility-name {
-        font-size: 12px; /* Smaller font size for facility names */
+        font-size: 14px; /* Smaller font size for facility names */
     }
 }
 
@@ -1035,11 +1034,11 @@ margin-top:50px;
     }
 
     .facility-header {
-        font-size: 20px; /* Smaller font size for very small screens */
+        font-size: 22x; /* Smaller font size for very small screens */
     }
 
     .facility-name {
-        font-size: 11px; /* Further decrease for mobile */
+        font-size: 14px; /* Further decrease for mobile */
     }
 }
 
@@ -1128,7 +1127,7 @@ margin-top:50px;
     color: white;
     border: 3px solid #71BC78;
     padding: 10px 20px;
-    font-size: 13px;
+    font-size: 15px;
     cursor: pointer;
     display: block;
     margin: 0 auto;
@@ -1173,7 +1172,6 @@ margin-top:50px;
     overflow: hidden;
     display: flex;
     flex-direction: column; /* Stack images and text vertically */
-    align-items: center; /* Center align */
     margin: 0 auto; /* Center the container */
 }
 
@@ -1199,22 +1197,22 @@ margin-top:50px;
     color: black;
     line-height: 1.2;
     letter-spacing: 1px;
-    font-size: 28px; /* Adjust font size for mobile */
+    font-size: 26px; /* Adjust font size for mobile */
     font-family: "Poppins", sans-serif;
     font-weight: bold;
     margin: 0; /* Remove margin to prevent overflow */
 }
 
-.image4-textt p {
-    margin-top: 50px;
-    font-size: 15px; /* Adjust for smaller screens */
-    margin-bottom: 20px;
-    letter-spacing: 1px;
-    margin-right: 20px;
+.section__descriptionss {
+    font-size: 15px; /* Default size for larger screens */
     color: gray;
-    line-height: 1.75; /* Set line spacing */
-    text-align: center; /* Center text */
+    line-height: 1.75;
+    max-width: 700px;
+    margin: 50px auto 20px auto;
+    text-align: justify;
+    letter-spacing: 1px;
     font-family: "Poppins", sans-serif;
+    padding: 0 20px; /* Add padding for better spacing on small screens */
 }
 
 /* Responsive styles for tablets */
@@ -1240,9 +1238,14 @@ margin-top:50px;
         font-size: 20px; /* Adjust heading size for larger screens */
     }
 
-    .image4-textt p {
-        font-size: 15px; /* Increase paragraph size */
-    }
+    .section__descriptionss {
+            font-size: 14px; /* Smaller text for mobile readability */
+            max-width: 100%;
+            margin-top: 30px;
+            padding: 0 15px; /* Reduce side padding */
+
+        }
+
 }
 
 /* Responsive styles for desktop */
@@ -1275,7 +1278,7 @@ margin-top:50px;
 }
 
 .facility-header h2 {
-    font-size: 28px;
+    font-size: 26px;
     letter-spacing: 1.5px;
     color: #008080;
     font-family: "Poppins", sans-serif;
@@ -1344,7 +1347,7 @@ margin-top:50px;
 
 .facility-info h2 {
     color: #006241; /* Facility heading color */
-    font-size: 18px; /* Slightly smaller heading size */
+    font-size: 20px; /* Slightly smaller heading size */
     margin-bottom: 10px; /* Space below the heading */
     letter-spacing: 1px;
 }
@@ -1363,7 +1366,7 @@ margin-top:50px;
     }
 
     .facility-info h2 {
-        font-size: 22px; /* Adjust heading size for medium devices */
+        font-size: 18px; /* Adjust heading size for medium devices */
     }
 }
 
@@ -1375,16 +1378,16 @@ margin-top:50px;
     }
 
     .facility-info h2 {
-        font-size: 18px; /* Further decrease heading size for very small screens */
+        font-size: 15px; /* Further decrease heading size for very small screens */
     }
 
     .facility-detail {
-        font-size: 13px; /* Smaller font size for detail text */
+        font-size: 14px; /* Smaller font size for detail text */
     }
 }
 @media (max-width: 768px) {
 .facility-header h2 {
-        font-size: 24px;
+        font-size: 22px;
 
     }
     .facility-row {
@@ -1405,7 +1408,7 @@ margin-top:50px;
     }
 
     .facility-info h2 {
-        font-size: 20px; /* Smaller heading size for mobile */
+        font-size: 22px; /* Smaller heading size for mobile */
     }
 
     .facility-detail {
@@ -1489,7 +1492,7 @@ margin-top:50px;
     }
 
     .image1-text p {
-        font-size: 13px;
+        font-size: 14px;
     }
 }
 
@@ -1634,7 +1637,7 @@ margin-top:50px;
           border: 3px solid #71BC78;
           letter-spacing: 1px;
           padding: 10px 20px;
-          font-size: 13px;
+          font-size: 14px;
           cursor: pointer;
           display: block;
           margin: 0 auto; /* Center the button */
@@ -1674,7 +1677,7 @@ margin-top:50px;
       }
 
       .image1-text p {
-          font-size: 12px; /* Smaller font size on mobile */
+          font-size: 14px; /* Smaller font size on mobile */
       }
   }
 
@@ -1684,7 +1687,7 @@ margin-top:50px;
       }
 
       .image1-text p {
-          font-size: 12px; /* Smaller font size for very small screens */
+          font-size: 14px; /* Smaller font size for very small screens */
       }
   }
 
@@ -2042,7 +2045,7 @@ margin-top:50px;
     }
 
     .package-content-text p {
-        font-size: 13px; /* Smaller font size */
+        font-size: 14px; /* Smaller font size */
     }
 }
 
@@ -2066,7 +2069,7 @@ margin-top:50px;
     }
 
     .package-content-text p {
-        font-size: 12px; /* Smaller font size */
+        font-size: 14px; /* Smaller font size */
     }
 }
 
@@ -2137,7 +2140,7 @@ margin-top:50px;
    .package-content-text1 h2 {
        color: #006241;
        letter-spacing: 1px;
-       font-size: 25px;
+       font-size: 26px;
        font-weight: bold;
        font-family: "Poppins", sans-serif;
        text-align: center; /* Horizontally center the text */
@@ -2147,6 +2150,7 @@ margin-top:50px;
    .cover-package1 {
        padding: 20px;
        text-align: center;
+       justify-content: center;
    }
    .image-gallery1-heading {
      font-size: 18px !important; /* Adjust the size of the text */
@@ -2172,10 +2176,12 @@ margin-top:50px;
      max-width: 300px;
      margin: 15px;
      border: 2px solid #ddd;
+     justify-content: center;
      border-radius: 8px;
      overflow: hidden;
      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
      transition: transform 0.3s ease, box-shadow 0.3s ease;
+
    }
    .image-gallery1-button {
        border: none;
@@ -2220,7 +2226,7 @@ margin-top:50px;
    letter-spacing: 1px;
        border: 3px solid #71BC78;
        padding: 10px 20px;
-       font-size: 13px;
+       font-size: 14px;
        cursor: pointer;
        display: block;
        margin: 0 auto; /* Center the button */
@@ -2274,7 +2280,7 @@ margin-top:50px;
        }
 
        .package-heading1 p {
-           font-size: 13px; /* Adjust font size for mobile */
+           font-size: 14px; /* Adjust font size for mobile */
        }
 
        .package-content-text1 h2 {
@@ -2284,6 +2290,7 @@ margin-top:50px;
        .package-content1 {
            flex-direction: column; /* Stack contents vertically on mobile */
            height: auto; /* Allow cell height to adjust */
+           justify-content: center;
        }
 
        .image-gallery1-package {
@@ -2295,6 +2302,11 @@ margin-top:50px;
            max-width: 100%; /* Ensure images are responsive */
            height: auto; /* Allow height to adjust */
        }
+        .gallery-item {
+               margin: 10px auto; /* Center horizontally */
+               width: 90%; /* Reduce width to allow space on sides */
+               max-width: 280px; /* Limit max width for mobile */
+           }
    }
 
    /* Further adjustments for very small mobile devices */
@@ -2304,7 +2316,7 @@ margin-top:50px;
        }
 
        .package-heading1 p {
-           font-size: 12px; /* Smaller font size for very small devices */
+           font-size: 14px; /* Smaller font size for very small devices */
        }
 
        .package-content-text1 h2 {
@@ -2315,6 +2327,11 @@ margin-top:50px;
            width: 100%; /* Full width for small devices */
            height: auto; /* Adjust height automatically */
        }
+       .gallery-item {
+               margin: 5px auto; /* Tighten margins on smaller screens */
+               width: 90%;
+               max-width: 250px; /* Further reduce max width */
+           }
    }
 
 
@@ -2587,7 +2604,7 @@ p {
   }
 
   .image1-text2 p {
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 
@@ -2688,7 +2705,7 @@ p {
 
 .contact-details1 li {
     margin-bottom: 10px;
-    font-size: 1rem;
+    font-size: 15px;
     color: #333;
     line-height: 1.7;
 }
@@ -2746,7 +2763,7 @@ p {
     }
 
     .contact-details1 p {
-        font-size: 12px;
+        font-size: 14px;
     }
 
     .additional-info p {
@@ -2783,33 +2800,12 @@ p {
     height: 60px; /* Maintain aspect ratio */
 }
 
-
-.section__container {
-  display: flex;
-  flex-wrap: wrap;
-  letter-spacing: 1px;
-  justify-content: space-between;
-
-  margin: 0 auto;
-  padding: 0 1rem;
-}
-
-.footer__col {
-  flex: 1;
-margin-left:50px;
-  min-width: 200px;
-}
-.footer__col h4{
-  color:white;
-  font-size:20px;
-
-}
-
-
 .section__header {
   font-size: 25px;
   letter-spacing: 1px;
   margin-bottom: 1rem;
+  text-align:left;
+
 }
 
 .section__description {
@@ -2859,25 +2855,51 @@ margin-left:50px;
   text-decoration: none;
 }
 
+.section__container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start; /* Align everything to the left */
+  margin: 0 auto;
+  padding: 0 20px;
+  gap: 20px;
+}
+
+.footer__col {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer__col h4 {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.section__description,
+.section__description2 {
+  font-size: 15px;
+  color: white;
+  line-height: 1.5;
+  text-align: left;
+}
+
 .footer__links {
   list-style-type: none;
   padding: 0;
-  text-align:left;
-  margin-left:50px;
-
-
 }
 
 .footer__links li {
-  margin-bottom: 0.5rem;
+  margin-bottom: 12px;
 }
 
 .footer__links a {
   color: white;
   text-decoration: none;
-  letter-spacing: 1px;
-  font-size:13px;
+  font-size: 14px;
+  transition: 0.3s ease;
+  display: block;
 }
+
 
 .footer__links a:hover {
   text-decoration: underline;
@@ -2902,6 +2924,78 @@ margin-left:50px;
   padding: 1rem;
   margin-top: 50px;
   font-size: 15px;
+}
+@media (max-width: 768px) {
+.logos {
+    display: flex;
+    justify-content: center; /* Centers the logo */
+    align-items: center;
+    width: 100%;
+    margin: 20px 0; /* Adds spacing */
+  }
+
+  .logos img {
+    max-width: 100px;
+    height: auto; /* Keeps aspect ratio */
+  }
+
+  /* Add underline below logo */
+  .logos::after {
+    content: "";
+    display: block;
+    width: 100%; /* Adjust width */
+    height: 2px; /* Thickness of the line */
+    background-color: white; /* Color of underline */
+    margin: 50px auto; /* Centers the line */
+  }
+  .section__header,
+  .section__description,
+  .section__description1,
+  .section__description2,
+  .footer__bar,
+  .footer__col h4,
+  .footer__links,
+  .footer__socials {
+    text-align: center; /* Align all elements to the left */
+  }
+   .footer__socials {
+      display: flex;
+      justify-content: center; /* Centers the social icons */
+      align-items: center;
+      width: 100%;
+      margin-left: 0; /* Remove left margin */
+      margin-top: 20px; /* Add space above */
+    }
+
+    .footer__socials a {
+      display: inline-block;
+    }
+
+    .footer__socials a img {
+      width: 24px;
+      height: 24px;
+    }
+
+  .section__container {
+    flex-direction: column; /* Stack items vertically */
+
+    padding: 0 15px;
+  }
+
+  .footer__bar {
+    text-align: left; /* Align footer bar text to the left */
+    padding: 10px 15px;
+  }
+
+  .footer__links {
+    margin-left: 0; /* Remove any left margin */
+  }
+
+
+  .footer__bar {
+      text-align: center; /* Center align on small screens */
+      padding: 10px;
+    }
 }
 
 /* Calender */
@@ -3072,7 +3166,7 @@ select:disabled {
 .terms-conditions p {
     margin: 20px 0; /* Space between paragraphs */
     color: black; /* Paragraph color */
-    font-size: 13px; /* Font size for paragraphs */
+    font-size: 14px; /* Font size for paragraphs */
     text-align: left; /* Left-align text */
     border-bottom: 1px solid #ddd; /* Add a bottom border */
     padding-bottom: 10px; /* Space between text and border */
@@ -3080,7 +3174,7 @@ select:disabled {
 
 .terms-conditions ul {
     margin-left: 20px; /* Indent for list */
-    font-size: 13px; /* Font size for lists */
+    font-size: 14px; /* Font size for lists */
 }
 
 /* Media Queries for responsiveness */
@@ -3099,7 +3193,7 @@ select:disabled {
     }
 
     .terms-conditions p {
-        font-size: 12px; /* Smaller paragraph font size */
+        font-size: 14px; /* Smaller paragraph font size */
     }
 
     .terms-conditions ul {
