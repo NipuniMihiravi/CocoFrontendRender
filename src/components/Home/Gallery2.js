@@ -23,8 +23,7 @@ const Gallery2 = () => {
       '/images/soecial2.webp',
       '/images/occation.webp',
       '/images/birthday.webp',
-      '/images/birth23.webp',
-      '/images/bridetobe.webp'
+
     ],
     'Spend the Day': [
       '/images/dayout4.webp',
