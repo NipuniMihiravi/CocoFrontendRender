@@ -2528,10 +2528,16 @@ margin-top:50px;
 /* Ensuring images keep their natural aspect ratio */
 .galleries-image-item img {
   width: 100%; /* Set width to 100% of its container */
-  height: auto; /* Maintain original aspect ratio */
+  height: 400px; /* Fixed height for images */
   display: block;
   border-radius: 8px;
+  transition: transform 0.3s ease; /* Smooth transition for the zoom effect */
 }
+
+.galleries-image-item img:hover {
+  transform: scale(1.1); /* Zoom in the image by 10% */
+}
+
 
 /* Responsive for tablet screens */
 @media (max-width: 768px) {
