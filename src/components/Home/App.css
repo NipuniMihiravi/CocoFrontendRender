@@ -98,7 +98,7 @@ html {
   bottom: 20px;
   width: 100%;
   text-align: center;
-  z-index: 1000;
+
 }
 
 .slick-dots li {
@@ -524,7 +524,7 @@ margin-top:50px;
 /* Menu becomes visible when toggled */
 .nav-links-container.open {
   display: block;
-  background-color: #679267;
+  background-color: #679267; /* Solid background color */
   position: fixed;
   letter-spacing: 1px;
   top: 0;
@@ -535,7 +535,9 @@ margin-top:50px;
   padding: 20px;
   box-sizing: border-box;
   overflow-y: auto;
+  opacity: 1; /* Make sure it is fully opaque */
 }
+
 
 /* Stack nav links vertically inside the hamburger menu */
 .nav-links-container.open .nav-links {
@@ -2550,6 +2552,11 @@ margin-top:50px;
 @media (max-width: 480px) {
   .image-grid {
     grid-template-columns: 1fr; /* 1 column for mobile devices */
+  }
+  .galleries-image-item img {
+    width: 100%; /* Set width to 100% of its container */
+    height: auto; /* Fixed height for images */
+
   }
 }
 
