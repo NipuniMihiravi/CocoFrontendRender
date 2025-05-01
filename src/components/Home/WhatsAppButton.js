@@ -6,7 +6,7 @@ import "./App.css"; // Ensure styles are applied
 const WhatsAppButton = () => {
   return (
     <a
-      href="https://wa.me/+94710654265"  // Replace with your WhatsApp number
+      href="https://wa.me/+94777828629"  // Replace with your WhatsApp number
       className="whatsapp-float"
       target="_blank"
       rel="noopener noreferrer"
