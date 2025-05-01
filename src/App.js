@@ -23,6 +23,8 @@ import ReservationForm2 from './components/Home/ReservationForm2';
 import MenuTable from './components/Home/MenuTable';
 import Offer from './components/Home/Offer';
 
+import WhatsAppButton from './components/Home/WhatsAppButton';
+
 const App = () => {
   const [isMenuOpen, setMenuOpen] = useState(false);
   const location = useLocation(); // Get current route location
@@ -192,7 +194,7 @@ const App = () => {
           {/* Catch-all route */}
           <Route path="*" element={<Navigate to="/home" />} />
         </Routes>
-
+       <WhatsAppButton />
       </main>
     </div>
   );
