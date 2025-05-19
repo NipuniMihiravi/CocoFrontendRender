@@ -3915,8 +3915,6 @@ select:disabled {
 }
 
 /*Vedio*/
-/*Vedio*/
-
 .video-gallery {
   display: flex;
   flex-direction: column;
@@ -3929,7 +3927,7 @@ select:disabled {
 .main-video-container {
   width: 100%;
   max-width: 1000px;
-  aspect-ratio: 16 / 9; /* Maintains video aspect ratio */
+  aspect-ratio: 16 / 9;
   margin-bottom: 20px;
   background: #000;
   display: flex;
@@ -3945,6 +3943,34 @@ select:disabled {
   display: block;
   border-radius: 0;
   box-shadow: none;
+}
+
+/* Responsive adjustments for tablets */
+@media (max-width: 768px) {
+  .main-video-container {
+    max-width: 100%;
+    height: 60vh;
+    aspect-ratio: auto;
+  }
+
+  .main-video {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/* Responsive adjustments for phones */
+@media (max-width: 480px) {
+  .main-video-container {
+    height: 70vh;
+    padding: 0;
+  }
+
+  .main-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
 }
 
 
