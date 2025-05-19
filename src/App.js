@@ -15,7 +15,7 @@ import Accomadation from './components/Home/Accomadation';
 import Awrudhu from './components/Home/Awrudhu';
 import BYOC from './components/Home/BYOC';
 
-
+import VedioGallery from './components/Home/VedioGallery';
 
 import About from './components/Home/About';
 import Contact from './components/Home/Contact';
