@@ -4,6 +4,7 @@ import About1 from './About1';
 import Service1 from './Service1';
 import Facility1 from './Facility1';
 import Gallery1 from './Gallery1';
+import VedioGallery from './VedioGallery';
 
 
 
@@ -16,6 +17,7 @@ const Home = () => {
             <About1 />
             <Service1 />
             <Facility1 />
+            <VedioGallery />
             <Gallery1 />
 
 

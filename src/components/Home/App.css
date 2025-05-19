@@ -2503,42 +2503,40 @@ margin-top:50px;
 .galleries-images {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center; /* Center the content horizontally */
-  align-items: center; /* Center content vertically if needed */
-  margin: 0; /* Remove all margin */
-  padding: 0; /* Optional: Remove internal padding */
-  width: 100%; /* Ensure it spans the full width */
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  width: 100%;
 }
 
 .image-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr); /* 4 columns by default */
-  gap: 10px; /* Space between columns */
-  justify-items: center; /* Ensure images are centered inside each grid item */
-  width: 100%; /* Make sure it spans the full width */
-  padding: 0 10px; /* Add padding to the left and right for equal margins */
+  grid-template-columns: repeat(4, 1fr); /* 2 images per row */
+  gap: 20px;
+  width: 100%;
+  padding: 10px 20px;
+  box-sizing: border-box;
 }
 
 .galleries-image-item {
-  width: 100%; /* Ensure the item takes the full width of the grid cell */
-  display: block;
-  margin-bottom: 10px; /* Reduce spacing between images */
-  break-inside: avoid; /* Prevent column breaks inside items */
-  text-align: center; /* Center-align images inside the item */
+  width: 100%;
+  text-align: center;
 }
 
-/* Ensuring images keep their natural aspect ratio */
 .galleries-image-item img {
-  width: 100%; /* Set width to 100% of its container */
-  height: 400px; /* Fixed height for images */
+  width: 100%; /* Fill container width */
+  height: 400px; /* Fixed height for consistency */
+  object-fit: cover; /* Crop to fill while maintaining aspect ratio */
   display: block;
   border-radius: 8px;
-  transition: transform 0.3s ease; /* Smooth transition for the zoom effect */
+  transition: transform 0.3s ease;
 }
 
 .galleries-image-item img:hover {
-  transform: scale(1.1); /* Zoom in the image by 10% */
+  transform: scale(1.03);
 }
+
 
 
 /* Responsive for tablet screens */
@@ -3915,6 +3913,63 @@ select:disabled {
 .whatsapp-icon {
   vertical-align: middle;
 }
+
+/*Vedio*/
+
+.video-gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.main-video-container {
+  width: 100%;
+  max-width: 800px;
+  height: 600px; /* Fixed container height */
+  margin-bottom: 20px;
+  overflow: hidden;
+  background: #000; /* Helps center and view letterboxed videos */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Show full video without cropping */
+  display: block;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+
+.video-carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding: 10px;
+  max-width: 100%;
+  scrollbar-width: none;
+}
+
+.video-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-video {
+  height: 120px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: transform 0.2s;
+}
+
+.carousel-video:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+}
+
 
 
 

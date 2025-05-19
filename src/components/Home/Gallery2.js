@@ -34,10 +34,10 @@ const Gallery2 = () => {
       '/images/pool.webp'
     ],
     'Cocoloco Awrudhu': [
-      '/images/Aw4.webp',
-      '/images/Aw1.webp',
-      '/images/Aw2.webp',
-      '/images/Aw3.webp',
+      '/images/aw1.jpg',
+      '/images/aw2.jpg',
+      '/images/aw3.jpg',
+      '/images/aw4.jpg',
       '/images/special1.webp',
       '/images/company.webp'
     ],
