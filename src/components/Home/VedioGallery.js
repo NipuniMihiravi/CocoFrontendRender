@@ -7,20 +7,29 @@ const videos = [
 ];
 
 const VideoGallery = () => {
-  const [mainVideo, setMainVideo] = useState(videos[0]);
+  const [videoIndex, setVideoIndex] = useState(0);
   const videoRef = useRef(null);
 
   useEffect(() => {
-    if (videoRef.current) {
-      videoRef.current.pause();
-      videoRef.current.removeAttribute('src');
-      videoRef.current.load();
-      videoRef.current.src = mainVideo;
-      videoRef.current.play().catch(e => {
+    const video = videoRef.current;
+
+    if (video) {
+      video.load();
+      video.play().catch(e => {
         console.warn("Autoplay failed:", e);
       });
+
+      const handleEnded = () => {
+        setVideoIndex(prev => (prev + 1) % videos.length); // Loop to the first after last
+      };
+
+      video.addEventListener('ended', handleEnded);
+
+      return () => {
+        video.removeEventListener('ended', handleEnded);
+      };
     }
-  }, [mainVideo]);
+  }, [videoIndex]);
 
   return (
     <div className="video-gallery">
@@ -34,22 +43,21 @@ const VideoGallery = () => {
       </header>
 
       <div className="main-video-container">
-        {videos.map((video, index) => (
-          <video
-            key={index}
-            src={video}
-            autoPlay
-            loop
-            muted
-            playsInline
-            controls
-            className="main-video"
-            style={{ marginBottom: '20px' }}
-          />
-        ))}
+        <video
+          ref={videoRef}
+          autoPlay
+          muted
+          playsInline
+          controls
+          className="main-video"
+        >
+          <source src={videos[videoIndex]} type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
       </div>
     </div>
   );
 };
 
 export default VideoGallery;
+
