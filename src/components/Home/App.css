@@ -2508,6 +2508,7 @@ margin-top:50px;
   margin: 0;
   padding: 0;
   width: 100%;
+   list-style: none;
 }
 
 .image-grid {
@@ -2517,11 +2518,13 @@ margin-top:50px;
   width: 100%;
   padding: 10px 20px;
   box-sizing: border-box;
+   list-style: none;
 }
 
 .galleries-image-item {
   width: 100%;
   text-align: center;
+   list-style: none;
 }
 
 .galleries-image-item img {
@@ -2531,6 +2534,7 @@ margin-top:50px;
   display: block;
   border-radius: 8px;
   transition: transform 0.3s ease;
+   list-style: none;
 }
 
 .galleries-image-item img:hover {
