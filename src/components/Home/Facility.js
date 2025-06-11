@@ -30,8 +30,8 @@ const Facility = () => {
         },
         {
                     _id: '4',
-                    name: 'ACCOOMMODATION',
-                    heading: 'ACCOOMMODATION',
+                    name: 'ACCOMMODATION',
+                    heading: 'ACCOMMODATION',
                     description: 'Experience comfort in our three-story bungalow featuring seven modern, well-appointed rooms and a spacious living area. Enjoy a relaxing stay in a stylish and inviting environment, perfect for unwinding after a day of exploration.',
                     image: '/images/room3.webp' // Replace with actual base64 string
                 },
