@@ -42,7 +42,7 @@ const Facility1 = () => {
                 <div className="facility-square">
                   <img
                     src={facility.image} // Use the provided base64 image
-                    alt={`Facility ${index + 1}`}
+                  
                     className="facility-image2"
                   />
                 </div>
