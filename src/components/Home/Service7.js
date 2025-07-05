@@ -16,10 +16,10 @@ const Service3 = () => {
                     {/* First table for images and content */}
 
                     <div className="about-events-images">
-                                     <img src="/images/room1.webp" alt="about" />
-                                     <img src="/images/room2.webp" alt="about" />
-                                     <img src="/images/room3.webp" alt="about" />
-                                     <img src="/images/room4.webp" alt="about" />
+                                     <img src="/images/room1.webp" />
+                                     <img src="/images/room2.webp"/>
+                                     <img src="/images/room3.webp"/>
+                                     <img src="/images/room4.webp" />
                                    </div>
 
                         <div className="about-events-content">
