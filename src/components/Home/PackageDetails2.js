@@ -62,7 +62,7 @@ const CoverImageFive = () => {
                                         <img
                                             key={index}
                                             src={`data:image/jpeg;base64,${image.imageData}`} // Assuming imageData is base64 encoded
-                                            alt={`Cocoloco Day-Outing Package Image ${index + 1}`} // Descriptive alt text for accessibility
+                                            
                                             className="gallery-image1-package" // Apply styling from CSS
                                         />
                                     ))
