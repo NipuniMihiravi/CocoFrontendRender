@@ -103,7 +103,7 @@ const Gallery2 = () => {
               <ul className="image-grid">
                 {galleryImages[activeForm].map((imageSrc, index) => (
                   <li key={index} className="galleries-image-item">
-                    <img src={imageSrc} alt={`Gallery Image ${index + 1}`} className="galleries-image" />
+                    <img src={imageSrc} className="galleries-image" />
                   </li>
                 ))}
               </ul>
