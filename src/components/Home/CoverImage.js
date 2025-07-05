@@ -42,7 +42,7 @@ const CoverImage = () => {
                             <img
                                 src={image.imageData} // Directly using the image path
                                 className="image-container img" // Class for the image styling
-                                alt={`Cover ${index + 1}`} // Descriptive alt text for accessibility
+                                
                             />
                         </div>
                     ))}
