@@ -31,7 +31,7 @@ const Service3Second = () => {
                             <img
                                 src={`${process.env.PUBLIC_URL}/package/packenveryevent.webp`}
                                 className="service2-images3"
-                                alt="Special Event"
+                               
                             />
                         </div>
                     </div>
