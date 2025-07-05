@@ -65,7 +65,7 @@ const CoverImageFive = () => {
                                             <img
                                                 key={index}
                                                 src={`data:image/jpeg;base64,${image.imageData}`} // Assuming imageData is base64 encoded
-                                                alt={`Gallery image ${index + 1} for Cocoloco Menu`} // Descriptive alt text for accessibility
+                                                
                                                 className="gallery-image1-package" // Apply styling from CSS
                                             />
                                         ))
@@ -79,11 +79,11 @@ const CoverImageFive = () => {
                 </table>
             </div>
             <div className="package-menu-image">
-                <img src={`${process.env.PUBLIC_URL}/images/food1.jpg`} alt="Delicious food dish 1" />
-                <img src={`${process.env.PUBLIC_URL}/images/Food2.jpg`} alt="Delicious food dish 2" />
-                <img src={`${process.env.PUBLIC_URL}/images/Food3.jpg`} alt="Delicious food dish 3" />
-                <img src={`${process.env.PUBLIC_URL}/images/Food4.jpg`} alt="Delicious food dish 4" />
-                <img src={`${process.env.PUBLIC_URL}/images/Food5.jpg`} alt="Delicious food dish 5" />
+                <img src={`${process.env.PUBLIC_URL}/images/food1.jpg`} />
+                <img src={`${process.env.PUBLIC_URL}/images/Food2.jpg`} />
+                <img src={`${process.env.PUBLIC_URL}/images/Food3.jpg`} />
+                <img src={`${process.env.PUBLIC_URL}/images/Food4.jpg`} />
+                <img src={`${process.env.PUBLIC_URL}/images/Food5.jpg`} />
             </div>
         </div>
     );
