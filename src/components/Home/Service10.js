@@ -21,22 +21,22 @@ const Service9 = () => {
                                 <img
                                     src={`${process.env.PUBLIC_URL}/images/dayout1.jpg`}
                                     className="service2-image"
-                                    alt="Night Out Event 1"
+                                  
                                 />
                                 <img
                                     src={`${process.env.PUBLIC_URL}/images/dayout2.jpg`}
                                     className="service2-image"
-                                    alt="Night Out 2"
+                                  
                                 />
                                 <img
                                     src={`${process.env.PUBLIC_URL}/images/dayout3.jpg`}
                                     className="service2-image"
-                                    alt="Night Out 3"
+                                    
                                 />
                                 <img
                                     src={`${process.env.PUBLIC_URL}/images/dayout4.jpg`}
                                     className="service2-image"
-                                    alt="Night Out 4"
+                                   
                                 />
                             </div>
                         </td>
