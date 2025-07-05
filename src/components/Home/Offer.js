@@ -36,7 +36,7 @@ const Offer = () => {
             <div className="offer-items-row">
                 {items.map(item => (
                     <div className="offer-item" key={item.id}>
-                        <img src={`data:image/jpeg;base64,${item.image}`} alt={item.name} className="offer-item-image" />
+                        <img src={`data:image/jpeg;base64,${item.image}`} className="offer-item-image" />
                         <div className="offer-item-name">{item.name}</div>
                     </div>
                 ))}
