@@ -32,7 +32,7 @@ const Service7Second = () => {
                                <img
                                    src={`${process.env.PUBLIC_URL}/package/packroom.webp`}
                                    className="service2-images3"
-                                   alt="Special Event"
+                                 
                                />
                            </div>
                        </div>
