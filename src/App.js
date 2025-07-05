@@ -26,10 +26,19 @@ import MenuTable from './components/Home/MenuTable';
 import Offer from './components/Home/Offer';
 
 import WhatsAppButton from './components/Home/WhatsAppButton';
+import Loader from "./components/Home/Loader";
 
 const App = () => {
   const [isMenuOpen, setMenuOpen] = useState(false);
   const location = useLocation(); // Get current route location
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+        const timer = setTimeout(() => {
+          setLoading(false);
+        }, 2000);
+        return () => clearTimeout(timer);
+      }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -78,6 +87,10 @@ const App = () => {
       window.removeEventListener('click', handleClickOutside);
     };
   }, []);
+
+   if (loading) {
+      return <Loader />;
+    }
 
   return (
     <div>
