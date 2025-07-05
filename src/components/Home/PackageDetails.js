@@ -40,7 +40,7 @@ const CoverImageFive = () => {
                                         >
                                             <img
                                                 src="/package/pack-dayout.webp"
-                                                alt="DAY OUTING PACKAGE"
+                                               
                                                 className="gallery-image1-package"
                                             />
                                             <p className="image-gallery1-heading3">View More Details.....</p>
@@ -55,7 +55,7 @@ const CoverImageFive = () => {
                                         >
                                             <img
                                                 src="/package/packenveryevent.webp"
-                                                alt="SPECIALEVENT PACKAGE"
+                                               
                                                 className="gallery-image1-package"
                                             />
                                             <p className="image-gallery1-heading3">View More Details.....</p>
@@ -70,7 +70,7 @@ const CoverImageFive = () => {
                                         >
                                             <img
                                                 src="/package/packawrudu.webp"
-                                                alt="AVRUDU PACKAGE"
+                                               
                                                 className="gallery-image1-package"
                                             />
                                             <p className="image-gallery1-heading3">View More Details.....</p>
@@ -85,7 +85,7 @@ const CoverImageFive = () => {
                                         >
                                             <img
                                                 src="/package/packwedd.webp"
-                                                alt="WEDDING PACKAGE"
+                                               
                                                 className="gallery-image1-package"
                                             />
                                             <p className="image-gallery1-heading3">View More Details.....</p>
@@ -100,7 +100,7 @@ const CoverImageFive = () => {
                                         >
                                             <img
                                                 src="/package/packroom.webp"
-                                                alt="ACCOMMODATION PACKAGE"
+                                                
                                                 className="gallery-image1-package"
                                             />
                                             <p className="image-gallery1-heading3">View More Details.....</p>
@@ -115,7 +115,7 @@ const CoverImageFive = () => {
                                         >
                                             <img
                                                 src="/package/packbyoc.webp"
-                                                alt="BYOC PACKAGE"
+                                               
                                                 className="gallery-image1-package"
                                             />
                                             <p className="image-gallery1-heading3">View More Details.....</p>
@@ -130,7 +130,7 @@ const CoverImageFive = () => {
                                         >
                                             <img
                                                 src="/package/packphotoshoot.webp"
-                                                alt="PHOTO SHOOT PACKAGE"
+                                              
                                                 className="gallery-image1-package"
                                             />
                                             <p className="image-gallery1-heading3">View More Details.....</p>
