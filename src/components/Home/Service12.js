@@ -15,10 +15,10 @@ const Service12 = () => {
             {/* First section for images and content */}
 
                 <div className="about-events-images">
-                    <img src="/images/weddd.webp" alt="about" />
-                    <img src="/images/wedd3.webp" alt="about" />
-                    <img src="/images/pacl7.webp" alt="about" />
-                    <img src="/images/01.webp" alt="about" />
+                    <img src="/images/weddd.webp"  />
+                    <img src="/images/wedd3.webp"  />
+                    <img src="/images/pacl7.webp" />
+                    <img src="/images/01.webp" />
                 </div>
 
                 <div className="about-events-content">
