@@ -58,7 +58,7 @@ const Facility = () => {
                                     <div className="facility-image-container">
                                         <img
                                             src={facility.image}
-                                            alt={facility.name}
+                                           
                                             className="facility-image"
                                         />
                                     </div>
