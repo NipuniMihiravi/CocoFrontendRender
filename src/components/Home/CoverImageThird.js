@@ -27,7 +27,7 @@ const CoverImageThird = () => {
                     <img
                         src={`data:image/jpeg;base64,${cover.image}`} // Assuming cover.image is base64 encoded
                         className="image-containerr img" // Class for the image styling
-                      alt="" // Leave alt empty if the image is purely decorative
+                     
                     />
                     <div className="image3-text reveal">
                         <h1>{cover.heading}</h1>
