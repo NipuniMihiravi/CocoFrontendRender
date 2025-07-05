@@ -48,7 +48,7 @@ const Gallery1 = () => {
                         <div key={index} className="image-wrapperr">
                             <img
                                 src={image.imageData} // Directly using the image path
-                                alt={`Gallery ${index + 1}`} // Descriptive alt text for accessibility
+                                
                                 className="gallery-image" // Apply styling from CSS
                             />
                         </div>
