@@ -85,7 +85,7 @@ const Service1 = () => {
           <div className="service-image-column">
             <img
               src={serviceImages[selectedService]}
-              alt={selectedService}
+            
               className="service-image"
             />
           </div>
