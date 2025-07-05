@@ -80,7 +80,7 @@ const Gallery2 = () => {
 
                   return (
                     <li key={index} className="galleries-image-item">
-                      <img src={imgSrc} alt={`Gallery Image ${index + 1}`} className="galleries-image" />
+                      <img src={imgSrc}  className="galleries-image" />
                     </li>
                   );
                 })}
