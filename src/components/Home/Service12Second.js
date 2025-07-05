@@ -28,7 +28,7 @@ const Service7Second = () => {
                             <img
                                 src={`${process.env.PUBLIC_URL}/package/packbyoc.webp`}
                                 className="service2-images3"
-                                alt="Awrudu Celebration Package"
+                                
                             />
                         </div>
                     </div>
