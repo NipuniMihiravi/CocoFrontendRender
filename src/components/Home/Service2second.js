@@ -17,22 +17,22 @@ const Service2 = () => {
                    <img
                        src={`${process.env.PUBLIC_URL}/package/packwedd.webp`}
                        className="service2-image2"
-                       alt="Wedding Event 1"
+                    
                    />
                    <img
                        src={`${process.env.PUBLIC_URL}/package/packwedd1.webp`}
                        className="service2-image2"
-                       alt="Wedding Event 2"
+                   
                    />
                    <img
                        src={`${process.env.PUBLIC_URL}/package/packwedd2.webp`}
                        className="service2-image2"
-                       alt="Wedding Event 3"
+                   
                    />
                     <img
                                           src={`${process.env.PUBLIC_URL}/package/packwedd3.webp`}
                                           className="service2-image2"
-                                          alt="Wedding Event 3"
+                                       
                                       />
                </div>
            </div>
