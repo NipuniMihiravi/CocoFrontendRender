@@ -3748,6 +3748,7 @@ select:disabled {
         weight:bold;
         font-family: "Poppins", sans-serif;
         margin-bottom:30px;
+        text-transform: uppercase;
 
 }
 .about-subheader-service2 {
@@ -3816,9 +3817,7 @@ select:disabled {
         max-width: 100%;
     }
 
-    .about-events-images2 img {
-        max-width: 80%;
-    }
+
 }
 
 @media screen and (max-width: 768px) {
@@ -3836,9 +3835,7 @@ select:disabled {
         font-size: 1rem;
     }
 
-    .about-events-images2 img {
-        max-width: 90%;
-    }
+
 }
 
 @media screen and (max-width: 480px) {

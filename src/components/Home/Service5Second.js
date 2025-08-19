@@ -14,20 +14,22 @@ const Service3Second = () => {
                         <h2 className="about-subheader-service2">Choose Your Preferred Time Slot:</h2>
                                                 <ul className="about-events-list2">
                                               <li>  🌞 Day Package – 9 AM to 5 PM</li>
-                                                <li>🌙 Night Package – 6 PM to 11 PM</li>
+
                                               <li>  (Timings can be discussed based on your requirements.)</li>
                                               </ul>
 
 
                         <ul className="about-events-list2">
                         <h2 className="about-subheader-service2">Exclusive Package Includes:</h2>
-                            <li>- Minimum Pax: <strong>15 persons (weekday) and 25 persons (weekend)</strong></li>
+                            <li>- Minimum Pax: <strong>25 persons (weekday) and 50 persons (weekend)</strong></li>
+                            <li>- Maximum Pax: <strong>250 persons</strong></li>
                             <li>- Complimentary <strong>Welcome Drink</strong> for all guests</li>
-                            <li>- <strong>Compulsory Room</strong> for your comfort and privacy</li>
                             <li>- Access to the <strong>Swimming Pool</strong> for a refreshing experience</li>
                             <li>- Delicious <strong>Lunch Buffet</strong> with a variety of dishes</li>
-                            <li>- <strong>Evening Snack</strong> </li>
-                            <li>- And for groups of 50 or more, enjoy a <strong>free DJ </strong>to keep the energy high! </li>
+                            <li>- <strong>Evening Tea & Snack</strong> </li>
+                            <li>- <strong>Compulsory Room</strong> for your comfort and privacy</li>
+                            <li>- Groups of 50 persons, enjoy a <strong>free DJ </strong>to keep the energy high! </li>
+                             <li>- And for groups of 100 or more, enjoy a <strong>free DJ and 2kg Chicken Bites </strong> </li>
 
                         </ul>
                     </div>
