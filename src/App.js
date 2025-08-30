@@ -20,6 +20,7 @@ import VedioGallery from './components/Home/VedioGallery';
 import About from './components/Home/About';
 import Contact from './components/Home/Contact';
 import Package from './components/Home/Package';
+import Beautycoco from './components/Home/Beautycoco';
 
 import ReservationForm2 from './components/Home/ReservationForm2';
 import MenuTable from './components/Home/MenuTable';
