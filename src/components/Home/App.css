@@ -644,156 +644,117 @@ margin-top:50px;
 .about-container {
   padding: 20px;
   max-width: 1300px;
-  margin: 0 auto;
-  margin-top:50px;
+  margin: 50px auto;
 }
 
 .about-grid {
   display: flex;
   flex-wrap: wrap;
-  gap: 20px;
   align-items: center;
-  justify-content: space-between;
+  gap: 20px;
 }
 
-/* Image container styling */
+/* Images Section */
 .about-images {
+  flex: 1;
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  flex: 1;
   justify-content: center;
+  order: 1; /* Default order: show first on large screen */
 }
 
 .about-images img {
   width: 100%;
   max-width: 300px;
-  height: auto;
-  object-fit: cover;
   border-radius: 8px;
+  object-fit: cover;
 }
 
-/* Content container styling */
+/* Content Section */
 .about-content {
   flex: 1;
   padding: 20px;
-
-
+  order: 2; /* Default order: show second on large screen */
+  text-align: center;
 }
 
 .about-header {
   font-size: 26px;
-  letter-spacing: 1px;
-    color:#008080;
-    text-align: center;
-    weight:bold;
-    font-family: "Poppins", sans-serif;
-
+  color: #008080;
+  font-family: "Poppins", sans-serif;
+  font-weight: bold;
 }
-.about-headerr  {
-  font-size: 15px;
-  letter-spacing: 1px;
-    color:gray;
-    text-align: center;
-    line-height: 0.5; /* Set line spacing to 1.5 */
-    margin-bottom: 50px;
-    weight:bold;
-    font-family: "Poppins", sans-serif;
 
+.about-headerr {
+  font-size: 15px;
+  color: gray;
+  margin-bottom: 30px;
+  font-family: "Poppins", sans-serif;
+  font-weight: bold;
 }
 
 .about-description {
   font-size: 15px;
-  letter-spacing: 1px;
-    margin-bottom: 30px;
-    color: gray; /* Change font color to gray */
-    line-height: 1.75; /* Set line spacing to 1.5 */
-    text-align: center; /* Justify the text */
-    margin-right:20px;
-
+  color: gray;
+  line-height: 1.75;
+  margin-bottom: 30px;
 }
 
 .about-btn .btn {
-   background-color: #317873;
-    color: white;
-    border: 3px solid #71BC78;
-    padding: 10px 20px;
-    font-size: 14px;
-    letter-spacing: 1px;
-    cursor: pointer;
-    display: block;
-    margin: 0 auto; /* Center the button */
-
+  background-color: #317873;
+  color: white;
+  border: 3px solid #71BC78;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin: 0 auto;
+  display: block;
 }
 
 .about-btn .btn:hover {
-  background-color: #006A4E; /* Darker background on hover */
-    border-color: #8FBC8B; /* Darker border on hover */
-
+  background-color: #006A4E;
+  border-color: #8FBC8B;
 }
 
 .about-btn .btn a {
   color: white;
-   text-decoration: none;
-   letter-spacing: 1px;
-
+  text-decoration: none;
 }
 
-/* Responsive styling */
-/* Default styles for larger screens */
-.about-container {
-  display: flex;
-  flex-direction: row; /* Keep content and image side-by-side on larger screens */
-  align-items: center;
-}
-
-/* Tablet (medium screens) */
+/* 📱 Mobile screens: Stack and reverse order */
 @media (max-width: 768px) {
-  .about-container {
-    flex-direction: column; /* Stack content and image vertically */
-  }
-
-  .about-content, .about-image {
-    padding: 15px; /* Adjust padding for smaller screens */
-    width: 100%; /* Full width for content and image */
-  }
-}
-
-/* Mobile (small screens) */
-@media (max-width: 480px) {
-  .about-container {
-    flex-direction: column; /* Stack vertically */
+  .about-grid {
+    flex-direction: column;
   }
 
   .about-content {
-    order: 1; /* Show content first */
-    padding: 10px;
+    order: 1; /* Show words first */
+    width: 100%;
+    padding: 15px;
   }
 
-  .about-image {
-    order: 2; /* Show image second */
-    margin-top: 20px;
-    width: 100%; /* Ensure full width */
+  .about-images {
+    order: 2; /* Show images second */
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: -30px;
   }
 
   .about-header {
-    font-size: 22px; /* Slightly smaller font size for mobile */
+    font-size: 22px;
+    margin-top: -30px;
   }
-.about-headerr {
-    font-size: 15px;
-    font-weight:bold;
-     line-height: 1.5;/* Slightly smaller font size for mobile */
-  }
+
   .about-description {
-    font-size: 14px; /* Adjust font size */
-    margin: 10px 0;
+    font-size: 14px;
   }
 
   .about-btn .btn {
     padding: 8px 16px;
-    font-size: 12px; /* Adjust button font size */
+    font-size: 12px;
   }
 }
+
 
 
 /*service1*/
