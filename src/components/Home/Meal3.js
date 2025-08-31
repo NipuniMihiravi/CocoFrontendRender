@@ -40,7 +40,6 @@ const CustomTour = () => {
           <img
             key={index}
             src={img}
-            alt={`food-${index}`}
             className="random-food-image"
           />
         ))}

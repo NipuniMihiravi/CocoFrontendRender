@@ -65,7 +65,7 @@ const InfoSection = () => {
 
   return (
     <div className="info-section">
-    {/* Photos */} <div className="cover-photo-container"> <div className="photo-grid"> <img src="/images/meal4.jpeg" className="cover-photo" alt="Food 1" /> <img src="/images/meal2.jpeg" className="cover-photo" alt="Food 2" /> <img src="/images/meal5.jpeg" className="cover-photo" alt="Food 3" /> </div> </div>
+    {/* Photos */} <div className="cover-photo-container"> <div className="photo-grid"> <img src="/images/meal4.jpeg" className="cover-photo" /> <img src="/images/meal2.jpeg" className="cover-photo" /> <img src="/images/meal5.jpeg" className="cover-photo" /> </div> </div>
 
       {/* Headings */}
       <h2 className="section-main-heading">
@@ -86,7 +86,7 @@ const InfoSection = () => {
       <div className="card-row">
         {cardData.map((card) => (
           <div key={card.id} className="info-card">
-            <img src={card.image} alt={card.title} className="card-image" />
+            <img src={card.image}  className="card-image" />
             <h3 className="card-title"><strong>{card.title}</strong></h3>
             <button
               className="view-more-btn"
