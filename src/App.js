@@ -21,6 +21,9 @@ import About from './components/Home/About';
 import Contact from './components/Home/Contact';
 import Package from './components/Home/Package';
 import Beautycoco from './components/Home/Beautycoco';
+import Meal from './components/Home/Meal';
+import Meal1 from './components/Home/Meal1';
+import Meal3 from './components/Home/Meal3';
 
 import ReservationForm2 from './components/Home/ReservationForm2';
 import MenuTable from './components/Home/MenuTable';
@@ -123,6 +126,11 @@ const App = () => {
                   ABOUT
                 </NavLink>
               </li>
+              <li>
+                              <NavLink to="/meal" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+                                MEAL
+                              </NavLink>
+                            </li>
               <li className="dropdown">
                 <NavLink to="/wedding" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
                   SERVICE
@@ -206,6 +214,7 @@ const App = () => {
           <Route path="/awrudhu" element={<Awrudhu />} />
           <Route path="/byoc" element={<BYOC />} />
           <Route path="/booking" element={<ReservationForm2 />} />
+          <Route path="/meal" element={<Meal />} />
 
           {/* Catch-all route */}
           <Route path="*" element={<Navigate to="/home" />} />
