@@ -4287,7 +4287,7 @@ font-size: 26px;
   justify-content: space-between;
   align-items: center;
   padding: 40px;
-  border: 6px solid #008080;
+  border: 1px solid #008080;
   background-color: #87A96B;
   gap: 20px;
   flex-wrap: wrap; /* allow stacking on smaller screens */
@@ -4305,7 +4305,7 @@ font-size: 26px;
   background: #f8fafb;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-  border: 2px solid #222;
+
   max-width: 400px;
   margin-right: 20px;
 }
