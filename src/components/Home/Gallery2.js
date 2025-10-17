@@ -8,6 +8,10 @@ const Gallery2 = () => {
   // Manually added images for each category
   const galleryImages = {
     'Wedding Events': [
+       '/images/wed20.webp',
+       '/images/wed21.webp',
+       '/images/wed22.webp',
+       '/images/wed23.webp',
       '/images/shoot7.webp',
       '/images/shoot4.webp',
       '/images/shoot5.webp',
@@ -16,13 +20,22 @@ const Gallery2 = () => {
       '/images/ser2.webp',
       '/images/shoot7.webp',
       '/images/coco1.webp',
-      '/images/bride.webp'
+      '/images/bride.webp',
+
     ],
     'Special Events': [
+      '/images/spec20.webp',
+      '/images/spec21.webp',
+      '/images/spec22.webp',
+      '/images/spec23.webp',
+      '/images/spec24.webp',
+      '/images/spec25.webp',
+      '/images/spec26.webp',
       '/images/special3.webp',
       '/images/soecial2.webp',
       '/images/occation.webp',
       '/images/birthday.webp',
+
 
     ],
     'Spend the Day': [
@@ -42,6 +55,9 @@ const Gallery2 = () => {
       '/images/company.webp'
     ],
     'Photo Shoot': [
+      '/images/shoot20.webp',
+      '/images/shoot21.webp',
+      '/images/shoot22.webp',
       '/images/shoot8.webp',
       '/images/shoot9.webp',
       '/images/shoot6.webp',
@@ -52,13 +68,19 @@ const Gallery2 = () => {
       '/images/shoot12.webp',
       '/images/shoot13.webp',
       '/images/shoot11.webp',
-      '/images/shoot10.webp'
+      '/images/shoot10.webp',
+
     ],
     'Food': [
-      '/images/food1.webp',
-      '/images/food2.webp',
-      '/images/food3.webp',
-      '/images/food4.webp'
+
+      '/images/food20.webp',
+      '/images/food21.webp',
+      '/images/sappayama1.jpeg',
+      '/images/kaha1.jpeg',
+      '/images/biriyani1.jpeg',
+      '/images/fried1.jpeg',
+      '/images/kottu1.jpeg',
+      '/images/kulla1.jpeg'
     ],
     'Property': [
       '/images/room4.webp',

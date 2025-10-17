@@ -33,7 +33,7 @@ const CoverImageFive = () => {
                             <td className="cover-package1">
                                 <div className="image-gallery1-package">
                                     <div className="gallery-item">
-                                        <p className="image-gallery1-heading">DAY OUTING PACKAGE</p>
+                                        <p className="image-gallery1-heading">DAY OUTING AT COCOLOCO</p>
                                         <button
                                             className="image-gallery1-button"
                                             onClick={() => navigate('/dayouting')} // Use navigate here
@@ -46,6 +46,21 @@ const CoverImageFive = () => {
                                             <p className="image-gallery1-heading3">View More Details.....</p>
                                         </button>
                                     </div>
+
+                                     <div className="gallery-item">
+                                                                            <p className="image-gallery1-heading">SPEND THE NIGHT AT COCOLOCO</p>
+                                                                            <button
+                                                                                className="image-gallery1-button"
+                                                                                onClick={() => navigate('/dayouting')} // Use navigate here
+                                                                            >
+                                                                                <img
+                                                                                    src="/package/nightpack.jpeg"
+
+                                                                                    className="gallery-image1-package"
+                                                                                />
+                                                                                <p className="image-gallery1-heading3">View More Details.....</p>
+                                                                            </button>
+                                                                        </div>
 
                                     <div className="gallery-item">
                                         <p className="image-gallery1-heading">SPECIALEVENT PACKAGE</p>

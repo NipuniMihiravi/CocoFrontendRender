@@ -36,12 +36,18 @@ const Service3Second = () => {
 
                     <div className="about-events-grid2">
                         <div className="about-events-images2">
-                            <img
-                                src={`${process.env.PUBLIC_URL}/package/pack-dayout.webp`}
-                                className="service2-images3"
-                              
-                            />
+                          <img
+                            src={`${process.env.PUBLIC_URL}/package/pack-dayout.webp`}
+                            className="service2-images3"
+                            alt="Day Out Package"
+                          />
+                          <img
+                            src={`${process.env.PUBLIC_URL}/package/nightpack.jpeg`}
+                            className="service2-images3"
+                            alt="Evening Package"
+                          />
                         </div>
+
                     </div>
                 </div>
             </div>
