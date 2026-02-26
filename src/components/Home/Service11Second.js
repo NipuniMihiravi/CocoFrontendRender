@@ -34,7 +34,13 @@ const Service7Second = () => {
                             <img
                                 src={`${process.env.PUBLIC_URL}/package/packawrudu.webp`}
                                 className="service2-images3"
-                               
+                                alt="Pack Awrudu"
+                            />
+
+                            <img
+                                src={`${process.env.PUBLIC_URL}/package/packawrudu1.webp`}
+                                className="service2-images3"
+                                alt="Second Package"
                             />
                         </div>
                     </div>
