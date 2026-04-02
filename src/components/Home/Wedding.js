@@ -13,7 +13,7 @@ const Wedding = () => {
         <div>
             <CoverImageSecond />
             <Service2 />
-            <Service2second />
+            {/*<Service2second />*/}
             <ReservationForm />
 
             <Footer/>
