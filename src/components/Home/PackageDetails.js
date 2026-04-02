@@ -62,7 +62,7 @@ const CoverImageFive = () => {
                                                                             </button>
                                                                         </div>
 
-                                    <div className="gallery-item">
+                                    {/*<div className="gallery-item">
                                         <p className="image-gallery1-heading">SPECIALEVENT PACKAGE</p>
                                         <button
                                             className="image-gallery1-button"
@@ -75,7 +75,7 @@ const CoverImageFive = () => {
                                             />
                                             <p className="image-gallery1-heading3">View More Details.....</p>
                                         </button>
-                                    </div>
+                                    </div>*/}
 
                                     <div className="gallery-item">
                                         <p className="image-gallery1-heading">AVRUDU PACKAGE</p>
@@ -92,7 +92,7 @@ const CoverImageFive = () => {
                                         </button>
                                     </div>
 
-                                    <div className="gallery-item">
+                                   {/* <div className="gallery-item">
                                         <p className="image-gallery1-heading">WEDDING PACKAGE</p>
                                         <button
                                             className="image-gallery1-button"
@@ -105,9 +105,9 @@ const CoverImageFive = () => {
                                             />
                                             <p className="image-gallery1-heading3">View More Details.....</p>
                                         </button>
-                                    </div>
+                                    </div>*/}
 
-                                    <div className="gallery-item">
+                                    {/*<div className="gallery-item">
                                         <p className="image-gallery1-heading">ACCOMMODATION PACKAGE</p>
                                         <button
                                             className="image-gallery1-button"
@@ -120,9 +120,9 @@ const CoverImageFive = () => {
                                             />
                                             <p className="image-gallery1-heading3">View More Details.....</p>
                                         </button>
-                                    </div>
+                                    </div>*/}
 
-                                    <div className="gallery-item">
+                                   {/* <div className="gallery-item">
                                         <p className="image-gallery1-heading">BRING YOUR OWN CATERING PACKAGE</p>
                                         <button
                                             className="image-gallery1-button"
@@ -135,7 +135,7 @@ const CoverImageFive = () => {
                                             />
                                             <p className="image-gallery1-heading3">View More Details.....</p>
                                         </button>
-                                    </div>
+                                    </div>*/}
 
                                     <div className="gallery-item">
                                         <p className="image-gallery1-heading">PHOTO SHOOT PACKAGE</p>

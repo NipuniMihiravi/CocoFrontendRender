@@ -26,7 +26,7 @@ const Service7Second = () => {
                     <div className="about-events-grid2">
                         <div className="about-events-images2">
                             <img
-                                src={`${process.env.PUBLIC_URL}/package/packbyoc.webp`}
+                                src={`${process.env.PUBLIC_URL}/images/weddd.webp`}
                                 className="service2-images3"
                                 
                             />

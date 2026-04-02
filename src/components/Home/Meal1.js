@@ -7,37 +7,37 @@ const cardData = [
     id: 1,
     image: "/images/meal1.jpeg",
     title: "Sappayama",
-    modalImages: ["/images/sappayama1.jpeg", "/images/sappayama2.jpeg"]
+    modalImages: ["/images/sappayama1.jpeg"]
   },
   {
     id: 2,
     image: "/images/meal5.jpeg",
     title: "Srilankan Kaha Bath",
-    modalImages: ["/images/kaha1.jpeg", "/images/kaha2.jpeg"]
+    modalImages: ["/images/kaha1.jpeg"]
   },
   {
     id: 3,
     image: "/images/meal2.jpeg",
     title: "Chicken Biriyani",
-    modalImages: ["/images/biriyani1.jpeg", "/images/biriyani2.jpeg"]
+    modalImages: ["/images/biriyani1.jpeg"]
   },
     {
       id: 4,
       image: "/images/meal3.jpeg",
       title: "Chicken Fried Rice",
-      modalImages: ["/images/fried1.jpeg", "/images/fried2.jpeg"]
+      modalImages: ["/images/fried1.jpeg"]
     },
       {
         id: 5,
         image: "/images/meal4.jpeg",
         title: "Chicken Kottu",
-        modalImages: ["/images/kottu1.jpeg", "/images/kottu2.jpeg"]
+        modalImages: ["/images/kottu1.jpeg"]
       },
        {
               id: 6,
               image: "/images/meal6.jpeg",
               title: "Bite Kulla",
-              modalImages: ["/images/kulla1.jpeg", "/images/kulla2.jpeg"]
+              modalImages: ["/images/kulla1.jpeg"]
             },
 ];
 
@@ -109,12 +109,12 @@ const InfoSection = () => {
             />
 
             {/* Navigation Arrows */}
-            {selectedCard.modalImages.length > 1 && (
+            {/*{selectedCard.modalImages.length > 1 && (
               <>
                 <button className="nav-btn left" onClick={handlePrev}>◀</button>
                 <button className="nav-btn right" onClick={handleNext}>▶</button>
               </>
-            )}
+            )}*/}
 
             {/* Close button */}
             <button className="close-btn" onClick={() => setSelectedCard(null)}>X</button>

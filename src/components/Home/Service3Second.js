@@ -29,7 +29,7 @@ const Service3Second = () => {
                     <div className="about-events-grid2">
                         <div className="about-events-images2">
                             <img
-                                src={`${process.env.PUBLIC_URL}/package/packenveryevent.webp`}
+                                src={`${process.env.PUBLIC_URL}/images/special3.webp`}
                                 className="service2-images3"
                                
                             />
